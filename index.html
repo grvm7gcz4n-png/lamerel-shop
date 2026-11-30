@@ -583,6 +583,9 @@ const TINT={blonde:'#E6DAF0',curls:'#F2D9BF',hairloss:'#DDE8D6',volume:'#E9E2F2'
 const $=s=>document.querySelector(s);
 const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const S={lang:ls.get('lml-lang','ru'),cc:ls.get('lml-cc','ge'),dept:'all',cat:'all',brand:'all',q:'',sort:'stock',cart:ls.get('lml-cart',[]),fav:ls.get('lml-fav',[]),step:'cart',del:'pickup',loaded:false,err:false};
+// переход со страниц направлений: ?lang=..&q=.. (поиск услуги)
+const QP=new URLSearchParams(location.search);
+if(['ru','ka','en'].includes(QP.get('lang'))){S.lang=QP.get('lang');ls.set('lml-lang',S.lang)}
 if(!T[S.lang])S.lang='ru';
 const t=()=>T[S.lang];
 const fmt=n=>n.toLocaleString(S.lang==='en'?'en-US':'ru-RU')+' ₾';
@@ -828,6 +831,7 @@ document.addEventListener('click',e=>{
 $('#scrim').addEventListener('click',closeCart);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
 ['#q','#q2'].forEach(id=>$(id).addEventListener('input',e=>{S.q=e.target.value;$('#q').value=$('#q2').value=S.q;if(view()==='salon'){renderSalon();return}if(view()!=='shop'){history.pushState(null,'','#shop');route()}renderGrid()}));
+if(QP.get('q')){S.q=QP.get('q');$('#q').value=$('#q2').value=S.q;history.replaceState(null,'',location.pathname+'#salon')}
 $('#sort').addEventListener('change',e=>{S.sort=e.target.value;renderGrid()});
 renderStatic();renderGrid();counts();
 setTimeout(()=>{route();lastView=view()});

@@ -14,13 +14,22 @@ PREFIX = {'ru': '', 'ka': 'ka/', 'en': 'en/'}
 UI = {
  'ru': dict(book='Онлайн-запись', book2='Записаться онлайн', addr='Батуми, ул. Зураба Горгиладзе, 98', hours='Ежедневно 10:00–20:00',
             note='Цены в лари. Если указан диапазон, точная стоимость зависит от зоны, длины волос или препарата.',
-            more='Другие услуги:', all='Все услуги', ask='по консультации', h='ч', m='мин', sfx='LamereL Beauty Center', loc='ru_RU'),
+            more='Другие услуги:', all='Все услуги', ask='по консультации', h='ч', m='мин', sfx='LamereL Beauty Center', loc='ru_RU',
+            ann='Бесплатная доставка по Грузии от 300 ₾ · Самовывоз: ул. Зураба Горгиладзе, 98', home='Главная', salon='Услуги', shop='Магазин', bshort='Запись',
+            search='Найти услугу', addrL='Адрес', hoursL='Часы работы', phoneL='Телефон', payL='Оплата', payV='Карта, перевод, наличные', coopL='Сотрудничество', coopM='Менеджер',
+            wa='Здравствуйте! Хочу записаться на услугу.'),
  'ka': dict(book='ონლაინ ჩაწერა', book2='ონლაინ ჩაწერა', addr='ბათუმი, ზურაბ გორგილაძის ქ. 98', hours='ყოველდღე 10:00–20:00',
             note='ფასები ლარშია. თუ მითითებულია დიაპაზონი, ზუსტი ფასი დამოკიდებულია ზონაზე, თმის სიგრძეზე ან პრეპარატზე.',
-            more='სხვა მომსახურებები:', all='ყველა მომსახურება', ask='კონსულტაციით', h='სთ', m='წთ', sfx='LamereL Beauty Center', loc='ka_GE'),
+            more='სხვა მომსახურებები:', all='ყველა მომსახურება', ask='კონსულტაციით', h='სთ', m='წთ', sfx='LamereL Beauty Center', loc='ka_GE',
+            ann='უფასო მიწოდება საქართველოში 300 ₾-დან · თვითგატანა: ზურაბ გორგილაძის ქ. 98', home='მთავარი', salon='მომსახურებები', shop='მაღაზია', bshort='ჩაწერა',
+            search='მომსახურების ძებნა', addrL='მისამართი', hoursL='სამუშაო საათები', phoneL='ტელეფონი', payL='გადახდა', payV='ბარათი, გადარიცხვა, ნაღდი', coopL='თანამშრომლობა', coopM='მენეჯერი',
+            wa='გამარჯობა! მინდა ჩავეწერო მომსახურებაზე.'),
  'en': dict(book='Book online', book2='Book online', addr='98 Zurab Gorgiladze St, Batumi', hours='Every day 10:00–20:00',
             note='Prices in GEL. Where a range is shown, the final price depends on the area, hair length or product.',
-            more='Other services:', all='All services', ask='on consultation', h='h', m='min', sfx='LamereL Beauty Center', loc='en_US'),
+            more='Other services:', all='All services', ask='on consultation', h='h', m='min', sfx='LamereL Beauty Center', loc='en_US',
+            ann='Free delivery across Georgia on orders over 300 ₾ · Pickup: 98 Zurab Gorgiladze St.', home='Home', salon='Services', shop='Shop', bshort='Book',
+            search='Find a service', addrL='Address', hoursL='Opening hours', phoneL='Phone', payL='Payment', payV='Card, transfer, cash', coopL='Partnerships', coopM='Manager',
+            wa='Hello! I would like to book a service.'),
 }
 
 # slug, категории Altegio, {язык: (H1, описание, [абзацы])}
@@ -131,19 +140,26 @@ DIRS = [
 ]
 CAT_OVERRIDE = {7171919: {'ru': 'Депиляция нитью', 'ka': 'ძაფით ეპილაცია', 'en': 'Threading'}}
 
-CSS = """:root{--bg:#F8F3EE;--ink:#1A1716;--muted:#7A716B;--line:#E6DDD4;--accent:#681956}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Onest","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--accent)}.w{max-width:860px;margin:0 auto;padding:0 16px}
-header{border-bottom:1px solid var(--line);padding:14px 0}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-weight:700;font-size:20px;color:var(--accent);text-decoration:none}.langs{display:flex;gap:10px;font-size:13px;font-weight:700}
-.langs a{text-decoration:none;color:var(--muted)}.langs b{color:var(--ink)}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14px}
-.btn.wa{background:#25D366}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:28px 0 12px}
-.intro p{margin:0 0 12px}.cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
-h2{font-size:19px;margin:30px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
-ul{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
-li b{white-space:nowrap}small{color:var(--muted)}.more{margin:34px 0}.more a{display:inline-block;margin:0 14px 8px 0}
-footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;color:var(--muted);font-size:14px}"""
+SEO_CSS = """.seo{padding-block:8px 40px;max-width:860px}
+.seo h1{font-family:var(--wordmark);font-weight:600;font-size:clamp(24px,5.5vw,36px);line-height:1.15;margin:22px 0 12px;letter-spacing:-.01em}
+.seo .intro p{margin:0 0 12px;font-size:16px;line-height:1.55}.seo .cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
+.seo .btn{border-radius:999px}.seo .btn.wa{background:#25D366;border-color:#25D366;color:#fff}
+.seo h2{font-size:17px;margin:30px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.seo ul{list-style:none;margin:0;padding:0}.seo li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.seo li b{white-space:nowrap}.seo small{color:var(--muted)}.seo .note{color:var(--muted);font-size:13px;margin-top:14px}
+.seo .more{margin:30px 0 10px}.seo .more a{display:inline-block;margin:0 14px 8px 0;color:var(--accent)}
+.announce .langs a{color:inherit;text-decoration:none;opacity:.6;padding:0 4px;font-weight:600}.announce .langs a[aria-current="true"]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.search input{width:100%}"""
+
+def main_assets():
+    page = open(os.path.join(ROOT, 'src/page.html')).read()
+    fonts = '\n'.join(l for l in page.splitlines() if 'fonts.googleapis' in l)
+    css = page[page.index('<style>') + 7:page.index('</style>')]
+    js = open(os.path.join(ROOT, 'src/script.js')).read()
+    m = re.search(r"const WA_ICON='([^']*)'", js); wa_icon = m.group(1) if m else ''
+    m = re.search(r"const CARD_ICON='([^']*)'", js); card = m.group(1) if m else ''
+    return fonts, css, wa_icon, card
+
 
 
 def url_of(lang, slug):
@@ -194,25 +210,57 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
           f'<link rel="alternate" hreflang="x-default" href="{url_of("ru", slug)}">'
     langs = ''.join(f'<b>{l.upper().replace("KA", "GE")}</b>' if l == lang else f'<a href="/{PREFIX[l]}{slug}/">{l.upper().replace("KA", "GE")}</a>' for l in LANGS)
     more = ''.join(f'<a href="/{PREFIX[lang]}{s}/">{esc(t[lang][0])}</a>' for s, t in made if s != slug)
+    fonts, css, wa_icon, card = ASSETS
+    from urllib.parse import quote
+    wa = WA + '?text=' + quote(U['wa'])
+    srch = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+    heart = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-8-4.9-8-11A4.5 4.5 0 0 1 12 6.6a4.5 4.5 0 0 1 8 2.9c0 6.1-8 11-8 11z"/></svg>'
+    cart = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.3a1.6 1.6 0 0 0 1.5-1.2l1.6-6.8H6.2"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg>'
+    langs_a = ''.join(f'<a href="/{PREFIX[l]}{slug}/" aria-current="{str(l == lang).lower()}">{l.upper().replace("KA", "GE")}</a>' for l in LANGS)
+    form = lambda cls: f'<form class="search{cls}" action="/" method="get" onsubmit="if(!this.q.value.trim())return false">{srch}<input name="q" type="search" placeholder="{esc(U["search"])}" aria-label="Search"><input type="hidden" name="lang" value="{lang}"></form>'
+    nav = (f'<a href="/" >{U["home"]}</a><a href="/#salon" aria-current="page">{U["salon"]}</a><a href="/#shop">{U["shop"]}</a>'
+           f'<a class="booklink" href="{BOOK}" target="_blank" rel="noopener"><span class="blf">{U["book"]}</span><span class="bls">{U["bshort"]}</span></a>')
+    MAP = 'https://www.google.com/maps/search/?api=1&query=' + quote('LamereL Beauty Center, Zurab Gorgiladze St 98, Batumi')
+    foot = (f'<div class="fl"><b>LamereL</b><p style="margin-top:10px"><a href="{BOOK}" target="_blank" rel="noopener">{U["book"]} →</a></p></div>'
+            f'<div><h4>{U["addrL"]}</h4><p><a href="{MAP}" target="_blank" rel="noopener">{U["addr"]}</a></p><h4 style="margin-top:14px">{U["hoursL"]}</h4><p>{U["hours"]}</p></div>'
+            f'<div><h4>{U["phoneL"]}</h4><p><a href="tel:+995555277700">{PHONE}</a></p><p><a href="{wa}" target="_blank" rel="noopener">WhatsApp</a></p>'
+            f'<h4 style="margin-top:14px">{U["payL"]}</h4><div class="paybadges"><span class="pb">{card}Visa</span><span class="pb">{card}Mastercard</span></div><p>{U["payV"]}</p></div>'
+            f'<div><h4>{U["coopL"]}</h4><p>{U["coopM"]}</p><p><a class="fwa" href="https://wa.me/995558655656" target="_blank" rel="noopener">{wa_icon}WhatsApp +995 558 655 656</a></p></div>')
+    fab = wa_icon.replace('width="20" height="20"', 'width="30" height="30"')
     return f"""<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(h1)} — {U['sfx']}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:type" content="website"><meta property="og:title" content="{esc(h1)} — {U['sfx']}">
 <meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/photos/facade_roses_full.jpg"><meta property="og:locale" content="{U['loc']}">
-<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<meta name="theme-color" content="#681956"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+{fonts}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<style>{CSS}</style></head>
-<body><header><div class="w"><a class="logo" href="/">LamereL</a><span class="langs">{langs}</span><a class="btn" href="{BOOK}" target="_blank" rel="noopener">{U['book']}</a></div></header>
-<main class="w"><h1>{esc(h1)}</h1>
+<style>body{{margin:0}}img{{max-width:100%}}{css}
+{SEO_CSS}</style>
+<script>try{{if(!localStorage.getItem('lml-lang'))localStorage.setItem('lml-lang',JSON.stringify('{lang}'))}}catch(e){{}}</script></head>
+<body>
+<div class="announce"><div class="wrap"><span>{esc(U['ann'])}</span><div class="langs">{langs_a}</div></div></div>
+<header class="top">
+  <div class="wrap hrow">{form('')}
+    <a class="logo" href="/" aria-label="LamereL"><img src="/logo.png" alt="LamereL" width="900" height="339"><small>Beauty Center</small></a>
+    <div class="icons"><a class="ib" href="/#shop" aria-label="Favourites">{heart}</a><a class="ib" href="/#shop" aria-label="Cart">{cart}</a></div>
+  </div>
+  <div class="wrap">{form(' msearch')}</div>
+  <nav class="sitenav" aria-label="Site"><div class="wrap">{nav}</div></nav>
+</header>
+<main class="wrap seo"><h1>{esc(h1)}</h1>
 <div class="intro">{''.join(f'<p>{esc(p)}</p>' for p in intro)}<p>LamereL Beauty Center — {U['addr']}. {U['hours']}.</p></div>
-<div class="cta"><a class="btn" href="{BOOK}" target="_blank" rel="noopener">{U['book2']}</a><a class="btn wa" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="cta"><a class="btn pri" href="{BOOK}" target="_blank" rel="noopener">{U['book2']}</a><a class="btn wa" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div>
 {''.join(blocks)}
-<p><small>{U['note']}</small></p>
+<p class="note">{U['note']}</p>
 <div class="more"><b>{U['more']}</b><br>{more}<a href="/#salon">{U['all']}</a></div></main>
-<footer><div class="w">LamereL Beauty Center · {U['addr']} · <a href="tel:+995555277700">{PHONE}</a> · <a href="{WA}">WhatsApp</a> · <a href="/">lamerel.ge</a></div></footer>
+<footer><div class="wrap">{foot}</div></footer>
+<a id="waFab" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp">{fab}</a>
 </body></html>
 """
 
@@ -227,6 +275,8 @@ def build():
     if not os.path.exists(f): return
     d = json.load(open(f))
     sv = [x for x in d['services'] if x['cat'] not in HIDE]
+    global ASSETS
+    ASSETS = main_assets()
     cats_n = {c['id']: c['n'] for c in d['categories']}
     have = {x['cat'] for x in sv}
     made = [(s, t) for s, cats, t in DIRS if any(c in have for c in cats)]
