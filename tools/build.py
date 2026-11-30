@@ -62,7 +62,8 @@ GUESS=[(r'shampoo|шампун|wash|შამპუნ','shampoo'),(r'conditione
 def parse_title(title,brand):
     t=title
     t=re.sub(r'^(BR_|PM\s)','',t)
-    for b in {brand,brand.split()[0],'Kerastase','Loreal',"L'Oreal",'Philip Martins',"Philip Martin's",'Balmain','Mocheqi'}:
+    for b in {brand,(brand.split() or [''])[0],'Kerastase','Loreal',"L'Oreal",'Philip Martins',"Philip Martin's",'Balmain','Mocheqi'}:
+        if not b: continue
         t=re.sub(r'^\s*'+re.escape(b)+r'\b[\s\-:/]*','',t,flags=re.I)
     vol=''
     m=VOL_RE.search(t)
@@ -150,7 +151,7 @@ def products():
                 b_,d_,t_,en_,ru_=omap[sid]
             else:
                 unm[sid]=g['title']; nm_,vol2,t_=parse_title(g['title'],'');vol=vol or vol2
-                b_,d_,en_,ru_=g['title'].split()[0].title(),'body',nm_,None
+                b_,d_,en_,ru_=((g['title'].split() or [''])[0]).title(),'body',nm_,None
             item=dict(id=int(sid),brand=b_,name=en_,name_ru=ru_,dept=d_,vol=vol,type=t_,need='',price=g['price'],stock=int(g['stock']))
             if g.get('barcode'): item['barcode']=str(g['barcode']).strip()
             if int(sid) in IMG: item['img']=IMG[int(sid)]
