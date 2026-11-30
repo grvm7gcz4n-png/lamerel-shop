@@ -646,13 +646,13 @@ function renderSalon(){
   const order=DIRS.flatMap(d=>d.c);
   const byCat=cats.filter(c=>list.some(x=>x.cat===c.id)).sort((a,b)=>{const ia=order.indexOf(a.id),ib=order.indexOf(b.id);return (ia<0?999:ia)-(ib<0?999:ib)});
   const lzFirst=(byCat.find(c=>lzCat(c.id))||{}).id;
-  $('#salon').innerHTML=`<div class="wrap sec">
+  $('#salon').innerHTML=`<div class="wrap sec${S.dir!=='all'&&!q?' onedir':''}">
     <h2 class="vh">${L.svcT}</h2>
     <div class="subrow dirrow">${dirs.map(d=>d.k).map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
     ${S.dir==='sol'&&!q?solIntro():''}
     ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
       svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,q||(S.dir!=='all'&&byCat.length===1))).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
-  </div>${contactsHTML()}`;
+  </div>${S.dir==='all'&&!q?contactsHTML():''}`;
 }
 const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${durFmt(x.dur)}</small>`:''}</div><div class="svp">${priceFmt(x)}</div><a class="svb" href="${x.nob?waSvc(x):bookSvc(x.id)}" target="_blank" rel="noopener">${L.bookS}</a></li>`;
 // услуги без онлайн-записи (диод): запись через WhatsApp администратора
