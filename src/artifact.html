@@ -1093,7 +1093,7 @@ function renderSalon(){
   const q=S.q.trim().toLowerCase();
   const dirOf=c=>(DIRS.find(d=>d.c.includes(c))||{k:'other'}).k;
   const dirs=DIRS.filter(d=>svs.some(x=>d.c.includes(x.cat)));
-  const lz=null;
+  const lz=S.dir==='laser'&&S.lsub!=='all'?LASERS.find(l=>l.k===S.lsub):null;
   const list=svs.filter(x=>(S.dir==='all'||dirOf(x.cat)===S.dir)&&(!lz||lz.c.includes(x.cat))&&(!q||Object.values(x.n).join(' ').toLowerCase().includes(q)));
   const order=DIRS.flatMap(d=>d.c);
   const byCat=cats.filter(c=>list.some(x=>x.cat===c.id)).sort((a,b)=>{const ia=order.indexOf(a.id),ib=order.indexOf(b.id);return (ia<0?999:ia)-(ib<0?999:ib)});
@@ -1102,13 +1102,14 @@ function renderSalon(){
     <div class="sec-h svh"><h2>${L.svcT}</h2><a class="btn pri sm" href="${BOOK}" target="_blank" rel="noopener">${L.bookBtn}</a></div>
     <div class="subrow dirrow">${['all',...dirs.map(d=>d.k)].map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
     <p class="svnote">${L.svcNote}</p>
-    ${svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,(S.dir!=='all')||q)).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
+    ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
+      svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,(S.dir!=='all')||q)).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
   </div>${contactsHTML()}`;
 }
 const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${durFmt(x.dur)}</small>`:''}</div><div class="svp">${priceFmt(x)}</div><a class="svb" href="${bookSvc(x.id)}" target="_blank" rel="noopener">${L.bookS}</a></li>`;
-function svCatHTML(c,list,open){
+function svCatHTML(c,list,open,name){
   const L=h(),xs=list.filter(x=>x.cat===c.id);
-  return `<details class="svcat"${open?' open':''}><summary><h3>${esc(svN(c))}<span>${xs.length}</span></h3></summary><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`;
+  return `<details class="svcat"${open?' open':''}><summary><h3>${esc(name||svN(c))}<span>${xs.length}</span></h3></summary><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`;
 }
 // лазерная эпиляция — одна категория, внутри: александрит ♀, александрит ♂, неодим ♀/♂, диод
 const lzName=c=>svN(c).replace(/[♂♀✴\uFE0F]/g,'').replace(/\s+/g,' ').replace(/\s+\)/,')').trim();
