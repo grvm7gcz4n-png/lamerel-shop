@@ -1136,7 +1136,7 @@ function renderSalon(){
   const lzFirst=(byCat.find(c=>lzCat(c.id))||{}).id;
   $('#salon').innerHTML=`<div class="wrap sec">
     <h2 class="vh">${L.svcT}</h2>
-    <div class="subrow dirrow">${['all',...dirs.map(d=>d.k)].map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
+    <div class="subrow dirrow">${dirs.map(d=>d.k).map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
     ${S.dir==='sol'&&!q?solIntro():''}
     ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
       svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,q||(S.dir!=='all'&&byCat.length===1))).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
@@ -1213,9 +1213,9 @@ window.addEventListener('hashchange',()=>{route();if(view()!==lastView)window.sc
 document.addEventListener('click',e=>{
   const el=e.target.closest('[data-go],[data-dir],[data-lsub]');if(!el)return;
   const d=el.dataset;
-  if(d.go){e.preventDefault();go(d.go);window.scrollTo(0,0);return}
+  if(d.go){e.preventDefault();if(d.go==='salon'){S.dir='all';S.lsub='all'}go(d.go);window.scrollTo(0,0);return}
   if(d.lsub){S.lsub=d.lsub;renderSalon();const g=document.querySelector('.svcat');if(g&&d.lsub!=='all')g.scrollIntoView({behavior:'smooth',block:'start'});return}
-  if(d.dir){e.preventDefault();S.dir=d.dir;S.lsub='all';
+  if(d.dir){e.preventDefault();S.dir=(el.classList.contains('dchip')&&S.dir===d.dir)?'all':d.dir;S.lsub='all';
     if(view()!=='salon'){go('salon');window.scrollTo(0,0)}else renderSalon();
     if(d.dir!=='all'){const tgt=document.querySelector('#salon .lz')||document.querySelector('#salon .svcat');if(tgt)setTimeout(()=>scrollToEl(tgt),60)}}
 });
