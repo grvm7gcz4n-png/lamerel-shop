@@ -5,7 +5,7 @@
 "barcode": "3474636976072",
 "brand": "L'Oréal Professionnel",
 "price": 125,
-"stock": 1,
+"stock": 0,
 "title": "ЛП СЭ ПРО ЛОНГЕР маска 250мл"
 },
 "14010463": {
@@ -29,7 +29,7 @@
 "barcode": "3474636977307",
 "brand": "L'Oréal Professionnel",
 "price": 110,
-"stock": 1,
+"stock": 0,
 "title": "ЛП СЭ21 Про Лонгер крем 150мл"
 },
 "14010467": {
@@ -301,7 +301,7 @@
 "barcode": "8054726578499",
 "brand": "Philip Martin's",
 "price": 73,
-"stock": 1,
+"stock": 2,
 "title": "PM_IN OUD WASH|შამპუნი და შხაპის გელი 250 მლ"
 },
 "14054580": {
@@ -484,7 +484,7 @@
 "article": "",
 "barcode": "7290011905286",
 "brand": "GIGI",
-"price": 125,
+"price": 130,
 "stock": 1,
 "title": "LOTUS BEAUTY გამწენდი ტონიკი 250მლ"
 },
@@ -501,7 +501,7 @@
 "barcode": "7290003568451",
 "brand": "GIGI",
 "price": 180,
-"stock": 3,
+"stock": 2,
 "title": "VIT.E  მატენიანებელი კრემი მშ. კან. SPF 20 50მლ"
 },
 "14176873": {
@@ -541,7 +541,7 @@
 "barcode": "7290015443364",
 "brand": "GIGI",
 "price": 120,
-"stock": 1,
+"stock": 0,
 "title": "NUTRI-PEPTIDE თვალის კრემი  20 მლ"
 },
 "14176884": {
@@ -597,7 +597,7 @@
 "barcode": "7290003568475",
 "brand": "GIGI",
 "price": 180,
-"stock": 1,
+"stock": 0,
 "title": "VIT.E შრატი 30 მლ."
 },
 "14178929": {
@@ -1197,7 +1197,7 @@
 "barcode": "8004608266495",
 "brand": "Davines",
 "price": 100,
-"stock": 3,
+"stock": 2,
 "title": "Daviness Oi Conditioner"
 },
 "18744685": {
@@ -1244,8 +1244,8 @@
 "article": "",
 "barcode": "810866012860",
 "brand": "ZO Skin Health",
-"price": 170,
-"stock": 0,
+"price": 160,
+"stock": 2,
 "title": "ZEIN OBAGI Calming Toner pH Balancer"
 },
 "18993984": {
@@ -1660,8 +1660,8 @@
 "article": "",
 "barcode": "810866010118",
 "brand": "ZO Skin Health",
-"price": 95,
-"stock": 1,
+"price": 85,
+"stock": 2,
 "title": "ZO SKIN Exfoliating Polish 16.6g"
 },
 "19699881": {
@@ -1692,7 +1692,7 @@
 "article": "",
 "barcode": "7290016906509",
 "brand": "GIGI",
-"price": 95,
+"price": 100,
 "stock": 2,
 "title": "A..N წერტ. გელი"
 },
@@ -1709,7 +1709,7 @@
 "barcode": "3474636976119",
 "brand": "L'Oréal Professionnel",
 "price": 95,
-"stock": 1,
+"stock": 0,
 "title": "ЛП СЭ21 ПРО ЛОНГЕР СМЫВ.УХ. 200 мл"
 },
 "20301493": {
@@ -1804,8 +1804,8 @@
 "article": "",
 "barcode": "810866015106",
 "brand": "ZO Skin Health",
-"price": 330,
-"stock": 0,
+"price": 350,
+"stock": 1,
 "title": "Zo Skin Recovery Creme"
 },
 "20620304": {
@@ -1933,7 +1933,7 @@
 "barcode": "3474636858033",
 "brand": "Kérastase",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "title": "ДЖЕНЕЗИС Шампунь-Ванна Нутри-Фортифант 250мл"
 },
 "20692203": {
@@ -2261,7 +2261,7 @@
 "barcode": "8004608247630",
 "brand": "Davines",
 "price": 90,
-"stock": 2,
+"stock": 0,
 "title": "DENC OI შამპუნი"
 },
 "21180535": {
@@ -3504,14 +3504,6 @@
 "stock": 0,
 "title": "Zo Skin Exfoliating cleanser normal to oily skin 200ml"
 },
-"21857776": {
-"article": "",
-"barcode": "810866010040",
-"brand": "ZO Skin Health",
-"price": 215,
-"stock": 1,
-"title": "Zo Skin Exfoliating polish 65g"
-},
 "21860068": {
 "article": "27407",
 "barcode": "8719281040040",
@@ -3925,7 +3917,7 @@
 "barcode": "3474636858002",
 "brand": "Kérastase",
 "price": 330,
-"stock": 1,
+"stock": 0,
 "title": "KETASTASE serum anti chute fortifiant 90 ml"
 },
 "21937533": {
@@ -4172,8 +4164,8 @@
 "article": "",
 "barcode": "810866019524",
 "brand": "ZO Skin Health",
-"price": 315,
-"stock": 0,
+"price": 320,
+"stock": 1,
 "title": "ZO SKIN HEALTH  creme regeneratrice 50 ml"
 },
 "21968506": {
@@ -4653,7 +4645,7 @@
 "barcode": "8719638146654",
 "brand": "Balmain",
 "price": 195,
-"stock": 1,
+"stock": 2,
 "title": "ბალმანის სპა სავარცხელი პატარა შავი"
 },
 "22160217": {
@@ -5661,7 +5653,7 @@
 "barcode": "8720791750800",
 "brand": "Balmain",
 "price": 380,
-"stock": 0,
+"stock": 1,
 "title": "ბალმანი თმის აქსეს. პრინსი ექსტა პატ. შავ-თეთრი"
 },
 "22374606": {
@@ -5973,7 +5965,7 @@
 "barcode": "8720791751968",
 "brand": "Balmain",
 "price": 380,
-"stock": 0,
+"stock": 1,
 "title": "ბალმანი თმის აქსესუარი პრინსი პატარა კრემისფერი"
 },
 "22660617": {
@@ -6021,7 +6013,7 @@
 "barcode": "3474637154981",
 "brand": "Kérastase",
 "price": 190,
-"stock": 1,
+"stock": 0,
 "title": "NUTRITIVE Ultra light conditioner"
 },
 "22660926": {
@@ -6053,7 +6045,7 @@
 "barcode": "3474637154943",
 "brand": "Kérastase",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "title": "NUTRITIVE high nutrition rich shampoo"
 },
 "22661016": {
@@ -6229,7 +6221,7 @@
 "barcode": "8054726578512",
 "brand": "Philip Martin's",
 "price": 80,
-"stock": 1,
+"stock": 2,
 "title": "Philip martin's canapa wash shampoo de-stress"
 },
 "22795576": {
@@ -6277,7 +6269,7 @@
 "barcode": "8004608258346",
 "brand": "Davines",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "Daviness sea solt spray"
 },
 "22929628": {
@@ -6300,7 +6292,7 @@
 "article": "",
 "barcode": "7290018221594",
 "brand": "GIGI",
-"price": 115,
+"price": 120,
 "stock": 1,
 "title": "gigi aroma essence საპ.მშრ.კანისთვის 200მლ"
 },
@@ -6365,7 +6357,7 @@
 "barcode": "8004608286417",
 "brand": "Davines",
 "price": 65,
-"stock": 2,
+"stock": 1,
 "title": "LS REINFORCING BODIFYINGFLUID 125ML"
 },
 "23029606": {
@@ -6693,7 +6685,7 @@
 "barcode": "7290018221495",
 "brand": "GIGI",
 "price": 260,
-"stock": 1,
+"stock": 0,
 "title": "GIGI Night Cream G4"
 },
 "23287243": {
@@ -7101,7 +7093,7 @@
 "barcode": "8720246240252",
 "brand": "Balmain",
 "price": 240,
-"stock": 1,
+"stock": 0,
 "title": "Balmain თმის სამაგრი თეთრი პატარა"
 },
 "23934825": {
@@ -7253,7 +7245,7 @@
 "barcode": "8004608248941",
 "brand": "Davines",
 "price": 80,
-"stock": 7,
+"stock": 5,
 "title": "Dry Texturizer 250ml"
 },
 "24032795": {
@@ -7261,7 +7253,7 @@
 "barcode": "8057587040914",
 "brand": "Philip Martin's",
 "price": 90,
-"stock": 0,
+"stock": 1,
 "title": "PM_შამპუნი \"Maple Aqua Wash\" მშრალი თმის 320 მლ"
 },
 "24032797": {
@@ -7429,7 +7421,7 @@
 "barcode": "6961136589989",
 "brand": "MOCHEQI",
 "price": 70,
-"stock": 6,
+"stock": 5,
 "title": "Питательный кондиционер с гидролизованным коллагеном и ферментированным экстрактом ЗАРОДЫШЕЙ РИСА 518 мл"
 },
 "24154781": {
@@ -7781,7 +7773,7 @@
 "barcode": "8719281124214",
 "brand": "Keune",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "RUSH HOUR თერმოდამცავი - სწრაფი შრობა 200 მლ"
 },
 "24334087": {
@@ -7901,7 +7893,7 @@
 "barcode": "8719281124504",
 "brand": "Keune",
 "price": 65,
-"stock": 1,
+"stock": 0,
 "title": "VELVET CLOUD ძლიერი მოცულობის მუსი 200 მლ"
 },
 "24334102": {
@@ -7941,7 +7933,7 @@
 "barcode": "8719281124627",
 "brand": "Keune",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "title": "PAWER PASTE ძლიერი ფიქსაციის პასტა 50 მლ"
 },
 "24334107": {
@@ -7957,7 +7949,7 @@
 "barcode": "8719281124641",
 "brand": "Keune",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "title": "SHINE THERAPY ბზინვარების სპრეი 75 მლ"
 },
 "24334109": {
@@ -7965,7 +7957,7 @@
 "barcode": "8719281124665",
 "brand": "Keune",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "title": "THE ROCK ძლიერი ფიქსაციის გელი 50 მლ"
 },
 "24334110": {
@@ -8141,7 +8133,7 @@
 "barcode": "3474637268527",
 "brand": "L'Oréal Professionnel",
 "price": 100,
-"stock": 1,
+"stock": 0,
 "title": "Vitamino Color Spectrum Shampoo 300ml"
 },
 "24468640": {
@@ -8461,7 +8453,7 @@
 "barcode": "8054726579137",
 "brand": "Philip Martin's",
 "price": 0,
-"stock": 1,
+"stock": 0,
 "title": "Scalp Scrub Philip Martins"
 },
 "24826059": {
@@ -8485,7 +8477,7 @@
 "barcode": "8004608286967",
 "brand": "Davines",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "title": "MORE INSIDE PRIMER 100ML"
 },
 "24868138": {
@@ -8493,7 +8485,7 @@
 "barcode": "8004608284604",
 "brand": "Davines",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "title": "MORE INSIDE CURL BUILDING SERUM 100ML"
 },
 "24868141": {
@@ -8501,7 +8493,7 @@
 "barcode": "8004608265993",
 "brand": "Davines",
 "price": 60,
-"stock": 0,
+"stock": 1,
 "title": "MORE INSIDE SEA SALT SPRAY 100 ML"
 },
 "24868153": {
@@ -8517,7 +8509,7 @@
 "barcode": "8004608250623",
 "brand": "Davines",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "title": "MORE INSIDE STRONG HAIRSPRAY 100 MLMINISIZE"
 },
 "24868156": {
@@ -8533,7 +8525,7 @@
 "barcode": "8719281124542",
 "brand": "Keune",
 "price": 65,
-"stock": 0,
+"stock": 1,
 "title": "FIXER ძლიერი ფიქსაციის სპრეი 300 მლ"
 },
 "24868401": {
@@ -8541,7 +8533,7 @@
 "barcode": "8719281124580",
 "brand": "Keune",
 "price": 90,
-"stock": 0,
+"stock": 1,
 "title": "FREESTYLER საშალო ფიქსაციის სპრეი 500 მლ"
 },
 "24868403": {
@@ -8557,7 +8549,7 @@
 "barcode": "8719281124283",
 "brand": "Keune",
 "price": 65,
-"stock": 0,
+"stock": 1,
 "title": "PAWER PASTE ძლიერი ფიქსაციის პასტა 150 მლ"
 },
 "24868424": {
@@ -8797,7 +8789,7 @@
 "barcode": "7290018221501",
 "brand": "GIGI",
 "price": 110,
-"stock": 1,
+"stock": 0,
 "title": "GIGI NEW AGE G4 mega oil serum"
 },
 "25142666": {
@@ -8876,7 +8868,7 @@
 "article": "",
 "barcode": "7290019465577",
 "brand": "GIGI",
-"price": 150,
+"price": 160,
 "stock": 3,
 "title": "GIGI TEXSTURE dynamic day make up spf 30 light"
 },
@@ -8925,7 +8917,7 @@
 "barcode": "8054726577348",
 "brand": "Philip Martin's",
 "price": 70,
-"stock": 0,
+"stock": 1,
 "title": "PM_ლაქი \"Medium Hold Air Lacca\" საშუალო ფიქსაციის  300 მლ"
 },
 "25260798": {
@@ -9053,7 +9045,7 @@
 "barcode": "8057587049672",
 "brand": "Philip Martin's",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "PM_ცვილი \"Pepenero\" გლუვი ეფექტი 75 მლ NEW"
 },
 "25260854": {
@@ -9109,7 +9101,7 @@
 "barcode": "8719281124344",
 "brand": "Keune",
 "price": 95,
-"stock": 1,
+"stock": 2,
 "title": "Keune good fibes"
 },
 "25365503": {
@@ -9221,7 +9213,7 @@
 "barcode": "633911855270",
 "brand": "CHI",
 "price": 125,
-"stock": 1,
+"stock": 0,
 "title": "CHI Rapid Shine Spray 150g"
 },
 "25494340": {
@@ -9380,8 +9372,8 @@
 "article": "",
 "barcode": "810866012433",
 "brand": "ZO Skin Health",
-"price": 280,
-"stock": 0,
+"price": 250,
+"stock": 1,
 "title": "ZO SKIN enzymatic peel"
 },
 "25645743": {
@@ -9565,7 +9557,7 @@
 "barcode": "8004608293149",
 "brand": "Davines",
 "price": 80,
-"stock": 3,
+"stock": 2,
 "title": "Davines dede fast conditioner 250ml"
 },
 "25813779": {
@@ -9765,27 +9757,123 @@
 "barcode": "7290020278098",
 "brand": "GIGI",
 "price": 320,
-"stock": 1,
+"stock": 0,
 "title": "Gigi pdrn pure limited edition matrix cream"
 },
 "26031958": {
 "article": "",
 "barcode": "7290011905606",
 "brand": "GIGI",
-"price": 120,
+"price": 130,
 "stock": 1,
 "title": "Gigi skin expert chamomile azulene toner"
+},
+"26055312": {
+"article": "",
+"barcode": "8720791753078",
+"brand": "Balmain",
+"price": 500,
+"stock": 1,
+"title": "BALMAIN hair parfume VETIVER 1974"
+},
+"26055314": {
+"article": "",
+"barcode": "8721225810633",
+"brand": "Balmain",
+"price": 500,
+"stock": 1,
+"title": "BALMAIN hair parfume CARDAMON 1974"
+},
+"26070131": {
+"article": "",
+"barcode": "8719281138747",
+"brand": "Keune",
+"price": 90,
+"stock": 1,
+"title": "keune steel lock extrreme hold hairspray 72h"
+},
+"26070150": {
+"article": "",
+"barcode": "8719874331692",
+"brand": "Balmain",
+"price": 120,
+"stock": 1,
+"title": "BALMAIN 5week enriching hair treatment"
+},
+"26081900": {
+"article": "",
+"barcode": "810866016875",
+"brand": "ZO Skin Health",
+"price": 180,
+"stock": 3,
+"title": "ZEIN OBAGI Exfoliating Cleanser Normal To Oily Skin 200ml"
+},
+"26081909": {
+"article": "",
+"barcode": "810866018107",
+"brand": "ZO Skin Health",
+"price": 180,
+"stock": 2,
+"title": "ZEIN OBAGI Hydrating Cleanser Normal To dry Skin 200ml"
+},
+"26081912": {
+"article": "",
+"barcode": "810866018114",
+"brand": "ZO Skin Health",
+"price": 85,
+"stock": 2,
+"title": "ZEIN OBAGI Hydrating Cleanser Normal To dry Skin 60ml"
+},
+"26081915": {
+"article": "",
+"barcode": "810866017643",
+"brand": "ZO Skin Health",
+"price": 85,
+"stock": 2,
+"title": "ZEIN OBAGI Gentle Cleanser all skin type 60ml"
+},
+"26081919": {
+"article": "",
+"barcode": "810866012440",
+"brand": "ZO Skin Health",
+"price": 195,
+"stock": 1,
+"title": "ZEIN OBAGI Soothing hudro mist 100ml"
+},
+"26081955": {
+"article": "",
+"barcode": "810866012761",
+"brand": "ZO Skin Health",
+"price": 195,
+"stock": 1,
+"title": "ZO SKIN Exfoliating Polish 65g"
+},
+"26081961": {
+"article": "",
+"barcode": "810866018190",
+"brand": "ZO Skin Health",
+"price": 110,
+"stock": 1,
+"title": "ZO SKIN Complexion reneval pads 30pads"
+},
+"26081966": {
+"article": "",
+"barcode": "810866012877",
+"brand": "ZO Skin Health",
+"price": 180,
+"stock": 1,
+"title": "ZO SKIN Complexion reneval pads 60pads"
+},
+"26081968": {
+"article": "",
+"barcode": "810866012884",
+"brand": "ZO Skin Health",
+"price": 195,
+"stock": 2,
+"title": "ZO SKIN Coil control pads 30pads"
 }
 },
 "other": {
-"14082527": {
-"article": "",
-"barcode": "8005610587530",
-"category_id": 728171,
-"price": 80,
-"stock": 1,
-"title": "Wella Eimi თერმოდამცავი სპრეი"
-},
 "15045810": {
 "article": "",
 "barcode": "7290011521042",
@@ -9815,7 +9903,7 @@
 "barcode": "8809744060101",
 "category_id": 594251,
 "price": 10,
-"stock": 5,
+"stock": 4,
 "title": "8 Second Salon Hair Mask"
 },
 "16297157": {
@@ -9911,16 +9999,8 @@
 "barcode": "3760092230750",
 "category_id": 912953,
 "price": 230,
-"stock": 2,
-"title": "La Sultane Shea Butter Ayurvedic"
-},
-"21759420": {
-"article": "",
-"barcode": "3700448602107",
-"category_id": 912953,
-"price": 210,
 "stock": 1,
-"title": "Authentic Eucalyptus Black Soap"
+"title": "La Sultane Shea Butter Ayurvedic"
 },
 "21768298": {
 "article": "",
@@ -9937,6 +10017,14 @@
 "price": 130,
 "stock": 1,
 "title": "WAHL Mobile Shaver"
+},
+"21905168": {
+"article": "",
+"barcode": "3614228816397",
+"category_id": 594251,
+"price": 90,
+"stock": 1,
+"title": "SEB MAN the boss 250 ml"
 },
 "21908589": {
 "article": "",
@@ -9985,14 +10073,6 @@
 "price": 85,
 "stock": 1,
 "title": "phformula U.V protect SPF 30+ 50 ml"
-},
-"21908662": {
-"article": "",
-"barcode": "8436538411315",
-"category_id": 921876,
-"price": 120,
-"stock": 1,
-"title": "pHformula SOS rescue cream  50 ml"
 },
 "21926535": {
 "article": "",
@@ -10066,14 +10146,6 @@
 "stock": 4,
 "title": "Schwarzkopf თმის ლაქი super strong"
 },
-"21963206": {
-"article": "",
-"barcode": "777444555",
-"category_id": 1045663,
-"price": 5,
-"stock": 2,
-"title": "ხელჩანთა დიდი пакет большой"
-},
 "22085891": {
 "article": "",
 "barcode": "641628504510",
@@ -10118,8 +10190,8 @@
 "article": "",
 "barcode": "3348901770552",
 "category_id": 594251,
-"price": 230,
-"stock": 2,
+"price": 250,
+"stock": 4,
 "title": "Dior Backstage Glow Face Palette 001 Universal"
 },
 "22272630": {
@@ -10130,14 +10202,6 @@
 "stock": 1,
 "title": "THE ORDINARY Resveratrol 3% + Ferulic Acid 3%"
 },
-"22296045": {
-"article": "",
-"barcode": "3700448604323",
-"category_id": 912953,
-"price": 210,
-"stock": 1,
-"title": "Body Lotion - Musk Incense Vanilla - Journey to the route of Udaipur - 200m"
-},
 "22296047": {
 "article": "",
 "barcode": "3700448605221",
@@ -10145,6 +10209,14 @@
 "price": 480,
 "stock": 1,
 "title": "Perfume Gift Set - Ayurvedic Perfume + Travel Spray"
+},
+"22343923": {
+"article": "",
+"barcode": "4045787935998",
+"category_id": 594251,
+"price": 65,
+"stock": 3,
+"title": "OSiS Thrill  100მლ"
 },
 "22343924": {
 "article": "",
@@ -10170,12 +10242,28 @@
 "stock": 1,
 "title": "Schwarzkopf dressing brush სავარცხელი"
 },
+"22796165": {
+"article": "",
+"barcode": "4045787999716",
+"category_id": 594251,
+"price": 75,
+"stock": 3,
+"title": "osis sparkler 300ml"
+},
+"22796170": {
+"article": "",
+"barcode": "4045787999655",
+"category_id": 594251,
+"price": 55,
+"stock": 3,
+"title": "osis flarliner 200ml"
+},
 "22796179": {
 "article": "",
 "barcode": "4045787999525",
 "category_id": 594251,
 "price": 75,
-"stock": 2,
+"stock": 4,
 "title": "osis dust it 10gr"
 },
 "22799741": {
@@ -10183,7 +10271,7 @@
 "barcode": "8022297104362",
 "category_id": 970451,
 "price": 55,
-"stock": 1,
+"stock": 2,
 "title": "ALFAPARF volume fine hair"
 },
 "22799745": {
@@ -10201,6 +10289,14 @@
 "price": 35,
 "stock": 2,
 "title": "ALFAPARF volumizing mousse conditioner"
+},
+"22799768": {
+"article": "",
+"barcode": "8022297064932",
+"category_id": 970451,
+"price": 50,
+"stock": 1,
+"title": "ALFAPARF illumination low shampoo"
 },
 "22799793": {
 "article": "",
@@ -10466,12 +10562,20 @@
 "stock": 1,
 "title": "SPOT ON MOISTURE BALANCE 50ML"
 },
+"23403297": {
+"article": "",
+"barcode": "4660222452672",
+"category_id": 594251,
+"price": 65,
+"stock": 2,
+"title": "PUSY წარბების ფიქსატორი ვარდისფერი"
+},
 "23418223": {
 "article": "",
 "barcode": "8809744060293",
 "category_id": 594251,
 "price": 10,
-"stock": 8,
+"stock": 7,
 "title": "MASIL 8 seconds mask"
 },
 "23419975": {
@@ -10543,7 +10647,7 @@
 "barcode": "131318",
 "category_id": 594251,
 "price": 25,
-"stock": 53,
+"stock": 50,
 "title": "საყურე 131318"
 },
 "23543459": {
@@ -10561,6 +10665,14 @@
 "price": 25,
 "stock": 1,
 "title": "თმის ზაკოლა 121210"
+},
+"23624899": {
+"article": "",
+"barcode": "3616301290438",
+"category_id": 594251,
+"price": 290,
+"stock": 2,
+"title": "Gucci Poudre De Beaute 01"
 },
 "23630557": {
 "article": "",
@@ -10642,14 +10754,6 @@
 "stock": 1,
 "title": "თმის სამაგრები 4ცალიანი 1875"
 },
-"23669175": {
-"article": "187576",
-"barcode": "",
-"category_id": 594251,
-"price": 10,
-"stock": 2,
-"title": "თმის სამაგრები 2 ცალიანი"
-},
 "23849638": {
 "article": "",
 "barcode": "8022297141565",
@@ -10698,20 +10802,12 @@
 "stock": 1,
 "title": "PUSY Bath Pills"
 },
-"24055553": {
-"article": "",
-"barcode": "3700448603784",
-"category_id": 912953,
-"price": 120,
-"stock": 1,
-"title": "Sultane de Saba Anti-Perspirant Deodorant"
-},
 "24068719": {
 "article": "",
 "barcode": "5056446620482",
 "category_id": 594251,
 "price": 180,
-"stock": 4,
+"stock": 3,
 "title": "CHarlotte TIlbury Pillow Talk MakeUP Bag косметичка"
 },
 "24068816": {
@@ -10871,23 +10967,15 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 191,
+"stock": 178,
 "title": "ამერიკანო"
-},
-"24599631": {
-"article": "",
-"barcode": "2040345636487",
-"category_id": 594251,
-"price": 40,
-"stock": 1,
-"title": "Black Bronzer Крем усилитель"
 },
 "24618829": {
 "article": "",
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 34,
+"stock": 31,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24700182": {
@@ -10935,7 +11023,7 @@
 "barcode": "4660222450876",
 "category_id": 594251,
 "price": 20,
-"stock": 2,
+"stock": 1,
 "title": "PUSY Brow Fix Gel Strong 2.5ml"
 },
 "24738290": {
@@ -11033,6 +11121,14 @@
 "price": 95,
 "stock": 2,
 "title": "L'Oreal Fix Anti Frizz"
+},
+"24970379": {
+"article": "",
+"barcode": "5056446641067",
+"category_id": 594251,
+"price": 130,
+"stock": 1,
+"title": "Charlotte Tilbury Lip Kit"
 },
 "24994745": {
 "article": "",
@@ -11159,7 +11255,7 @@
 "barcode": "615908431421",
 "category_id": 594251,
 "price": 110,
-"stock": 1,
+"stock": 2,
 "title": "TigiBed Head After Party Super Smoothing Cream"
 },
 "25114034": {
@@ -11263,7 +11359,7 @@
 "barcode": "5907591500573",
 "category_id": 594251,
 "price": 12,
-"stock": 2,
+"stock": 1,
 "title": "Bubble Gum крем для солярий"
 },
 "25220639": {
@@ -11273,14 +11369,6 @@
 "price": 45,
 "stock": 1,
 "title": "yarche крем для солярий"
-},
-"25231694": {
-"article": "",
-"barcode": "5907591500771",
-"category_id": 594251,
-"price": 12,
-"stock": 1,
-"title": "Bubble Gum крем для солярия с коллагеном"
 },
 "25246074": {
 "article": "",
@@ -11362,6 +11450,14 @@
 "stock": 1,
 "title": "DR.ALTHEA aqua marine deep serum"
 },
+"25346553": {
+"article": "",
+"barcode": "5056446653305",
+"category_id": 995512,
+"price": 130,
+"stock": 3,
+"title": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE"
+},
 "25347743": {
 "article": "",
 "barcode": "4605319012698",
@@ -11415,7 +11511,7 @@
 "barcode": "6978203710641",
 "category_id": 594251,
 "price": 50,
-"stock": 5,
+"stock": 3,
 "title": "MAIMIQI Isolation Sunscreen Spray"
 },
 "25391677": {
@@ -11506,14 +11602,6 @@
 "stock": 4,
 "title": "MIU MIU ОЧКИ"
 },
-"25486177": {
-"article": "",
-"barcode": "5907591515515",
-"category_id": 594251,
-"price": 12,
-"stock": 1,
-"title": "Mango tango accelerator"
-},
 "25492166": {
 "article": "",
 "barcode": "Зааколка 853020",
@@ -11537,6 +11625,14 @@
 "price": 30,
 "stock": 2,
 "title": "Nos Hairline Powder"
+},
+"25500294": {
+"article": "",
+"barcode": "4064666219646",
+"category_id": 594251,
+"price": 90,
+"stock": 2,
+"title": "SEB MAN the dandy pomade"
 },
 "25500308": {
 "article": "",
@@ -11650,6 +11746,14 @@
 "stock": 2,
 "title": "Tom Ford очки"
 },
+"25622953": {
+"article": "",
+"barcode": "4064666244716",
+"category_id": 594251,
+"price": 90,
+"stock": 1,
+"title": "SEB MAN konditioner"
+},
 "25639144": {
 "article": "",
 "barcode": "810175611341",
@@ -11665,6 +11769,14 @@
 "price": 150,
 "stock": 1,
 "title": "olivia garden blowout speed 55"
+},
+"25645954": {
+"article": "",
+"barcode": "5056446645980",
+"category_id": 1065012,
+"price": 140,
+"stock": 1,
+"title": "Charlotte Tilbery magic vanish 1 fair"
 },
 "25646101": {
 "article": "",
@@ -11730,6 +11842,14 @@
 "stock": 1,
 "title": "Brae Bond Angel treantment ampula"
 },
+"25731144": {
+"article": "",
+"barcode": "8022297141602",
+"category_id": 970451,
+"price": 75,
+"stock": 1,
+"title": "Alfaparf glossy pomade 91gr"
+},
 "25731179": {
 "article": "",
 "barcode": "8022297141572",
@@ -11753,14 +11873,6 @@
 "price": 300,
 "stock": 1,
 "title": "chanel les beiges"
-},
-"25745619": {
-"article": "",
-"barcode": "3348901678964",
-"category_id": 594251,
-"price": 250,
-"stock": 1,
-"title": "DIOR trousse pouch"
 },
 "25745625": {
 "article": "",
@@ -11882,22 +11994,6 @@
 "stock": 1,
 "title": "hourglass veil translucent setting powder 9gr"
 },
-"25951353": {
-"article": "",
-"barcode": "2037696999309",
-"category_id": 594251,
-"price": 110,
-"stock": 1,
-"title": "Toplash Xs"
-},
-"25973258": {
-"article": "",
-"barcode": "",
-"category_id": 912953,
-"price": 80,
-"stock": 1,
-"title": "LaSultane de Saba batter beurre de karite 35gr"
-},
 "25973262": {
 "article": "",
 "barcode": "",
@@ -11921,14 +12017,6 @@
 "price": 150,
 "stock": 1,
 "title": "Dior man bag косметичка синяя"
-},
-"25986744": {
-"article": "",
-"barcode": "3348901801621",
-"category_id": 594251,
-"price": 130,
-"stock": 1,
-"title": "Dior  bag white round косметичка с бабочками круглая"
 },
 "25986749": {
 "article": "",
@@ -11985,7 +12073,151 @@
 "price": 170,
 "stock": 1,
 "title": "chanel bag синяя косметичкаквадратная без цепочки"
+},
+"26036951": {
+"article": "",
+"barcode": "4064666898957",
+"category_id": 594251,
+"price": 70,
+"stock": 1,
+"title": "Wella ocean spritz salt spray"
+},
+"26046384": {
+"article": "",
+"barcode": "716170196657",
+"category_id": 594251,
+"price": 195,
+"stock": 1,
+"title": "Bobbi Brown sparkle (moonstone)"
+},
+"26046405": {
+"article": "",
+"barcode": "716170303048",
+"category_id": 594251,
+"price": 150,
+"stock": 1,
+"title": "Bobbi Brown vitamin enriched fase base+ 15ml"
+},
+"26046416": {
+"article": "",
+"barcode": "716170025001",
+"category_id": 594251,
+"price": 230,
+"stock": 1,
+"title": "Bobbi Brown extra fase oil 30ml"
+},
+"26046419": {
+"article": "",
+"barcode": "8800283667196",
+"category_id": 594251,
+"price": 150,
+"stock": 1,
+"title": "LANEIGE lip sleeping mask 22g"
+},
+"26046888": {
+"article": "",
+"barcode": "3348901873543",
+"category_id": 594251,
+"price": 190,
+"stock": 1,
+"title": "Dior Addict Lip Gllow 113 icy rosy"
+},
+"26046898": {
+"article": "",
+"barcode": "840073505862",
+"category_id": 594251,
+"price": 260,
+"stock": 1,
+"title": "HAUS LABS BY LADY GAGA 070 fair neutral 30ml"
+},
+"26046909": {
+"article": "",
+"barcode": "810050388399",
+"category_id": 594251,
+"price": 180,
+"stock": 1,
+"title": "MAKEUP BY MARIO blash and bronzer duo"
+},
+"26054718": {
+"article": "",
+"barcode": "3614273913799",
+"category_id": 594251,
+"price": 160,
+"stock": 1,
+"title": "Yves Saint Lauren maskara 8ml (2 brun desinhibe)"
+},
+"26054722": {
+"article": "",
+"barcode": "6294018410010",
+"category_id": 594251,
+"price": 220,
+"stock": 1,
+"title": "Huda beauty poudre libre easy bake duo (normal size)"
+},
+"26054731": {
+"article": "",
+"barcode": "3548752132879",
+"category_id": 594251,
+"price": 120,
+"stock": 1,
+"title": "Make up for ever 600 anywhere caffeine"
+},
+"26054733": {
+"article": "",
+"barcode": "3548752132855",
+"category_id": 594251,
+"price": 120,
+"stock": 1,
+"title": "Make up for ever 506 endless cacao"
+},
+"26054828": {
+"article": "",
+"barcode": "",
+"category_id": 1065012,
+"price": 110,
+"stock": 2,
+"title": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray 34ml"
+},
+"26055318": {
+"article": "",
+"barcode": "8721225811463",
+"category_id": 594251,
+"price": 500,
+"stock": 1,
+"title": "BALMAIN hair parfume GINGER 1974"
+},
+"26072488": {
+"article": "",
+"barcode": "4045787999365",
+"category_id": 594251,
+"price": 55,
+"stock": 1,
+"title": "osis session extra strong 300ml"
+},
+"26082684": {
+"article": "",
+"barcode": "4660222454843",
+"category_id": 594251,
+"price": 55,
+"stock": 1,
+"title": "PUSY tint sugar plum"
+},
+"26082689": {
+"article": "",
+"barcode": "4660222454836",
+"category_id": 594251,
+"price": 55,
+"stock": 1,
+"title": "PUSY tint cold brew"
+},
+"26082693": {
+"article": "",
+"barcode": "8059385008103",
+"category_id": 594251,
+"price": 55,
+"stock": 2,
+"title": "KIKO high pigment 020"
 }
 },
-"updated": "2026-11-18T09:42:17+00:00"
+"updated": "2026-11-30T13:34:42+00:00"
 }

@@ -1,20 +1,6 @@
 {
-"updated": "2026-11-18T09:42:17+00:00",
+"updated": "2026-11-30T13:34:42+00:00",
 "products": [
-{
-"id": 14082527,
-"brand": "Wella Professionals",
-"name": "EIMI Thermal Protection Spray",
-"name_ru": "Термозащитный спрей EIMI",
-"dept": "hair",
-"vol": "",
-"type": "styling",
-"need": "",
-"price": 80,
-"stock": 1,
-"barcode": "8005610587530",
-"img": "https://images.openbeautyfacts.org/images/products/800/561/058/7530/front_en.3.400.jpg"
-},
 {
 "id": 15045810,
 "brand": "Moroccanoil",
@@ -67,7 +53,7 @@
 "type": "mask",
 "need": "",
 "price": 10,
-"stock": 13,
+"stock": 11,
 "barcode": "8809744060293",
 "img": "photos/p/23418223.jpg",
 "alt_ids": [
@@ -233,22 +219,9 @@
 "type": "lotion",
 "need": "",
 "price": 230,
-"stock": 2,
+"stock": 1,
 "barcode": "3760092230750",
 "img": "photos/p/21759418.jpg"
-},
-{
-"id": 21759420,
-"brand": "La Sultane de Saba",
-"name": "Authentic Eucalyptus Black Soap",
-"name_ru": "Чёрное мыло с эвкалиптом",
-"dept": "body",
-"vol": "",
-"type": "wash",
-"need": "",
-"price": 210,
-"stock": 1,
-"barcode": "3700448602107"
 },
 {
 "id": 21768298,
@@ -277,6 +250,19 @@
 "stock": 1,
 "barcode": "4015110008101",
 "img": "photos/p/21787344.jpg"
+},
+{
+"id": 21905168,
+"brand": "Seb",
+"name": "SEB MAN the boss",
+"name_ru": null,
+"dept": "body",
+"vol": "250 ml",
+"type": "leavein",
+"need": "",
+"price": 90,
+"stock": 1,
+"barcode": "3614228816397"
 },
 {
 "id": 21908589,
@@ -361,20 +347,6 @@
 "stock": 1,
 "barcode": "8436538411094",
 "img": "photos/p/21908655.jpg"
-},
-{
-"id": 21908662,
-"brand": "pHformula",
-"name": "SOS Rescue Cream",
-"name_ru": "Восстанавливающий крем SOS",
-"dept": "face",
-"vol": "50 ml",
-"type": "cream",
-"need": "",
-"price": 120,
-"stock": 1,
-"barcode": "8436538411315",
-"img": "photos/p/21908662.jpg"
 },
 {
 "id": 21926535,
@@ -574,8 +546,8 @@
 "vol": "",
 "type": "makeup",
 "need": "",
-"price": 230,
-"stock": 2,
+"price": 250,
+"stock": 4,
 "barcode": "3348901770552",
 "img": "photos/p/22225045.jpg"
 },
@@ -594,19 +566,6 @@
 "img": "photos/p/22272630.jpg"
 },
 {
-"id": 22296045,
-"brand": "La Sultane de Saba",
-"name": "Musk Incense Vanilla Body Lotion",
-"name_ru": "Лосьон для тела «Мускус, ладан, ваниль»",
-"dept": "body",
-"vol": "",
-"type": "lotion",
-"need": "",
-"price": 210,
-"stock": 1,
-"barcode": "3700448604323"
-},
-{
 "id": 22296047,
 "brand": "La Sultane de Saba",
 "name": "Ayurvedic Perfume Gift Set",
@@ -619,6 +578,19 @@
 "stock": 1,
 "barcode": "3700448605221",
 "img": "photos/p/22296047.jpg"
+},
+{
+"id": 22343923,
+"brand": "Osis",
+"name": "OSiS Thrill",
+"name_ru": null,
+"dept": "body",
+"vol": "100 ml",
+"type": "leavein",
+"need": "",
+"price": 65,
+"stock": 3,
+"barcode": "4045787935998"
 },
 {
 "id": 22343924,
@@ -661,6 +633,32 @@
 "barcode": "4045787816600"
 },
 {
+"id": 22796165,
+"brand": "Osis",
+"name": "osis sparkler",
+"name_ru": null,
+"dept": "body",
+"vol": "300 ml",
+"type": "leavein",
+"need": "",
+"price": 75,
+"stock": 3,
+"barcode": "4045787999716"
+},
+{
+"id": 22796170,
+"brand": "Osis",
+"name": "osis flarliner",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "leavein",
+"need": "",
+"price": 55,
+"stock": 3,
+"barcode": "4045787999655"
+},
+{
 "id": 22796179,
 "brand": "Schwarzkopf Professional",
 "name": "OSiS+ Dust It",
@@ -670,7 +668,7 @@
 "type": "styling",
 "need": "",
 "price": 75,
-"stock": 2,
+"stock": 4,
 "barcode": "4045787999525",
 "img": "photos/p/22796179.jpg"
 },
@@ -684,7 +682,7 @@
 "type": "shampoo",
 "need": "",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "barcode": "8022297104362",
 "img": "https://i5.walmartimages.com/asr/638916e0-bf20-49b3-82d5-9fe90739477a.8e22c061f045532aff240c926f10fc00.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
 },
@@ -715,6 +713,19 @@
 "stock": 2,
 "barcode": "8022297104386",
 "img": "https://i5.walmartimages.com/asr/8e3e2ec1-c417-499b-b2b8-1fbd12b74e47.67e50a6fb25b5e88191c44d016a1534e.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
+},
+{
+"id": 22799768,
+"brand": "Alfaparf",
+"name": "ALFAPARF illumination low shampoo",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "shampoo",
+"need": "",
+"price": 50,
+"stock": 1,
+"barcode": "8022297064932"
 },
 {
 "id": 22799793,
@@ -1163,6 +1174,19 @@
 "img": "photos/p/23367778.jpg"
 },
 {
+"id": 23403297,
+"brand": "Pusy",
+"name": "PUSY წარბების ფიქსატორი ვარდისფერი",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 65,
+"stock": 2,
+"barcode": "4660222452672"
+},
+{
 "id": 23419975,
 "brand": "",
 "name": "Necklace",
@@ -1283,7 +1307,7 @@
 "type": "jewelry",
 "need": "",
 "price": 25,
-"stock": 53,
+"stock": 50,
 "barcode": "131318",
 "best": 4
 },
@@ -1312,6 +1336,19 @@
 "price": 25,
 "stock": 1,
 "barcode": "121210"
+},
+{
+"id": 23624899,
+"brand": "Gucci",
+"name": "Gucci Poudre De Beaute 01",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 290,
+"stock": 2,
+"barcode": "3616301290438"
 },
 {
 "id": 23630557,
@@ -1451,18 +1488,6 @@
 "stock": 1
 },
 {
-"id": 23669175,
-"brand": "",
-"name": "Hair Clips, 2 pcs",
-"name_ru": "Заколки для волос, 2 шт.",
-"dept": "acc",
-"vol": "",
-"type": "accessory",
-"need": "",
-"price": 10,
-"stock": 2
-},
-{
 "id": 23849638,
 "brand": "Alfaparf Milano",
 "name": "Texturizing Dry Shampoo",
@@ -1543,20 +1568,6 @@
 "img": "photos/p/23980447.jpg"
 },
 {
-"id": 24055553,
-"brand": "La Sultane de Saba",
-"name": "Anti-Perspirant Deodorant",
-"name_ru": "Дезодорант-антиперспирант",
-"dept": "body",
-"vol": "",
-"type": "lotion",
-"need": "",
-"price": 120,
-"stock": 1,
-"barcode": "3700448603784",
-"img": "photos/p/24055553.jpg"
-},
-{
 "id": 24068719,
 "brand": "Charlotte Tilbury",
 "name": "Pillow Talk Makeup Bag",
@@ -1566,7 +1577,7 @@
 "type": "bag",
 "need": "",
 "price": 180,
-"stock": 4,
+"stock": 3,
 "barcode": "5056446620482"
 },
 {
@@ -1808,19 +1819,6 @@
 "barcode": "5060630048655"
 },
 {
-"id": 24599631,
-"brand": "Black Bronzer",
-"name": "Tanning Accelerator Cream",
-"name_ru": "Крем-усилитель загара для солярия",
-"dept": "body",
-"vol": "",
-"type": "tanning",
-"need": "",
-"price": 40,
-"stock": 1,
-"barcode": "2040345636487"
-},
-{
 "id": 24700182,
 "brand": "Alfaparf Milano",
 "name": "Semi di Lino Reconstruction Mini Kit",
@@ -1899,7 +1897,7 @@
 "type": "makeup",
 "need": "",
 "price": 20,
-"stock": 2,
+"stock": 1,
 "barcode": "4660222450876",
 "img": "photos/p/24738288.jpg"
 },
@@ -2059,6 +2057,19 @@
 "stock": 2,
 "barcode": "30162822",
 "img": "photos/p/24953531.jpg"
+},
+{
+"id": 24970379,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Lip Kit",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 130,
+"stock": 1,
+"barcode": "5056446641067"
 },
 {
 "id": 24994745,
@@ -2267,7 +2278,7 @@
 "type": "styling",
 "need": "",
 "price": 110,
-"stock": 1,
+"stock": 2,
 "barcode": "615908431421",
 "img": "photos/p/25107816.jpg",
 "best": 30
@@ -2431,7 +2442,7 @@
 "type": "tanning",
 "need": "",
 "price": 12,
-"stock": 2,
+"stock": 1,
 "barcode": "5907591500573",
 "img": "photos/p/25220633.jpg"
 },
@@ -2447,20 +2458,6 @@
 "price": 45,
 "stock": 1,
 "barcode": "2042671488501"
-},
-{
-"id": 25231694,
-"brand": "Bubble Gum",
-"name": "Collagen Solarium Cream",
-"name_ru": "Крем для солярия с коллагеном",
-"dept": "body",
-"vol": "",
-"type": "tanning",
-"need": "",
-"price": 12,
-"stock": 1,
-"barcode": "5907591500771",
-"best": 11
 },
 {
 "id": 25246074,
@@ -2590,6 +2587,19 @@
 "barcode": "8809447256191"
 },
 {
+"id": 25346553,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 130,
+"stock": 3,
+"barcode": "5056446653305"
+},
+{
 "id": 25347743,
 "brand": "Dark Bronzer",
 "name": "Solarium Cream 30x",
@@ -2680,7 +2690,7 @@
 "type": "spf",
 "need": "",
 "price": 50,
-"stock": 5,
+"stock": 3,
 "barcode": "6978203710641",
 "best": 1
 },
@@ -2836,21 +2846,6 @@
 "best": 29
 },
 {
-"id": 25486177,
-"brand": "Mango Tango",
-"name": "Tanning Accelerator",
-"name_ru": "Ускоритель загара для солярия",
-"dept": "body",
-"vol": "",
-"type": "tanning",
-"need": "",
-"price": 12,
-"stock": 1,
-"barcode": "5907591515515",
-"img": "photos/p/25486177.jpg",
-"best": 14
-},
-{
 "id": 25492166,
 "brand": "",
 "name": "Hair Clip 853020",
@@ -2888,6 +2883,19 @@
 "price": 30,
 "stock": 2,
 "barcode": "403010"
+},
+{
+"id": 25500294,
+"brand": "Seb",
+"name": "SEB MAN the dandy pomade",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 90,
+"stock": 2,
+"barcode": "4064666219646"
 },
 {
 "id": 25500308,
@@ -3083,6 +3091,19 @@
 "stock": 2
 },
 {
+"id": 25622953,
+"brand": "Seb",
+"name": "SEB MAN konditioner",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 90,
+"stock": 1,
+"barcode": "4064666244716"
+},
+{
 "id": 25639144,
 "brand": "Rhode",
 "name": "Pocket Blush Bronze Sip",
@@ -3108,6 +3129,19 @@
 "price": 150,
 "stock": 1,
 "barcode": "5414343021281"
+},
+{
+"id": 25645954,
+"brand": "Charlotte",
+"name": "Charlotte Tilbery magic vanish 1 fair",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "5056446645980"
 },
 {
 "id": 25646101,
@@ -3213,6 +3247,19 @@
 "img": "photos/p/25731039.jpg"
 },
 {
+"id": 25731144,
+"brand": "Alfaparf",
+"name": "Alfaparf glossy pomade",
+"name_ru": null,
+"dept": "body",
+"vol": "91 g",
+"type": "leavein",
+"need": "",
+"price": 75,
+"stock": 1,
+"barcode": "8022297141602"
+},
+{
 "id": 25731179,
 "brand": "Alfaparf Milano",
 "name": "Flexible Mousse",
@@ -3250,19 +3297,6 @@
 "price": 300,
 "stock": 1,
 "barcode": "3145891842197"
-},
-{
-"id": 25745619,
-"brand": "Dior",
-"name": "Trousse Pouch",
-"name_ru": "Косметичка Trousse",
-"dept": "style",
-"vol": "",
-"type": "bag",
-"need": "",
-"price": 250,
-"stock": 1,
-"barcode": "3348901678964"
 },
 {
 "id": 25745625,
@@ -3464,32 +3498,6 @@
 "img": "https://cdn.shopify.com/s/files/1/0081/1660/0950/files/2000x2000-72dpi_0001_VeilSettingPowder_Open_64f22869-b80b-474e-b639-121b898f804f.png?v=1754510202"
 },
 {
-"id": 25951353,
-"brand": "Toplash",
-"name": "Eyelash Serum XS",
-"name_ru": "Сыворотка для роста ресниц XS",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "",
-"price": 110,
-"stock": 1,
-"barcode": "2037696999309"
-},
-{
-"id": 25973258,
-"brand": "La Sultane de Saba",
-"name": "Shea Butter",
-"name_ru": "Масло ши",
-"dept": "body",
-"vol": "35 g",
-"type": "lotion",
-"need": "",
-"price": 80,
-"stock": 1,
-"img": "https://cdn.shopify.com/s/files/1/0045/5294/9795/products/BDKVDIMYKONOS.jpg?v=1625156115"
-},
-{
 "id": 25973262,
 "brand": "La Sultane de Saba",
 "name": "Voyage Thaï Palace Shower Cream",
@@ -3525,19 +3533,6 @@
 "need": "",
 "price": 150,
 "stock": 1
-},
-{
-"id": 25986744,
-"brand": "Dior",
-"name": "White Round Butterfly Cosmetic Bag",
-"name_ru": "Косметичка круглая белая с бабочками",
-"dept": "style",
-"vol": "",
-"type": "bag",
-"need": "",
-"price": 130,
-"stock": 1,
-"barcode": "3348901801621"
 },
 {
 "id": 25986749,
@@ -3628,6 +3623,239 @@
 "stock": 1
 },
 {
+"id": 26036951,
+"brand": "Wella",
+"name": "Wella ocean spritz salt spray",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "styling",
+"need": "",
+"price": 70,
+"stock": 1,
+"barcode": "4064666898957"
+},
+{
+"id": 26046384,
+"brand": "Bobbi",
+"name": "Bobbi Brown sparkle (moonstone)",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 195,
+"stock": 1,
+"barcode": "716170196657"
+},
+{
+"id": 26046405,
+"brand": "Bobbi",
+"name": "Bobbi Brown vitamin enriched fase base+",
+"name_ru": null,
+"dept": "body",
+"vol": "15 ml",
+"type": "leavein",
+"need": "",
+"price": 150,
+"stock": 1,
+"barcode": "716170303048"
+},
+{
+"id": 26046416,
+"brand": "Bobbi",
+"name": "Bobbi Brown extra fase oil",
+"name_ru": null,
+"dept": "body",
+"vol": "30 ml",
+"type": "oil",
+"need": "",
+"price": 230,
+"stock": 1,
+"barcode": "716170025001"
+},
+{
+"id": 26046419,
+"brand": "Laneige",
+"name": "LANEIGE lip sleeping mask",
+"name_ru": null,
+"dept": "body",
+"vol": "22 g",
+"type": "mask",
+"need": "",
+"price": 150,
+"stock": 1,
+"barcode": "8800283667196"
+},
+{
+"id": 26046888,
+"brand": "Dior",
+"name": "Dior Addict Lip Gllow 113 icy rosy",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 190,
+"stock": 1,
+"barcode": "3348901873543"
+},
+{
+"id": 26046898,
+"brand": "Haus",
+"name": "HAUS LABS BY LADY GAGA 070 fair neutral",
+"name_ru": null,
+"dept": "body",
+"vol": "30 ml",
+"type": "leavein",
+"need": "",
+"price": 260,
+"stock": 1,
+"barcode": "840073505862"
+},
+{
+"id": 26046909,
+"brand": "Makeup",
+"name": "MAKEUP BY MARIO blash and bronzer duo",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 180,
+"stock": 1,
+"barcode": "810050388399"
+},
+{
+"id": 26054718,
+"brand": "Yves",
+"name": "Yves Saint Lauren maskara (2 brun desinhibe)",
+"name_ru": null,
+"dept": "body",
+"vol": "8 ml",
+"type": "mask",
+"need": "",
+"price": 160,
+"stock": 1,
+"barcode": "3614273913799"
+},
+{
+"id": 26054722,
+"brand": "Huda",
+"name": "Huda beauty poudre libre easy bake duo (normal size)",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 220,
+"stock": 1,
+"barcode": "6294018410010"
+},
+{
+"id": 26054731,
+"brand": "Make",
+"name": "Make up for ever 600 anywhere caffeine",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 120,
+"stock": 1,
+"barcode": "3548752132879"
+},
+{
+"id": 26054733,
+"brand": "Make",
+"name": "Make up for ever 506 endless cacao",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 120,
+"stock": 1,
+"barcode": "3548752132855"
+},
+{
+"id": 26054828,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray",
+"name_ru": null,
+"dept": "body",
+"vol": "34 ml",
+"type": "styling",
+"need": "",
+"price": 110,
+"stock": 2
+},
+{
+"id": 26055318,
+"brand": "Balmain",
+"name": "hair parfume GINGER 1974",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 500,
+"stock": 1,
+"barcode": "8721225811463"
+},
+{
+"id": 26072488,
+"brand": "Osis",
+"name": "osis session extra strong",
+"name_ru": null,
+"dept": "body",
+"vol": "300 ml",
+"type": "leavein",
+"need": "",
+"price": 55,
+"stock": 1,
+"barcode": "4045787999365"
+},
+{
+"id": 26082684,
+"brand": "Pusy",
+"name": "PUSY tint sugar plum",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 55,
+"stock": 1,
+"barcode": "4660222454843"
+},
+{
+"id": 26082689,
+"brand": "Pusy",
+"name": "PUSY tint cold brew",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 55,
+"stock": 1,
+"barcode": "4660222454836"
+},
+{
+"id": 26082693,
+"brand": "Kiko",
+"name": "KIKO high pigment 020",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8059385008103"
+},
+{
 "id": 14176858,
 "brand": "GIGI",
 "name": "Aroma Essence Soap for Sensitive Skin",
@@ -3663,7 +3891,7 @@
 "vol": "250 ml",
 "type": "cream",
 "need": "",
-"price": 125,
+"price": 130,
 "stock": 1,
 "barcode": "7290011905286"
 },
@@ -3690,7 +3918,7 @@
 "type": "cream",
 "need": "dry",
 "price": 180,
-"stock": 3,
+"stock": 2,
 "barcode": "7290003568451",
 "img": "photos/p/14176870.jpg"
 },
@@ -3708,20 +3936,6 @@
 "barcode": "7290015443326"
 },
 {
-"id": 14176883,
-"brand": "GIGI",
-"name": "Nutri-Peptide Eye Cream",
-"name_ru": "Крем для век Nutri-Peptide",
-"dept": "face",
-"vol": "20 ml",
-"type": "eye",
-"need": "antiage",
-"price": 120,
-"stock": 1,
-"barcode": "7290015443364",
-"img": "photos/p/14176883.jpg"
-},
-{
 "id": 14178841,
 "brand": "GIGI",
 "name": "Aroma Essence Calendula Soap",
@@ -3733,20 +3947,6 @@
 "price": 95,
 "stock": 1,
 "barcode": "7290003568376"
-},
-{
-"id": 14178915,
-"brand": "GIGI",
-"name": "Vitamin E Serum",
-"name_ru": "Сыворотка с витамином E",
-"dept": "face",
-"vol": "30 ml",
-"type": "serum",
-"need": "dry",
-"price": 180,
-"stock": 1,
-"barcode": "7290003568475",
-"img": "photos/p/14178915.jpg"
 },
 {
 "id": 14178929,
@@ -3953,6 +4153,19 @@
 "img": "photos/p/18993892.jpg"
 },
 {
+"id": 18993970,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Calming Toner pH Balancer",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "toner",
+"need": "",
+"price": 160,
+"stock": 2,
+"barcode": "810866012860"
+},
+{
 "id": 18994012,
 "brand": "ZO Skin Health",
 "name": "Hydrating Crème",
@@ -3975,8 +4188,8 @@
 "vol": "16.6 g",
 "type": "peel",
 "need": "",
-"price": 95,
-"stock": 1,
+"price": 85,
+"stock": 2,
 "barcode": "810866010118",
 "img": "photos/p/19665708.jpg"
 },
@@ -3989,7 +4202,7 @@
 "vol": "",
 "type": "serum",
 "need": "acne",
-"price": 95,
+"price": 100,
 "stock": 2,
 "barcode": "7290016906509",
 "img": "photos/p/19970782.jpg"
@@ -4007,6 +4220,19 @@
 "stock": 1,
 "barcode": "810866012396",
 "img": "photos/p/20301502.jpg"
+},
+{
+"id": 20620245,
+"brand": "ZO Skin Health",
+"name": "Recovery Crème",
+"name_ru": "Восстанавливающий крем Recovery Crème",
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "sensitive",
+"price": 350,
+"stock": 1,
+"barcode": "810866015106"
 },
 {
 "id": 20620304,
@@ -4079,20 +4305,6 @@
 "img": "photos/p/21740447.jpg"
 },
 {
-"id": 21857776,
-"brand": "ZO Skin Health",
-"name": "Exfoliating Polish",
-"name_ru": "Отшелушивающий полироль для лица Exfoliating Polish",
-"dept": "face",
-"vol": "65 g",
-"type": "peel",
-"need": "",
-"price": 215,
-"stock": 1,
-"barcode": "810866010040",
-"img": "photos/p/21857776.jpg"
-},
-{
 "id": 21872800,
 "brand": "GIGI",
 "name": "Acnon Mild Soap for Sensitive Skin",
@@ -4118,6 +4330,19 @@
 "stock": 2,
 "barcode": "7290015443234",
 "img": "photos/p/21965207.jpg"
+},
+{
+"id": 21968503,
+"brand": "ZO Skin Health",
+"name": "Crème Régénératrice",
+"name_ru": "Регенерирующий крем Crème Régénératrice",
+"dept": "face",
+"vol": "50 ml",
+"type": "cream",
+"need": "antiage",
+"price": 320,
+"stock": 1,
+"barcode": "810866019524"
 },
 {
 "id": 22121343,
@@ -4168,7 +4393,7 @@
 "vol": "200 ml",
 "type": "cleanser",
 "need": "dry",
-"price": 115,
+"price": 120,
 "stock": 1,
 "barcode": "7290018221594"
 },
@@ -4240,19 +4465,6 @@
 "price": 230,
 "stock": 1,
 "barcode": "7290018221082"
-},
-{
-"id": 23260530,
-"brand": "GIGI",
-"name": "New Age G4 Night Cream",
-"name_ru": "Ночной крем New Age G4",
-"dept": "face",
-"vol": "",
-"type": "cream",
-"need": "antiage",
-"price": 260,
-"stock": 1,
-"barcode": "7290018221495"
 },
 {
 "id": 23982649,
@@ -4364,20 +4576,6 @@
 "img": "photos/p/25142649.jpg"
 },
 {
-"id": 25142655,
-"brand": "GIGI",
-"name": "New Age G4 Mega Oil Serum",
-"name_ru": "Масляная сыворотка New Age G4",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "antiage",
-"price": 110,
-"stock": 1,
-"barcode": "7290018221501",
-"img": "photos/p/25142655.jpg"
-},
-{
 "id": 25142666,
 "brand": "GIGI",
 "name": "Clear Tint Protect Serum SPF 30",
@@ -4467,7 +4665,7 @@
 "vol": "",
 "type": "spf",
 "need": "",
-"price": 150,
+"price": 160,
 "stock": 3,
 "barcode": "7290019465577"
 },
@@ -4512,6 +4710,19 @@
 "stock": 1,
 "barcode": "666151915756",
 "img": "photos/p/25369627.jpg"
+},
+{
+"id": 25597404,
+"brand": "ZO Skin Health",
+"name": "Enzymatic Peel",
+"name_ru": "Энзимный пилинг Enzymatic Peel",
+"dept": "face",
+"vol": "",
+"type": "peel",
+"need": "",
+"price": 250,
+"stock": 1,
+"barcode": "810866012433"
 },
 {
 "id": 25669126,
@@ -4680,19 +4891,6 @@
 "img": "photos/p/25895907.jpg"
 },
 {
-"id": 26031956,
-"brand": "GIGI",
-"name": "Pdrn Pure Limited Edition Matrix Cream",
-"name_ru": null,
-"dept": "face",
-"vol": "",
-"type": "cream",
-"need": "",
-"price": 320,
-"stock": 1,
-"barcode": "7290020278098"
-},
-{
 "id": 26031958,
 "brand": "GIGI",
 "name": "Skin Expert Chamomile Azulene Toner",
@@ -4701,9 +4899,126 @@
 "vol": "",
 "type": "toner",
 "need": "",
-"price": 120,
+"price": 130,
 "stock": 1,
 "barcode": "7290011905606"
+},
+{
+"id": 26081900,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Exfoliating Cleanser Normal To Oily Skin",
+"name_ru": null,
+"dept": "face",
+"vol": "200 ml",
+"type": "cleanser",
+"need": "",
+"price": 180,
+"stock": 3,
+"barcode": "810866016875"
+},
+{
+"id": 26081909,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Hydrating Cleanser Normal To dry Skin",
+"name_ru": null,
+"dept": "face",
+"vol": "200 ml",
+"type": "cleanser",
+"need": "",
+"price": 180,
+"stock": 2,
+"barcode": "810866018107"
+},
+{
+"id": 26081912,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Hydrating Cleanser Normal To dry Skin",
+"name_ru": null,
+"dept": "face",
+"vol": "60 ml",
+"type": "cleanser",
+"need": "",
+"price": 85,
+"stock": 2,
+"barcode": "810866018114"
+},
+{
+"id": 26081915,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Gentle Cleanser all skin type",
+"name_ru": null,
+"dept": "face",
+"vol": "60 ml",
+"type": "cleanser",
+"need": "",
+"price": 85,
+"stock": 2,
+"barcode": "810866017643"
+},
+{
+"id": 26081919,
+"brand": "ZO Skin Health",
+"name": "ZEIN OBAGI Soothing hudro mist",
+"name_ru": null,
+"dept": "face",
+"vol": "100 ml",
+"type": "cream",
+"need": "",
+"price": 195,
+"stock": 1,
+"barcode": "810866012440"
+},
+{
+"id": 26081955,
+"brand": "ZO Skin Health",
+"name": "Exfoliating Polish",
+"name_ru": null,
+"dept": "face",
+"vol": "65 g",
+"type": "cream",
+"need": "",
+"price": 195,
+"stock": 1,
+"barcode": "810866012761"
+},
+{
+"id": 26081961,
+"brand": "ZO Skin Health",
+"name": "Complexion reneval pads 30pads",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "peel",
+"need": "",
+"price": 110,
+"stock": 1,
+"barcode": "810866018190"
+},
+{
+"id": 26081966,
+"brand": "ZO Skin Health",
+"name": "Complexion reneval pads 60pads",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "peel",
+"need": "",
+"price": 180,
+"stock": 1,
+"barcode": "810866012877"
+},
+{
+"id": 26081968,
+"brand": "ZO Skin Health",
+"name": "Coil control pads 30pads",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "peel",
+"need": "",
+"price": 195,
+"stock": 2,
+"barcode": "810866012884"
 },
 {
 "id": 25494550,
@@ -4809,7 +5124,7 @@
 "type": "styling",
 "need": "shine",
 "price": 125,
-"stock": 1,
+"stock": 0,
 "barcode": "633911855270",
 "img": "photos/p/25494332.jpg"
 },
@@ -5664,7 +5979,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 70,
-"stock": 6,
+"stock": 5,
 "barcode": "6961136589989",
 "img": "https://mocheqi.ru/assets/images/217428027-917631778834596-6055637849160414582-n-816x816.webp",
 "best": 22
@@ -5885,7 +6200,7 @@
 "type": "conditioner",
 "need": "shine",
 "price": 80,
-"stock": 3,
+"stock": 2,
 "barcode": "8004608293149",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-70022SLC-DEDE-COND-250ML-8004608302001-1.jpg?v=1777561551",
 "alt_ids": [
@@ -5902,7 +6217,7 @@
 "type": "conditioner",
 "need": "shine",
 "price": 100,
-"stock": 3,
+"stock": 2,
 "barcode": "8004608266495",
 "img": "https://davines.ru/upload/iblock/1de/w2hbmpinqni9z54knqht9syc7a4zaniu.jpg",
 "best": 6
@@ -6129,7 +6444,7 @@
 "type": "styling",
 "need": "volume",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608258346",
 "img": "https://davines.ru/upload/iblock/441/h4q9jbev020i0a0wd0lg89z2yesa0ijt.jpg"
 },
@@ -6515,7 +6830,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 90,
-"stock": 2,
+"stock": 0,
 "barcode": "8004608247630",
 "img": "https://davines.ru/upload/iblock/427/6h7g3l48bddx00zyuh0b09y1k1upvmr1.png",
 "best": 3
@@ -6779,7 +7094,7 @@
 "type": "styling",
 "need": "curls",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608284604",
 "img": "https://davines.ru/upload/iblock/d07/umiayre28q0tsb2zkunh6rh4bq8n4o41.jpg",
 "alt_ids": [
@@ -6922,7 +7237,7 @@
 "type": "leavein",
 "need": "volume",
 "price": 65,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608286417",
 "img": "https://davines.ru/upload/iblock/e3f/cxta88xwk2vw3e90thoyfhg2xrlqk3hm.jpg",
 "alt_ids": [
@@ -7006,7 +7321,7 @@
 "type": "styling",
 "need": "volume",
 "price": 80,
-"stock": 7,
+"stock": 5,
 "barcode": "8004608248941",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-87154-this-is-a-dry-texturizer-250ml-8004608288817-1_1.jpg?v=1760460117",
 "best": 10
@@ -7633,7 +7948,7 @@
 "type": "leavein",
 "need": "shine",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608286967",
 "img": "https://davines.ru/upload/iblock/67c/y0iidwd001ae3cpov6mitjmpgcyr7ofy.jpg"
 },
@@ -7647,7 +7962,7 @@
 "type": "styling",
 "need": "volume",
 "price": 60,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608265993",
 "img": "https://davines.ru/upload/iblock/79b/rwlnd6ef8sv9ke5r334rgjpv1u9wjpwk.jpg"
 },
@@ -7661,7 +7976,7 @@
 "type": "styling",
 "need": "hold",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608250623",
 "img": "https://davines.ru/upload/iblock/b5a/wv6xg36i4qhlduhqkhmz7b4ks3ak9rbc.jpg"
 },
@@ -7992,7 +8307,7 @@
 "type": "shampoo",
 "need": "hairloss",
 "price": 80,
-"stock": 1,
+"stock": 2,
 "barcode": "8054726578512",
 "alt_ids": [
 21179968
@@ -8293,7 +8608,7 @@
 "type": "shampoo",
 "need": "",
 "price": 73,
-"stock": 1,
+"stock": 2,
 "barcode": "8054726578499",
 "img": "photos/p/14054579.jpg"
 },
@@ -8457,7 +8772,7 @@
 "type": "styling",
 "need": "hold",
 "price": 75,
-"stock": 2,
+"stock": 3,
 "barcode": "8054726573876",
 "img": "photos/p/14054594.jpg",
 "alt_ids": [
@@ -8645,7 +8960,7 @@
 "type": "styling",
 "need": "hold",
 "price": 70,
-"stock": 0,
+"stock": 1,
 "barcode": "8054726577348"
 },
 {
@@ -8770,7 +9085,7 @@
 "barcode": "8054726572343"
 },
 {
-"id": 25260812,
+"id": 24032795,
 "brand": "Philip Martin's",
 "name": "Maple Aqua Wash",
 "name_ru": "Шампунь для увлажнения Maple Aqua Wash",
@@ -8779,10 +9094,10 @@
 "type": "shampoo",
 "need": "dry",
 "price": 90,
-"stock": 0,
+"stock": 1,
 "barcode": "8057587040914",
 "alt_ids": [
-24032795
+25260812
 ]
 },
 {
@@ -9698,7 +10013,7 @@
 "type": "shampoo",
 "need": "hairloss",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636858033",
 "img": "photos/p/20692196.jpg"
 },
@@ -9820,7 +10135,7 @@
 "type": "serum",
 "need": "hairloss",
 "price": 330,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636858002",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/685/8002/front_fr.3.400.jpg"
 },
@@ -10000,7 +10315,7 @@
 "type": "shampoo",
 "need": "dry",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637154943",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/715/4943/front_fr.3.400.jpg"
 },
@@ -10014,7 +10329,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 190,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637154981"
 },
 {
@@ -10988,7 +11303,7 @@
 "type": "accessory",
 "need": "",
 "price": 380,
-"stock": 0,
+"stock": 1,
 "barcode": "8720791750800"
 },
 {
@@ -11124,7 +11439,7 @@
 "type": "accessory",
 "need": "",
 "price": 380,
-"stock": 0,
+"stock": 1,
 "barcode": "8720791751968"
 },
 {
@@ -11137,7 +11452,7 @@
 "type": "accessory",
 "need": "",
 "price": 240,
-"stock": 1,
+"stock": 0,
 "barcode": "8720246240252"
 },
 {
@@ -11573,7 +11888,7 @@
 "type": "accessory",
 "need": "",
 "price": 195,
-"stock": 1,
+"stock": 2,
 "barcode": "8719638146654"
 },
 {
@@ -12515,7 +12830,7 @@
 "type": "styling",
 "need": "hold",
 "price": 65,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124542"
 },
 {
@@ -12589,7 +12904,7 @@
 "type": "styling",
 "need": "hold",
 "price": 90,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124580"
 },
 {
@@ -12654,7 +12969,7 @@
 "type": "styling",
 "need": "hold",
 "price": 95,
-"stock": 1,
+"stock": 2,
 "barcode": "8719281124344"
 },
 {
@@ -12856,7 +13171,7 @@
 "type": "styling",
 "need": "hold",
 "price": 65,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124283",
 "img": "https://images.openbeautyfacts.org/images/products/871/928/112/4283/front_fr.5.400.jpg"
 },
@@ -12870,7 +13185,7 @@
 "type": "styling",
 "need": "hold",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124627"
 },
 {
@@ -12962,7 +13277,7 @@
 "type": "leavein",
 "need": "heat",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124214"
 },
 {
@@ -13029,7 +13344,7 @@
 "type": "styling",
 "need": "shine",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124641"
 },
 {
@@ -13620,7 +13935,7 @@
 "type": "styling",
 "need": "hold",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "barcode": "8719281124665"
 },
 {
@@ -13758,7 +14073,7 @@
 "type": "styling",
 "need": "volume",
 "price": 65,
-"stock": 1,
+"stock": 0,
 "barcode": "8719281124504",
 "img": "photos/p/24334101.jpg"
 },
@@ -14612,7 +14927,7 @@
 "type": "leavein",
 "need": "repair",
 "price": 110,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636977307",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/697/7307/front_fr.3.400.jpg"
 },
@@ -14626,7 +14941,7 @@
 "type": "conditioner",
 "need": "repair",
 "price": 95,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636976119",
 "img": "photos/p/20181964.jpg"
 },
@@ -14653,7 +14968,7 @@
 "type": "mask",
 "need": "repair",
 "price": 125,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636976072",
 "img": "photos/p/13967448.jpg"
 },
@@ -15188,7 +15503,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 100,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637268527",
 "img": "photos/p/24468638.jpg"
 },
@@ -15741,6 +16056,58 @@
 "price": 70,
 "stock": 0,
 "barcode": "8004608251842"
+},
+{
+"id": 26055312,
+"brand": "Balmain",
+"name": "hair parfume VETIVER 1974",
+"name_ru": "Несмываемый уход для восстановления hair parfume VETIVER 1974",
+"dept": "hair",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 500,
+"stock": 1,
+"barcode": "8720791753078"
+},
+{
+"id": 26055314,
+"brand": "Balmain",
+"name": "hair parfume CARDAMON 1974",
+"name_ru": "Несмываемый уход для восстановления hair parfume CARDAMON 1974",
+"dept": "hair",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 500,
+"stock": 1,
+"barcode": "8721225810633"
+},
+{
+"id": 26070131,
+"brand": "Keune",
+"name": "steel lock extrreme hold hairspray 72h",
+"name_ru": "Лак для восстановления steel lock extrreme hold 72h",
+"dept": "hair",
+"vol": "",
+"type": "styling",
+"need": "",
+"price": 90,
+"stock": 1,
+"barcode": "8719281138747"
+},
+{
+"id": 26070150,
+"brand": "Balmain",
+"name": "5week enriching hair treatment",
+"name_ru": "Несмываемый уход для восстановления 5week enriching hair treatment",
+"dept": "hair",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 120,
+"stock": 1,
+"barcode": "8719874331692"
 }
 ]
 }
