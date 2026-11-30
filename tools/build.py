@@ -234,6 +234,7 @@ def build_services():
         if not x['title']: continue
         n=split3(x['title']); n.update(I18N.get(str(x['id']),{}))
         out.append(dict(id=x['id'],cat=x['category_id'],n=n,pmin=x['price_min'],pmax=x['price_max'],dur=x['duration'],w=x.get('weight',0),p=POP.get(str(x['id']),0)))
+        if x.get('nob'): out[-1]['nob']=1
     used={x['cat'] for x in out}
     cl=[dict(id=c['id'],n=split3(c['title']),w=c.get('weight',0)) for c in d['categories'] if c['id'] in used]
     data=dict(categories=cl,services=out)

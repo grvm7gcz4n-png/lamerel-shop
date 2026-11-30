@@ -15,6 +15,11 @@ BRAND_CATEGORIES = {            # категория Altegio -> бренд на 
     790220: 'ZO Skin Health', 983813: 'Dermalogica', 602624: 'GIGI', 1018100: 'iS Clinical',   # уход за лицом
 }
 SKIP_CATEGORIES = {599210, 614591}   # сертификаты, абонементы
+# категории услуг, которых нет в онлайн-записи, но которые показываем на сайте (запись через администратора)
+EXTRA_SERVICE_CATEGORIES = {
+    13903235: 'დიოდური ლაზერული ეპილაცია (ქალის ზონები) / Диодная лазерная эпиляция (женские зоны) / Diode Laser Hair Removal for Women',
+    6543931: 'დიოდური ლაზერული ეპილაცია / Диодная лазерная эпиляция / Diode Laser Hair Removal',
+}
 BASES = ['https://api.alteg.io/api/v1']
 ACCEPTS = ['application/vnd.api.v2+json', 'application/json']
 
@@ -68,9 +73,10 @@ def sync_services(auth):
         source = 'company/services'
     if services: log('Поля услуги: ' + ', '.join(sorted(services[0].keys())))
     # полные названия «ქართული / Русский / English» из настроек услуг (в онлайн-записи бывают сокращённые)
-    full = {}
+    full, allsv = {}, []
     try:
-        for x in unwrap(call('GET', f'/company/{LOCATION}/services', auth)) or []:
+        allsv = unwrap(call('GET', f'/company/{LOCATION}/services', auth)) or []
+        for x in allsv:
             full[x.get('id')] = (x.get('title') or '').strip()
         log(f'Полных названий услуг: {len(full)}')
     except Exception as e:
@@ -78,12 +84,23 @@ def sync_services(auth):
     for x in services:
         t = full.get(x.get('id'))
         if t and t.count('/') >= (x.get('title') or '').count('/'): x['title'] = t
+    # услуги из EXTRA_SERVICE_CATEGORIES, которых нет в онлайн-записи
+    have = {x.get('id') for x in services}
+    extra = [dict(x, nob=1) for x in allsv if x.get('category_id') in EXTRA_SERVICE_CATEGORIES
+             and x.get('id') not in have and x.get('active') not in (0, False)]
+    if extra:
+        services = list(services) + extra
+        known = {c.get('id') for c in cats}
+        cats = list(cats) + [dict(id=cid, title=t, weight=3) for cid, t in EXTRA_SERVICE_CATEGORIES.items()
+                             if cid not in known and any(x.get('category_id') == cid for x in extra)]
+        log(f'Услуг без онлайн-записи (диод и др.): {len(extra)}')
     keep = []
     for x in services:
         if x.get('active') in (0, False): continue
         keep.append(dict(id=x.get('id'), title=(x.get('title') or x.get('booking_title') or '').strip(),
                          category_id=x.get('category_id'), price_min=x.get('price_min') or 0, price_max=x.get('price_max') or 0,
                          duration=x.get('seance_length') or x.get('duration') or 0, weight=x.get('weight') or 0))
+        if x.get('nob'): keep[-1]['nob'] = 1
     kc = [dict(id=c.get('id'), title=(c.get('title') or '').strip(), weight=c.get('weight') or 0) for c in cats]
     json.dump(dict(source=source, services=keep, categories=kc), open(os.path.join(ROOT, 'tools/services_live.json'), 'w'),
               ensure_ascii=False, indent=0, sort_keys=True)

@@ -648,7 +648,9 @@ function renderSalon(){
       svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,(S.dir!=='all')||q)).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
   </div>${contactsHTML()}`;
 }
-const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${durFmt(x.dur)}</small>`:''}</div><div class="svp">${priceFmt(x)}</div><a class="svb" href="${bookSvc(x.id)}" target="_blank" rel="noopener">${L.bookS}</a></li>`;
+const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${durFmt(x.dur)}</small>`:''}</div><div class="svp">${priceFmt(x)}</div><a class="svb" href="${x.nob?waSvc(x):bookSvc(x.id)}" target="_blank" rel="noopener">${L.bookS}</a></li>`;
+// услуги без онлайн-записи (диод): запись через WhatsApp администратора
+const waSvc=x=>'https://wa.me/'+PHONE_RAW.slice(1)+'?text='+encodeURIComponent(h().waText+' '+(c=>c?svN(c)+': ':'')((SV.categories||[]).find(c=>c.id===x.cat))+svN(x));
 function svCatHTML(c,list,open,name){
   const L=h(),xs=list.filter(x=>x.cat===c.id);
   return `<details class="svcat"${open?' open':''}><summary><h3>${esc(name||svN(c))}<span>${xs.length}</span></h3></summary><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`;
