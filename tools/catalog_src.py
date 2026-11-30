@@ -1754,3 +1754,19 @@ FACE.update({
  25895896:('Acnon Blemish Cover Stick','serum','acne','Маскирующий карандаш Acnon'),
  25895907:('Acnon Triple Acid Rapid Wipes','peel','acne','Салфетки с тремя кислотами Acnon'),
 })
+# ZO Skin Health — новые позиции (ноябрь 2026)
+FACE.update({
+ 18993970:('Calming Toner pH Balancer','toner','sensitive','Успокаивающий тоник Calming Toner'),
+ 20620245:('Recovery Crème','cream','sensitive','Восстанавливающий крем Recovery Crème'),
+ 21968503:('Crème Régénératrice','cream','antiage','Регенерирующий крем Crème Régénératrice'),
+ 25597404:('Enzymatic Peel','peel','','Энзимный пилинг Enzymatic Peel'),
+ 26081900:('Exfoliating Cleanser for Normal to Oily Skin','cleanser','acne','Отшелушивающее средство для умывания для нормальной и жирной кожи'),
+ 26081909:('Hydrating Cleanser for Normal to Dry Skin','cleanser','dry','Увлажняющее средство для умывания для нормальной и сухой кожи'),
+ 26081912:('Hydrating Cleanser for Normal to Dry Skin','cleanser','dry','Увлажняющее средство для умывания для нормальной и сухой кожи'),
+ 26081915:('Gentle Cleanser for All Skin Types','cleanser','sensitive','Мягкое средство для умывания для всех типов кожи'),
+ 26081919:('Soothing Hydrating Mist','toner','sensitive','Успокаивающий увлажняющий мист'),
+ 26081955:('Exfoliating Polish','peel','','Отшелушивающий скраб Exfoliating Polish'),
+ 26081961:('Complexion Renewal Pads, 30 pads','peel','','Обновляющие диски Complexion Renewal Pads, 30 шт.'),
+ 26081966:('Complexion Renewal Pads, 60 pads','peel','','Обновляющие диски Complexion Renewal Pads, 60 шт.'),
+ 26081968:('Oil Control Pads, 30 pads','peel','acne','Диски для контроля жирности Oil Control Pads, 30 шт.'),
+})
