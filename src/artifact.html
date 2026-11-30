@@ -305,6 +305,11 @@ nav.sitenav a.booklink{margin-left:auto;background:var(--accent);color:#fff}
 .cont a.btn{color:#fff;margin-top:6px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #salon>.wrap.sec.onedir{padding-bottom:calc(100vh - 260px)}
+#waFab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;width:58px;height:58px;border-radius:50%;
+  background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(37,211,102,.45);animation:waGlow 2s ease-in-out infinite}
+#waFab:active{transform:scale(.94)}
+@keyframes waGlow{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 6px 18px rgba(37,211,102,.4)}50%{box-shadow:0 0 0 12px rgba(37,211,102,0),0 6px 22px rgba(37,211,102,.6)}}
+@media (prefers-reduced-motion:reduce){#waFab{animation:none}}
 .dirrow{gap:0;margin:0 0 14px;flex-direction:column;flex-wrap:nowrap;align-items:flex-start}
 .di{margin-right:5px;font-size:15px}
 .dchip{font-weight:700!important;color:var(--ink)!important;opacity:1!important;font-size:16px!important;padding:4px 0!important;margin-right:12px!important}
@@ -775,7 +780,7 @@ function placeOrder(){
 document.addEventListener('click',e=>{
   const el=e.target.closest('button,a');if(!el)return;const d=el.dataset;if(el.classList.contains('ban'))e.preventDefault();
   if((d.dept||d.cat||d.brand||el.id==='favBtn')&&view()!=='shop'){history.pushState(null,'','#shop');route();window.scrollTo(0,0)}
-  if(d.lang){S.lang=d.lang;ls.set('lml-lang',S.lang);const lp=$('#langPick');if(lp)lp.remove();document.documentElement.lang=S.lang==='ka'?'ka':S.lang;renderStatic();renderGrid();refreshP();if(!$('#drawer').hidden)renderCart()}
+  if(d.lang){S.lang=d.lang;ls.set('lml-lang',S.lang);const lp=$('#langPick');if(lp)lp.remove();document.documentElement.lang=S.lang==='ka'?'ka':S.lang;renderStatic();renderGrid();refreshP();if(!$('#drawer').hidden)renderCart();const wf=$('#waFab');if(wf)wf.href=waLink()}
   else if(d.dept){S.dept=d.dept;S.cat='all';S.brand='all';renderStatic();renderGrid();if(el.closest('#hero'))$('#catalog').scrollIntoView({behavior:'smooth'})}
   else if(d.cat){S.cat=d.cat;renderStatic();renderGrid()}
   else if(d.brand){S.brand=d.brand;renderStatic();renderGrid()}
@@ -1177,6 +1182,10 @@ document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classL
 function route(){
   const v=view();
   const show=(sel,on)=>{const e=$(sel);if(e)e.hidden=!on};
+  let fab=$('#waFab');
+  if(!fab){fab=document.createElement('a');fab.id='waFab';fab.target='_blank';fab.rel='noopener';fab.setAttribute('aria-label','WhatsApp');
+    fab.innerHTML=WA_ICON.replace('width="20" height="20"','width="30" height="30"');document.body.appendChild(fab)}
+  fab.href=waLink();fab.hidden=!(v==='home'||v==='salon');
   show('#home',v==='home');show('#salon',v==='salon');show('#catalog',v==='shop');show('#pview',v==='product');
   show('.brands',v==='shop'||v==='product');show('nav.cats',v==='shop'||v==='product');show('section.band',v==='shop'||v==='product');
   if(v==='home')renderHome();
