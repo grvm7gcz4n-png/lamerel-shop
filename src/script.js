@@ -542,6 +542,7 @@ const DIRS=[
  {k:'offers',ic:'🎁',n:{ru:'Спецпредложения',ka:'სპეც. შეთავაზებები',en:'Special offers'},c:[13490722]},
  {k:'laser',ic:'✨',n:{ru:'Лазерная эпиляция',ka:'ლაზერული ეპილაცია',en:'Laser hair removal'},c:[7239117,7239112,12906472,13644329,6543931,13903235]},
  {k:'electro',ic:'⚡',n:{ru:'Электроэпиляция',ka:'ელექტროეპილაცია',en:'Electrolysis'},c:[13234291]},
+ {k:'sol',ic:'☀️',n:{ru:'Коллагеновый солярий',ka:'კოლაგენური სოლარიუმი',en:'Collagen solarium'},c:[12906473]},
  {k:'hair',ic:'💇‍♀️',n:{ru:'Волосы',ka:'თმა',en:'Hair'},c:[13489348,10853988]},
  {k:'nails',ic:'💅',n:{ru:'Маникюр и педикюр',ka:'მანიკიური და პედიკიური',en:'Manicure & pedicure'},c:[7239103]},
  {k:'podo',ic:'🦶',n:{ru:'Подология',ka:'პოდოლოგია',en:'Podiatry'},c:[13534059]},
@@ -551,8 +552,7 @@ const DIRS=[
  {k:'brows',ic:'🖌️',n:{ru:'Брови',ka:'წარბები',en:'Brows'},c:[7171915]},
  {k:'lashes',ic:'👁️',n:{ru:'Ресницы',ka:'წამწამები',en:'Lashes'},c:[7171916]},
  {k:'pmu',ic:'✍️',n:{ru:'Перманентный макияж',ka:'პერმანენტული მაკიაჟი',en:'Permanent make-up'},c:[7239104]},
- {k:'makeup',ic:'💄',n:{ru:'Макияж',ka:'მაკიაჟი',en:'Make-up'},c:[7239108]},
- {k:'sol',ic:'☀️',n:{ru:'Коллагеновый солярий',ka:'კოლაგენური სოლარიუმი',en:'Collagen solarium'},c:[12906473]}
+ {k:'makeup',ic:'💄',n:{ru:'Макияж',ka:'მაკიაჟი',en:'Make-up'},c:[7239108]}
 ];
 let SV=null;S.dir='all';S.lsub='all';
 const LASERS=[
@@ -649,6 +649,7 @@ function renderSalon(){
     <div class="sec-h svh"><h2>${L.svcT}</h2><a class="btn pri sm" href="${BOOK}" target="_blank" rel="noopener">${L.bookBtn}</a></div>
     <div class="subrow dirrow">${['all',...dirs.map(d=>d.k)].map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
     <p class="svnote">${L.svcNote}</p>
+    ${S.dir==='sol'&&!q?solIntro():''}
     ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
       svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,(S.dir!=='all')||q)).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
   </div>${contactsHTML()}`;
@@ -687,6 +688,12 @@ function svRank(x){
   return /\+/.test(t)?10:99;
 }
 function svSort(a,b){const ra=svRank(a),rb=svRank(b);if(ra!==rb)return ra-rb;if(ra===10)return (b.pmin||0)-(a.pmin||0);return (b.p||0)-(a.p||0)||(a.w||0)-(b.w||0)||svN(a).localeCompare(svN(b))}
+// коллагеновый солярий: описание над списком услуг
+const SOLD={ru:{t:'Коллагеновый солярий Eva Eurosun',p:['Новейший полуоткрытый солярий Eva Eurosun: в нём комфортно даже тем, кто не любит закрытые кабины.','Загар ложится мягко и ровно, а коллагеновые лампы ухаживают за кожей во время сеанса.'],r:'Для первого загара рекомендуем от 13 минут.'},
+ ka:{t:'კოლაგენური სოლარიუმი Eva Eurosun',p:['უახლესი ნახევრად ღია სოლარიუმი Eva Eurosun: კომფორტულია მათთვისაც, ვისაც დახურული კაბინა არ უყვარს.','რუჯი რბილად და თანაბრად ეკვრის კანს, კოლაგენის ნათურები კი სეანსის დროს კანს უვლის.'],r:'პირველი რუჯისთვის გირჩევთ 13 წუთიდან.'},
+ en:{t:'Eva Eurosun collagen solarium',p:['The latest semi-open Eva Eurosun solarium — comfortable even if you don’t like closed tanning beds.','The tan develops softly and evenly, while collagen lamps care for your skin during the session.'],r:'For your first tan we recommend from 13 minutes.'}};
+function solIntro(){const L=SOLD[S.lang]||SOLD.ru;
+  return `<div class="lz"><div class="lz-c"><span class="lz-w">Eva Eurosun</span><h4>${L.t}</h4>${L.p.map(x=>`<p>${x}</p>`).join('')}<p><b>${L.r}</b></p></div></div>`}
 function laserIntro(svs){
   const L=LH[S.lang];
   return `<div class="lz"><h3 class="lz-t">${L.t}</h3><p class="lz-p">${L.p}</p>
