@@ -992,6 +992,10 @@ en:{home:'Home',bookShort:'Book',salon:'Services',shop:'Shop',book:'Book online'
  svcEmpty:'The service list is coming soon. You can book online or by phone.'}
 };
 // направления: группы категорий Altegio
+// категории Altegio, которые не показываем на сайте (восковая депиляция)
+const HIDE_CATS=[7239107,12906474];
+// свои названия категорий на сайте
+const CAT_N={7171919:{ru:'Депиляция нитью',ka:'ძაფით ეპილაცია',en:'Threading'}};
 const DIRS=[
  {k:'offers',ic:'🎁',n:{ru:'Спецпредложения',ka:'სპეც. შეთავაზებები',en:'Special offers'},c:[13490722]},
  {k:'laser',ic:'✨',n:{ru:'Лазерная эпиляция',ka:'ლაზერული ეპილაცია',en:'Laser hair removal'},c:[7239117,7239112,12906472,13644329,6543931,13903235]},
@@ -1000,9 +1004,10 @@ const DIRS=[
  {k:'nails',ic:'💅',n:{ru:'Маникюр и педикюр',ka:'მანიკიური და პედიკიური',en:'Manicure & pedicure'},c:[7239103]},
  {k:'podo',ic:'🦶',n:{ru:'Подология',ka:'პოდოლოგია',en:'Podiatry'},c:[13534059]},
  {k:'cosm',ic:'💉',n:{ru:'Косметология',ka:'კოსმეტოლოგია',en:'Cosmetology'},c:[7072531,10853987,13292037]},
- {k:'wax',ic:'🍯',n:{ru:'Депиляция воском и нитью',ka:'ცვილით და ძაფით დეპილაცია',en:'Waxing & threading'},c:[7239107,12906474,7171919]},
+ {k:'thread',ic:'🧵',n:{ru:'Депиляция нитью',ka:'ძაფით ეპილაცია',en:'Threading'},c:[7171919]},
  {k:'massage',ic:'💆‍♀️',n:{ru:'Массаж и коррекция тела',ka:'მასაჟი და სხეულის კორექცია',en:'Massage & body'},c:[7072522]},
- {k:'brows',ic:'👁️',n:{ru:'Брови и ресницы',ka:'წარბები და წამწამები',en:'Brows & lashes'},c:[7171915,7171916]},
+ {k:'brows',ic:'🖌️',n:{ru:'Брови',ka:'წარბები',en:'Brows'},c:[7171915]},
+ {k:'lashes',ic:'👁️',n:{ru:'Ресницы',ka:'წამწამები',en:'Lashes'},c:[7171916]},
  {k:'pmu',ic:'✍️',n:{ru:'Перманентный макияж',ka:'პერმანენტული მაკიაჟი',en:'Permanent make-up'},c:[7239104]},
  {k:'makeup',ic:'💄',n:{ru:'Макияж',ka:'მაკიაჟი',en:'Make-up'},c:[7239108]},
  {k:'sol',ic:'☀️',n:{ru:'Коллагеновый солярий',ka:'კოლაგენური სოლარიუმი',en:'Collagen solarium'},c:[12906473]}
@@ -1089,7 +1094,7 @@ const lzSex=c=>/мужск|мужчин|♂/.test(c.n.ru)?'♂':'♀';
 function renderSalon(){
   const L=h();
   if(!SV){$('#salon').innerHTML=`<div class="wrap sec"><p class="empty">${L.svcLoading}</p></div>`;return}
-  const cats=SV.categories||[],svs=SV.services||[];
+  const cats=SV.categories||[],svs=(SV.services||[]).filter(x=>!HIDE_CATS.includes(x.cat));
   const q=S.q.trim().toLowerCase();
   const dirOf=c=>(DIRS.find(d=>d.c.includes(c))||{k:'other'}).k;
   const dirs=DIRS.filter(d=>svs.some(x=>d.c.includes(x.cat)));
@@ -1111,7 +1116,7 @@ const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${
 const waSvc=x=>'https://wa.me/'+PHONE_RAW.slice(1)+'?text='+encodeURIComponent(h().waText+' '+(c=>c?svN(c)+': ':'')((SV.categories||[]).find(c=>c.id===x.cat))+svN(x));
 function svCatHTML(c,list,open,name){
   const L=h(),xs=list.filter(x=>x.cat===c.id);
-  return `<details class="svcat"${open?' open':''}><summary><h3>${esc(name||svN(c))}<span>${xs.length}</span></h3></summary><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`;
+  return `<details class="svcat"${open?' open':''}><summary><h3>${esc(name||(CAT_N[c.id]?CAT_N[c.id][S.lang]:svN(c)))}<span>${xs.length}</span></h3></summary><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`;
 }
 // лазерная эпиляция — одна категория, внутри: александрит ♀, александрит ♂, неодим ♀/♂, диод
 const lzName=c=>svN(c).replace(/[♂♀✴\uFE0F]/g,'').replace(/\s+/g,' ').replace(/\s+\)/,')').trim();
