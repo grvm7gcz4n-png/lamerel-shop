@@ -140,13 +140,15 @@ DIRS = [
 ]
 CAT_OVERRIDE = {7171919: {'ru': 'Депиляция нитью', 'ka': 'ძაფით ეპილაცია', 'en': 'Threading'}}
 
-SEO_CSS = """.seo{padding-block:8px 40px;max-width:860px}
+SEO_CSS = """.solc{background-image:linear-gradient(180deg,rgba(28,8,22,0) 0%,rgba(28,8,22,.15) 28%,rgba(28,8,22,.82) 52%,rgba(28,8,22,.92) 100%),url(/photos/solarium_eva.jpg)!important}
+@media (min-width:761px){.solc{background:linear-gradient(90deg,rgba(28,8,22,.92) 0%,rgba(28,8,22,.8) 45%,rgba(28,8,22,.1) 100%),url(/photos/solarium_eva.jpg) right center/58% auto no-repeat,#1c0816!important}}
+.seo .lzh{border:0;margin:26px 0 0;padding:0}.seo .svcat h3{margin:0}
+.seo{padding-block:8px 40px;max-width:860px}
 .seo h1{font-family:var(--wordmark);font-weight:600;font-size:clamp(24px,5.5vw,36px);line-height:1.15;margin:22px 0 12px;letter-spacing:-.01em}
 .seo .intro p{margin:0 0 12px;font-size:16px;line-height:1.55}.seo .cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
 .seo .btn{border-radius:999px}.seo .btn.wa{background:#25D366;border-color:#25D366;color:#fff}
 .seo h2{font-size:17px;margin:30px 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
-.seo ul{list-style:none;margin:0;padding:0}.seo li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-.seo li b{white-space:nowrap}.seo small{color:var(--muted)}.seo .note{color:var(--muted);font-size:13px;margin-top:14px}
+.seo small{color:var(--muted)}.seo .note{color:var(--muted);font-size:13px;margin-top:14px}
 .seo .more{margin:30px 0 10px}.seo .more a{display:inline-block;margin:0 14px 8px 0;color:var(--accent)}
 .announce .langs a{color:inherit;text-decoration:none;opacity:.6;padding:0 4px;font-weight:600}.announce .langs a[aria-current="true"]{opacity:1;text-decoration:underline;text-underline-offset:4px}
 .search input{width:100%}"""
@@ -186,21 +188,67 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
     h1, desc, intro = txt[lang]
     url = url_of(lang, slug)
     blocks, offers = [], []
-    for cid in cats:
+    UIJ = SEO_UI
+    bookS = {'ru': 'Записаться', 'ka': 'ჩაწერა', 'en': 'Book'}[lang]
+    wa_txt = WA + '?text='
+
+    def svc_list(cid):
         xs = [x for x in sv if x['cat'] == cid]
-        if not xs: continue
-        xs.sort(key=lambda x: (-(x.get('p') or 0), x.get('w') or 0))
+        def rank(x):   # лазер: сначала комплексы XL, L, M, S, XS, затем наборы зон, затем отдельные зоны (как на главной)
+            if slug != 'laser-epilation': return 99
+            t = (x['n'].get('ru') or '') + ' ' + (x['n'].get('en') or '')
+            m = re.search(r'(^|\s)(XL|XS|L|M|S)\s+(комплекс|complex)', t, re.I)
+            if m: return ['XL', 'L', 'M', 'S', 'XS'].index(m.group(2).upper())
+            return 10 if '+' in t else 99
+        xs.sort(key=lambda x: (rank(x), -(x.get('pmin') or 0) if rank(x) == 10 else 0, -(x.get('p') or 0), x.get('w') or 0))
         lis = ''
         for x in xs:
             nm = x['n'].get(lang) or x['n'].get('ru') or ''
             d = dur(x.get('dur'), U)
-            lis += f"<li><span>{esc(nm)}{(' <small>' + d + '</small>') if d else ''}</span><b>{price(x, U)}</b></li>"
+            href = (WA + '?text=' + __import__('urllib.parse', fromlist=['quote']).quote(U['wa'] + ' ' + nm)) if x.get('nob') else f'{BOOK}company/231935/personal/select-master?o=s{x["id"]}'
+            lis += (f'<li><div class="svn">{esc(nm)}{("<small>" + d + "</small>") if d else ""}</div><div class="svp">{price(x, U)}</div>'
+                    f'<a class="svb" href="{href}" target="_blank" rel="noopener">{bookS}</a></li>')
             o = {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': nm}, 'priceCurrency': 'GEL'}
             if x.get('pmin') or x.get('pmax'): o['price'] = x.get('pmin') or x.get('pmax')
             offers.append(o)
-        cn = CAT_OVERRIDE.get(cid, {}).get(lang) or (cats_n.get(cid) or {}).get(lang) or (cats_n.get(cid) or {}).get('ru') or ''
-        blocks.append(f'<h2>{esc(cn)}</h2><ul>{lis}</ul>')
-    if not blocks: return None
+        return xs, lis
+
+    def cat_name(cid):
+        return CAT_OVERRIDE.get(cid, {}).get(lang) or (cats_n.get(cid) or {}).get(lang) or (cats_n.get(cid) or {}).get('ru') or ''
+
+    def sex(cid):
+        return '♂' if re.search('мужск|мужчин|♂', (cats_n.get(cid) or {}).get('ru', '')) else '♀'
+
+    present = [c for c in cats if any(x['cat'] == c for x in sv)]
+    if slug == 'laser-epilation':
+        LH = UIJ['LH'][lang]
+        cards, zones = '', ''
+        for l in UIJ['LASERS']:
+            lc = [c for c in l['c'] if c in present]
+            n = sum(1 for x in sv if x['cat'] in lc)
+            dev = l.get('dev')
+            btn = (f'<button class="lz-b" data-lsub="{l["k"]}">{LH["see"]} ({n}) →</button>' if n
+                   else f'<a class="lz-b" href="tel:+995555277700">{LH["phone"]} →</a>')
+            cards += (f'<div class="lz-c{" hasdev" if dev else ""}" data-l="{l["k"]}">'
+                      + (f'<img class="lz-dev" src="/{dev["img"]}" alt="{esc(dev["n"])}" loading="lazy">' if dev else '')
+                      + f'<span class="lz-w">{l["w"]}</span><h4>{esc(l["n"][lang])}</h4>'
+                      + (f'<span class="lz-dn">{UIJ["LZDEV"][lang]} <b>{esc(dev["n"])}</b></span>' if dev else '')
+                      + f'<p>{esc(l["d"][lang])}</p>{btn}</div>')
+            z = ''
+            for c in lc:
+                xs, lis = svc_list(c)
+                z += f'<details class="svcat"><summary><h3>{UIJ["LZS"][sex(c)][lang]}<span>{len(xs)}</span></h3></summary><ul class="svl">{lis}</ul></details>'
+            if z: zones += f'<div class="lzz" data-l="{l["k"]}" hidden><h2 class="lzh">{esc(l["n"][lang])}</h2>{z}</div>'
+        blocks.append(f'<div class="lz"><h3 class="lz-t">{LH["t"]}</h3><p class="lz-p">{LH["p"]}</p><div class="lz-g">{cards}</div></div>{zones}')
+    else:
+        if slug == 'collagen-solarium':
+            L = UIJ['SOLD'][lang]
+            blocks.append(f'<div class="lz"><div class="lz-c solc"><span class="lz-w">Eva Eurosun</span><h4>{esc(L["t"])}</h4>'
+                          + ''.join(f'<p>{esc(x)}</p>' for x in L['p']) + f'<p><b>{esc(L["r"])}</b></p></div></div>')
+        for c in present:
+            xs, lis = svc_list(c)
+            blocks.append(f'<details class="svcat"{" open" if len(present) == 1 else ""}><summary><h3>{esc(cat_name(c))}<span>{len(xs)}</span></h3></summary><ul class="svl">{lis}</ul></details>')
+    if not present: return None
     ld = {'@context': 'https://schema.org', '@type': 'BeautySalon', 'name': 'LamereL Beauty Center', 'url': SITE + '/',
           'telephone': '+995555277700', 'image': SITE + '/photos/facade_roses_full.jpg',
           'address': {'@type': 'PostalAddress', 'streetAddress': 'Zurab Gorgiladze St 98', 'addressLocality': 'Batumi', 'addressCountry': 'GE'},
@@ -254,12 +302,15 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
   <nav class="sitenav" aria-label="Site"><div class="wrap">{nav}</div></nav>
 </header>
 <main class="wrap seo"><h1>{esc(h1)}</h1>
-<div class="intro">{''.join(f'<p>{esc(p)}</p>' for p in intro)}<p>LamereL Beauty Center — {U['addr']}. {U['hours']}.</p></div>
+<div class="intro">{''.join(f'<p>{esc(p)}</p>' for p in ([] if slug in ('laser-epilation', 'collagen-solarium') else intro))}<p>LamereL Beauty Center — {U['addr']}. {U['hours']}.</p></div>
 <div class="cta"><a class="btn pri" href="{BOOK}" target="_blank" rel="noopener">{U['book2']}</a><a class="btn wa" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div>
 {''.join(blocks)}
 <p class="note">{U['note']}</p>
 <div class="more"><b>{U['more']}</b><br>{more}<a href="/#salon">{U['all']}</a></div></main>
 <footer><div class="wrap">{foot}</div></footer>
+<script>document.addEventListener('click',function(e){{var b=e.target.closest('[data-lsub]');if(!b)return;var k=b.dataset.lsub;
+document.querySelectorAll('.lzz').forEach(function(z){{z.hidden=z.dataset.l!==k}});document.querySelectorAll('.lz-c').forEach(function(c){{c.classList.toggle('on',c.dataset.l===k)}});
+var z=document.querySelector('.lzz[data-l="'+k+'"]');if(z)z.scrollIntoView({{behavior:'smooth',block:'start'}})}});</script>
 <a id="waFab" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp">{fab}</a>
 </body></html>
 """
@@ -275,8 +326,9 @@ def build():
     if not os.path.exists(f): return
     d = json.load(open(f))
     sv = [x for x in d['services'] if x['cat'] not in HIDE]
-    global ASSETS
+    global ASSETS, SEO_UI
     ASSETS = main_assets()
+    SEO_UI = json.load(open(os.path.join(ROOT, 'tools/seo_ui.json')))
     cats_n = {c['id']: c['n'] for c in d['categories']}
     have = {x['cat'] for x in sv}
     made = [(s, t) for s, cats, t in DIRS if any(c in have for c in cats)]

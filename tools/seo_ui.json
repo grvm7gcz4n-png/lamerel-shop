@@ -1,0 +1,132 @@
+{
+ "LASERS": [
+  {
+   "k": "alex",
+   "c": [
+    7239117,
+    7239112
+   ],
+   "dev": {
+    "img": "photos/laser_cynosure_elite.png",
+    "n": "Cynosure Elite+ (USA)"
+   },
+   "n": {
+    "ru": "Александритовый лазер",
+    "ka": "ალექსანდრიტის ლაზერი",
+    "en": "Alexandrite laser"
+   },
+   "w": "755 nm",
+   "d": {
+    "ru": "Самый быстрый и эффективный для светлой кожи и тёмных волос. Заметный результат уже после первых процедур, крупные зоны обрабатываются быстро. Сбривать волоски перед процедурой не нужно.",
+    "ka": "ყველაზე სწრაფი და ეფექტური ღია კანისა და მუქი თმისთვის. შესამჩნევი შედეგი პირველივე პროცედურებიდან. პროცედურამდე თმის გაპარსვა საჭირო არ არის.",
+    "en": "The fastest and most effective option for fair skin and dark hair. Visible results after the first sessions; large areas are treated quickly. No need to shave before the session."
+   }
+  },
+  {
+   "k": "nd",
+   "c": [
+    12906472,
+    13644329
+   ],
+   "dev": {
+    "img": "photos/laser_cynosure_elite.png",
+    "n": "Cynosure Elite+ (USA)"
+   },
+   "n": {
+    "ru": "Неодимовый лазер",
+    "ka": "ნეოდიმის ლაზერი",
+    "en": "Nd:YAG laser"
+   },
+   "w": "1064 nm",
+   "d": {
+    "ru": "Проникает глубже всех и безопасен для смуглой и загорелой кожи. Хорошо справляется с жёсткими волосами и также очень хорошо работает на светлых волосах. Перед процедурой волосы нужно сбрить.",
+    "ka": "ყველაზე ღრმად აღწევს და უსაფრთხოა მუქი და გარუჯული კანისთვის. კარგად შორდება უხეშ თმას და ასევე ძალიან კარგად მუშაობს ღია ფერის თმაზე. პროცედურამდე თმა უნდა გაიპარსოს.",
+    "en": "Penetrates the deepest and is safe for darker and tanned skin. Works well on coarse hair and also very well on light hair. Hair must be shaved before the session."
+   }
+  },
+  {
+   "k": "diode",
+   "c": [
+    6543931,
+    13903235
+   ],
+   "n": {
+    "ru": "Диодный лазер",
+    "ka": "დიოდური ლაზერი",
+    "en": "Diode laser"
+   },
+   "w": "808 nm",
+   "d": {
+    "ru": "Универсальный и комфортный: подходит для большинства типов кожи и волос, процедура проходит мягко. Перед процедурой волосы нужно сбрить.",
+    "ka": "უნივერსალური და კომფორტული: შეესაბამება კანისა და თმის უმეტეს ტიპს. პროცედურამდე თმა უნდა გაიპარსოს.",
+    "en": "Versatile and comfortable: suits most skin and hair types, with a gentle treatment. Hair must be shaved before the session."
+   }
+  }
+ ],
+ "LH": {
+  "ru": {
+   "t": "У нас три вида лазерной эпиляции",
+   "p": "Какой лазер подойдёт именно вам, специалист подберёт на консультации по типу кожи и волос.",
+   "see": "Смотреть услуги",
+   "all": "Все лазеры",
+   "phone": "Запись через администратора"
+  },
+  "ka": {
+   "t": "ჩვენთან ლაზერული ეპილაციის სამი სახეობაა",
+   "p": "რომელი ლაზერი მოგერგებათ, სპეციალისტი შეარჩევს კონსულტაციაზე.",
+   "see": "მომსახურებების ნახვა",
+   "all": "ყველა ლაზერი",
+   "phone": "ჩაწერა ადმინისტრატორთან"
+  },
+  "en": {
+   "t": "We offer three types of laser hair removal",
+   "p": "Your specialist will choose the right laser for your skin and hair type at a consultation.",
+   "see": "See services",
+   "all": "All lasers",
+   "phone": "Book via reception"
+  }
+ },
+ "SOLD": {
+  "ru": {
+   "t": "Коллагеновый солярий Eva Eurosun",
+   "p": [
+    "Новейший полуоткрытый солярий Eva Eurosun: в нём комфортно даже тем, кто не любит закрытые кабины.",
+    "Загар ложится мягко и ровно, а коллагеновые лампы ухаживают за кожей во время сеанса."
+   ],
+   "r": "Для первого загара рекомендуем от 13 минут."
+  },
+  "ka": {
+   "t": "კოლაგენური სოლარიუმი Eva Eurosun",
+   "p": [
+    "უახლესი ნახევრად ღია სოლარიუმი Eva Eurosun: კომფორტულია მათთვისაც, ვისაც დახურული კაბინა არ უყვარს.",
+    "რუჯი რბილად და თანაბრად ეკვრის კანს, კოლაგენის ნათურები კი სეანსის დროს კანს უვლის."
+   ],
+   "r": "პირველი რუჯისთვის გირჩევთ 13 წუთიდან."
+  },
+  "en": {
+   "t": "Eva Eurosun collagen solarium",
+   "p": [
+    "The latest semi-open Eva Eurosun solarium — comfortable even if you don’t like closed tanning beds.",
+    "The tan develops softly and evenly, while collagen lamps care for your skin during the session."
+   ],
+   "r": "For your first tan we recommend from 13 minutes."
+  }
+ },
+ "LZS": {
+  "♀": {
+   "ru": "Женские зоны",
+   "ka": "ქალის ზონები",
+   "en": "Women’s areas"
+  },
+  "♂": {
+   "ru": "Мужские зоны",
+   "ka": "მამაკაცის ზონები",
+   "en": "Men’s areas"
+  }
+ },
+ "LZDEV": {
+  "ru": "Аппарат",
+  "ka": "აპარატი",
+  "en": "Device"
+ }
+}
