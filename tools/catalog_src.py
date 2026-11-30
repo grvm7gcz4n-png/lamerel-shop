@@ -1770,3 +1770,25 @@ FACE.update({
  26081966:('Complexion Renewal Pads, 60 pads','peel','','Обновляющие диски Complexion Renewal Pads, 60 шт.'),
  26081968:('Oil Control Pads, 30 pads','peel','acne','Диски для контроля жирности Oil Control Pads, 30 шт.'),
 })
+
+# Новинки 30.11.2026
+P.update({
+ 26055312: ('Balmain', 'Hair Perfume Vetiver 1974', '', 'perfume', 'shine', 500, 1),
+ 26055314: ('Balmain', 'Hair Perfume Cardamom 1974', '', 'perfume', 'shine', 500, 1),
+ 26070150: ('Balmain', '5 Week Enriching Hair Treatment', '', 'mask', 'repair', 120, 1),
+ 26070131: ('Keune', 'Style Steel Lock Extreme Hold Hairspray 72h', '', 'styling', 'hold', 90, 1),
+ 23079655: ('Davines', 'A New Colour 0/33', '', 'leavein', 'color', 65, 0),
+ 23435511: ('Davines', 'Activator 20 vol', '', 'leavein', 'color', 70, 0),
+})
+RU.update({
+ 26055312:'Парфюм для волос Vetiver 1974', 26055314:'Парфюм для волос Cardamom 1974',
+ 26070150:'Питательный уход для волос на 5 недель', 26070131:'Лак экстрасильной фиксации Steel Lock 72 ч',
+ 23079655:'Краска для волос A New Colour 0/33', 23435511:'Активатор 20 vol',
+})
+FACE.update({
+ 14176867:('Lotus Beauty Cleansing Toner','toner','','Очищающий тоник Lotus Beauty'),
+ 14176869:('Vitamin E Eye Zone Cream','eye','antiage','Крем для кожи вокруг глаз с витамином E'),
+ 16052882:('Seaweed Toner for Oily Skin','toner','acne','Тоник Seaweed для жирной кожи'),
+ 22121353:('Recovery Night Cream','cream','antiage','Восстанавливающий ночной крем Recovery'),
+ 26031958:('Skin Expert Chamomile Azulene Toner','toner','sensitive','Тоник с ромашкой и азуленом Skin Expert'),
+})
