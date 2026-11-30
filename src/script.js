@@ -646,9 +646,8 @@ function renderSalon(){
   const byCat=cats.filter(c=>list.some(x=>x.cat===c.id)).sort((a,b)=>{const ia=order.indexOf(a.id),ib=order.indexOf(b.id);return (ia<0?999:ia)-(ib<0?999:ib)});
   const lzFirst=(byCat.find(c=>lzCat(c.id))||{}).id;
   $('#salon').innerHTML=`<div class="wrap sec">
-    <div class="sec-h svh"><h2>${L.svcT}</h2><a class="btn pri sm" href="${BOOK}" target="_blank" rel="noopener">${L.bookBtn}</a></div>
+    <div class="sec-h svh"><h2>${L.svcT}</h2></div>
     <div class="subrow dirrow">${['all',...dirs.map(d=>d.k)].map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
-    <p class="svnote">${L.svcNote}</p>
     ${S.dir==='sol'&&!q?solIntro():''}
     ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
       svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,(S.dir!=='all')||q)).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
