@@ -283,3 +283,34 @@
 25135535|d'Alba|gifts|kit|White Truffle Serum & Cream Set|Набор: сыворотка и крем с белым трюфелем
 25408728|Medicube|face|cleanser|PDRN Pink Capsule Cleansing Foam|Пенка для умывания PDRN Pink Capsule
 25408734|Medicube|face|mask|PDRN Vita Coating Mask|Маска PDRN Vita Coating
+21905168|Seb Man|men|wash|The Boss Thickening Shampoo 250 ml|Шампунь для объёма The Boss
+22343923|Schwarzkopf Professional|hair|styling|OSiS+ Thrill Fibre Gum|Текстурирующая паста OSiS+ Thrill
+22796165|Schwarzkopf Professional|hair|styling|OSiS+ Sparkler Shine Spray|Спрей для блеска OSiS+ Sparkler
+22796170|Schwarzkopf Professional|hair|styling|OSiS+ Flatliner Heat Protection Serum|Термозащитная сыворотка OSiS+ Flatliner
+22799768|Alfaparf Milano|hair|shampoo|Illuminating Low Shampoo|Шампунь для блеска Illuminating Low Shampoo
+23403297|PUSY|makeup|makeup|Brow Fix Gel Pink|Гель для фиксации бровей, розовый
+23624899|Gucci|makeup|makeup|Poudre de Beauté 01|Пудра Poudre de Beauté 01
+24970379|Charlotte Tilbury|makeup|makeup|Lip Kit|Набор для губ
+25346553|Charlotte Tilbury|makeup|makeup|Pillow Talk Lip Kit: Lip Cheat & Matte Revolution|Набор для губ Pillow Talk: карандаш Lip Cheat и помада Matte Revolution
+25500294|Seb Man|men|styling|The Dandy Shine Pomade|Помада для блеска The Dandy
+25622953|Seb Man|men|conditioner|Conditioner|Кондиционер для волос
+25645954|Charlotte Tilbury|makeup|makeup|Magic Vanish Colour Corrector 1 Fair|Корректор Magic Vanish, оттенок 1 Fair
+25731144|Alfaparf Milano|hair|styling|Glossy Pomade 91 g|Помада для блеска Glossy Pomade
+26036951|Wella Professionals|hair|styling|EIMI Ocean Spritz Salt Spray|Солевой спрей EIMI Ocean Spritz
+26046384|Bobbi Brown|makeup|makeup|Sparkle Moonstone|Сияющие тени Sparkle, оттенок Moonstone
+26046405|Bobbi Brown|face|cream|Vitamin Enriched Face Base 15 ml|Крем-основа под макияж Vitamin Enriched Face Base
+26046416|Bobbi Brown|face|oil|Extra Face Oil 30 ml|Масло для лица Extra Face Oil
+26046419|Laneige|face|mask|Lip Sleeping Mask 22 g|Ночная маска для губ Lip Sleeping Mask
+26046888|Dior|makeup|makeup|Dior Addict Lip Glow 113 Icy Rosy|Бальзам для губ Dior Addict Lip Glow 113 Icy Rosy
+26046898|Haus Labs|makeup|makeup|Foundation 070 Fair Neutral 30 ml|Тональная основа, оттенок 070 Fair Neutral
+26046909|Makeup by Mario|makeup|makeup|Blush & Bronzer Duo|Дуо румяна и бронзер
+26054718|Yves Saint Laurent|makeup|makeup|Mascara 8 ml, 2 Brun Désinhibé|Тушь для ресниц, 2 Brun Désinhibé
+26054722|Huda Beauty|makeup|makeup|Easy Bake Loose Powder Duo|Рассыпчатая пудра Easy Bake, дуо
+26054731|Make Up For Ever|makeup|makeup|Artist Color Pencil 600 Anywhere Caffeine|Универсальный карандаш 600 Anywhere Caffeine
+26054733|Make Up For Ever|makeup|makeup|Artist Color Pencil 506 Endless Cacao|Универсальный карандаш 506 Endless Cacao
+26054828|Charlotte Tilbury|makeup|makeup|Airbrush Flawless Setting Spray Mini 34 ml|Спрей-фиксатор макияжа Airbrush, мини
+26055318|Balmain|hair|fragrance|Hair Perfume Ginger 1974|Парфюм для волос Ginger 1974
+26072488|Schwarzkopf Professional|hair|styling|OSiS+ Session Extra Strong Hairspray 300 ml|Лак экстрасильной фиксации OSiS+ Session
+26082684|PUSY|makeup|makeup|Lip Tint Sugar Plum|Тинт для губ Sugar Plum
+26082689|PUSY|makeup|makeup|Lip Tint Cold Brew|Тинт для губ Cold Brew
+26082693|KIKO Milano|makeup|makeup|High Pigment Eyeshadow 020|Тени для век High Pigment 020
