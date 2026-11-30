@@ -50,7 +50,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             cp /tmp/keep/* tools/ 2>/dev/null || true
             python tools/build.py
-            for f in products.json services.json index.html src/artifact.html tools/altegio_live.json tools/altegio_titles_snapshot.json tools/services_live.json tools/duplicates.json tools/other_unmapped.json sitemap.xml */index.html; do [ -f "$f" ] && git add "$f"; done
+            for f in products.json services.json index.html src/artifact.html tools/altegio_live.json tools/altegio_titles_snapshot.json tools/services_live.json tools/duplicates.json tools/other_unmapped.json sitemap.xml */index.html ka/*/index.html en/*/index.html; do [ -f "$f" ] && git add "$f"; done
             if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
             git add tools/sync_status.json
             git commit -qm "Синхронизация с Altegio: цены и наличие"
