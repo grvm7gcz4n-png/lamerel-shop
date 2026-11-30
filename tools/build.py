@@ -276,6 +276,10 @@ def main(write_products=True):
             data=dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),products=prods)
             json.dump(data,open(pf,'w'),ensure_ascii=False,indent=0)
     build_services()
+    try:
+        import seo_pages; seo_pages.build()
+    except Exception as e:
+        print('SEO-страницы не собраны:', e)
     page=open(os.path.join(ROOT,'src/page.html')).read().replace('/*__SCRIPT__*/',open(os.path.join(ROOT,'src/script.js')).read())
     open(os.path.join(ROOT,'src/artifact.html'),'w').write(page)
     i=page.index('</style>')+len('</style>')

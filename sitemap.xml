@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lamerel.ge/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lamerel.ge/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lamerel.ge/laser-epilation/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/electro-epilation/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/collagen-solarium/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/hair/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/manicure-pedicure/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/podology/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/cosmetology/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/threading/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/massage/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/brows/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/lashes/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/permanent-makeup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lamerel.ge/makeup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
