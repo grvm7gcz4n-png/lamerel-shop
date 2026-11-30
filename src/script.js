@@ -719,7 +719,7 @@ function route(){
     const id=+location.hash.slice(3),p=S.loaded?byId(id):null;
     $('#pview').innerHTML=S.loaded?(p?productHTML(p):`<p class="empty">${PT[S.lang].notFound}</p>`):`<p class="empty">${t().loading}</p>`;
     document.title=p?`${p.brand} ${nm(p)} — LamereL Beauty Shop`:'LamereL';
-  } else document.title=v==='shop'?'LamereL Beauty Shop':'LamereL Beauty Center — Батуми';
+  } else document.title=v==='shop'?'LamereL Beauty Shop':'Салон красоты в Батуми — LamereL Beauty Center: лазерная эпиляция, косметология, маникюр';
   renderSiteNav();
   const upd=UPDATED?new Date(UPDATED).toLocaleString(S.lang==='en'?'en-GB':(S.lang==='ka'?'ka-GE':'ru-RU'),{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
   $('#foot').innerHTML=footHTML(upd);

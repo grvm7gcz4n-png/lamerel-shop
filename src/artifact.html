@@ -1,4 +1,4 @@
-<title>LamereL Beauty Center — Батуми</title>
+<title>Салон красоты в Батуми — LamereL Beauty Center: лазерная эпиляция, косметология, маникюр</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Onest:wght@400;500;600;700;800&family=Noto+Serif+Georgian:wght@400;500;600;700;800&display=swap">
@@ -1194,7 +1194,7 @@ function route(){
     const id=+location.hash.slice(3),p=S.loaded?byId(id):null;
     $('#pview').innerHTML=S.loaded?(p?productHTML(p):`<p class="empty">${PT[S.lang].notFound}</p>`):`<p class="empty">${t().loading}</p>`;
     document.title=p?`${p.brand} ${nm(p)} — LamereL Beauty Shop`:'LamereL';
-  } else document.title=v==='shop'?'LamereL Beauty Shop':'LamereL Beauty Center — Батуми';
+  } else document.title=v==='shop'?'LamereL Beauty Shop':'Салон красоты в Батуми — LamereL Beauty Center: лазерная эпиляция, косметология, маникюр';
   renderSiteNav();
   const upd=UPDATED?new Date(UPDATED).toLocaleString(S.lang==='en'?'en-GB':(S.lang==='ka'?'ka-GE':'ru-RU'),{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
   $('#foot').innerHTML=footHTML(upd);

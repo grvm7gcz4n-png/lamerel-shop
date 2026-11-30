@@ -12,9 +12,17 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="LamereL">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="Центр красоты и магазин косметики в Батуми, ул. Зураба Горгиладзе, 98. Более 400 услуг, онлайн-запись. Ежедневно 10:00–20:00.">
+<meta name="description" content="Салон красоты LamereL Beauty Center в Батуми, ул. Зураба Горгиладзе, 98: лазерная эпиляция (александрит, неодим, диод), косметология, маникюр и педикюр, волосы, брови, ресницы, массаж, коллагеновый солярий. Более 400 услуг, онлайн-запись. Ежедневно 10:00–20:00.">
+<link rel="canonical" href="https://lamerel.ge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LamereL Beauty Center">
+<meta property="og:title" content="Салон красоты в Батуми — LamereL Beauty Center">
+<meta property="og:description" content="Лазерная эпиляция, косметология, маникюр, волосы, массаж, коллагеновый солярий. Ул. Зураба Горгиладзе, 98. Онлайн-запись.">
+<meta property="og:url" content="https://lamerel.ge/">
+<meta property="og:image" content="https://lamerel.ge/photos/facade_roses_full.jpg">
+<meta property="og:locale" content="ru_RU">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"LamereL Beauty Center","url":"https://lamerel.ge","telephone":"+995555277700","address":{"@type":"PostalAddress","streetAddress":"Zurab Gorgiladze St 98","addressLocality":"Batumi","addressCountry":"GE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"20:00"}]}</script>
-<title>LamereL Beauty Center — Батуми</title>
+<title>Салон красоты в Батуми — LamereL Beauty Center: лазерная эпиляция, косметология, маникюр</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Onest:wght@400;500;600;700;800&family=Noto+Serif+Georgian:wght@400;500;600;700;800&display=swap">
@@ -1213,7 +1221,7 @@ function route(){
     const id=+location.hash.slice(3),p=S.loaded?byId(id):null;
     $('#pview').innerHTML=S.loaded?(p?productHTML(p):`<p class="empty">${PT[S.lang].notFound}</p>`):`<p class="empty">${t().loading}</p>`;
     document.title=p?`${p.brand} ${nm(p)} — LamereL Beauty Shop`:'LamereL';
-  } else document.title=v==='shop'?'LamereL Beauty Shop':'LamereL Beauty Center — Батуми';
+  } else document.title=v==='shop'?'LamereL Beauty Shop':'Салон красоты в Батуми — LamereL Beauty Center: лазерная эпиляция, косметология, маникюр';
   renderSiteNav();
   const upd=UPDATED?new Date(UPDATED).toLocaleString(S.lang==='en'?'en-GB':(S.lang==='ka'?'ka-GE':'ru-RU'),{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
   $('#foot').innerHTML=footHTML(upd);
