@@ -3,21 +3,16 @@
 {
 "id": 13490722,
 "title": "სპეც. შეთავაზებები / Спец. предложения / Special offers",
-"weight": 24
+"weight": 23
 },
 {
 "id": 12906473,
 "title": "კოლაგენური სოლარიუმი/ Коллагеновый солярий/ Collagen Solarium",
-"weight": 23
+"weight": 22
 },
 {
 "id": 13489348,
 "title": "თმის მომსახურებები / услуги для волос / hair services",
-"weight": 22
-},
-{
-"id": 7239103,
-"title": "მანიკიური და პედიკიური/Маникюр и педикюр/Manicure&Pedicure",
 "weight": 21
 },
 {
@@ -26,14 +21,19 @@
 "weight": 20
 },
 {
+"id": 7239103,
+"title": "მანიკიური და პედიკიური/Маникюр и педикюр/Manicure&Pedicure",
+"weight": 19
+},
+{
 "id": 13534059,
 "title": "პოდოლოგია / Подология / Podiatry",
-"weight": 19
+"weight": 18
 },
 {
 "id": 7072531,
 "title": "ესთეტიკური და აპარატული კოსმეტოლოგია / Эстетическая и аппаратная косметология / Aesthetic & Hardware Cosmetology",
-"weight": 18
+"weight": 17
 },
 {
 "id": 7171915,
@@ -590,6 +590,123 @@
 "weight": 1
 },
 {
+"category_id": 10853988,
+"duration": 0,
+"id": 13009928,
+"price_max": 100,
+"price_min": 40,
+"title": "შეჭრა მამ. / Мусжкая стрижка / Men's Haircut",
+"weight": 6
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13009927,
+"price_max": 60,
+"price_min": 60,
+"title": "შეჭრა + წვერი / Стрижка + коррекция бороды / Hair&Beard Cut",
+"weight": 5
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13009930,
+"price_max": 50,
+"price_min": 50,
+"title": "წვერის შეღებვა / Окрашивание бороды / Beard Coloring",
+"weight": 4
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13009926,
+"price_max": 30,
+"price_min": 30,
+"title": "გადაპარსვა / Стрижка под ноль / Hair Shave",
+"weight": 3
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13009929,
+"price_max": 30,
+"price_min": 30,
+"title": "წვერის კორექცია / Коррекция бороды / Beard Correction",
+"weight": 2
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13009931,
+"price_max": 80,
+"price_min": 80,
+"title": "ჭაღარის კამუფლიაჟი / Камуфляж седины / Camouflage of gray hair",
+"weight": 1
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479267,
+"price_max": 100,
+"price_min": 60,
+"title": "ჭაღარა თმის კამუფლაჟი / Камуфляж седины / Gray hair camouflage",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479277,
+"price_max": 15,
+"price_min": 15,
+"title": "ცვილით დეპილაცია (წარბები, ცხვირი, ყურები, ლოყები) / Восковая депиляция (брови, нос, уши, скулы) / Waxing (eyebrows, nose, ears, cheekbones)",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479282,
+"price_max": 25,
+"price_min": 25,
+"title": "ბაკენბარდები / Бакенбарды / Sideburns",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479286,
+"price_max": 20,
+"price_min": 20,
+"title": "შუბლის არე / Область лба / Forehead area",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479289,
+"price_max": 15,
+"price_min": 15,
+"title": "ნესტოები / Ноздри / Nostrils",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13479310,
+"price_max": 40,
+"price_min": 40,
+"title": "მამაკაცთა წარბის კორექცია / Мужская коррекция бровей / Men’s eyebrow shaping",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 13504242,
+"price_max": 50,
+"price_min": 50,
+"title": "სახის სრული დეპილაცია ცვილით / Восковая депиляция всего лица / Full face waxing",
+"weight": 0
+},
+{
 "category_id": 7239103,
 "duration": 0,
 "id": 10854134,
@@ -794,123 +911,6 @@
 "price_max": 270,
 "price_min": 270,
 "title": "ფრჩხილების დაგრძელება 2-3სმ / Наращивание ногтей длина 2-3см / Nails Extension 2-3cm",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009928,
-"price_max": 100,
-"price_min": 40,
-"title": "შეჭრა მამ. / Мусжкая стрижка / Men's Haircut",
-"weight": 6
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009927,
-"price_max": 60,
-"price_min": 60,
-"title": "შეჭრა + წვერი / Стрижка + коррекция бороды / Hair&Beard Cut",
-"weight": 5
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009930,
-"price_max": 50,
-"price_min": 50,
-"title": "წვერის შეღებვა / Окрашивание бороды / Beard Coloring",
-"weight": 4
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009926,
-"price_max": 30,
-"price_min": 30,
-"title": "გადაპარსვა / Стрижка под ноль / Hair Shave",
-"weight": 3
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009929,
-"price_max": 30,
-"price_min": 30,
-"title": "წვერის კორექცია / Коррекция бороды / Beard Correction",
-"weight": 2
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13009931,
-"price_max": 80,
-"price_min": 80,
-"title": "ჭაღარის კამუფლიაჟი / Камуфляж седины / Camouflage of gray hair",
-"weight": 1
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479267,
-"price_max": 100,
-"price_min": 60,
-"title": "ჭაღარა თმის კამუფლაჟი / Камуфляж седины / Gray hair camouflage",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479277,
-"price_max": 15,
-"price_min": 15,
-"title": "ცვილით დეპილაცია (წარბები, ცხვირი, ყურები, ლოყები) / Восковая депиляция (брови, нос, уши, скулы) / Waxing (eyebrows, nose, ears, cheekbones)",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479282,
-"price_max": 25,
-"price_min": 25,
-"title": "ბაკენბარდები / Бакенбарды / Sideburns",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479286,
-"price_max": 20,
-"price_min": 20,
-"title": "შუბლის არე / Область лба / Forehead area",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479289,
-"price_max": 15,
-"price_min": 15,
-"title": "ნესტოები / Ноздри / Nostrils",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479310,
-"price_max": 40,
-"price_min": 40,
-"title": "მამაკაცთა წარბის კორექცია / Мужская коррекция бровей / Men’s eyebrow shaping",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13504242,
-"price_max": 50,
-"price_min": 50,
-"title": "სახის სრული დეპილაცია ცვილით / Восковая депиляция всего лица / Full face waxing",
 "weight": 0
 },
 {
@@ -1265,6 +1265,24 @@
 "weight": 10
 },
 {
+"category_id": 7171915,
+"duration": 0,
+"id": 6566817,
+"price_max": 35,
+"price_min": 35,
+"title": "წარბების კორექცია ქალ. / Коррекция бровей женская / Eyebrow correction for women",
+"weight": 8
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 6566835,
+"price_max": 60,
+"price_min": 60,
+"title": "წარბების შეღებვა + კორექცია / Коррекция и окрашивание бровей / Eyebrow tinting + correction",
+"weight": 7
+},
+{
 "category_id": 7072531,
 "duration": 0,
 "id": 10854066,
@@ -1272,6 +1290,15 @@
 "price_min": 0,
 "title": "ელოს ლიფტინგი მუცელი / ELOS-лифтинг живота / ELOS abdominal lifting",
 "weight": 7
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 6545727,
+"price_max": 100,
+"price_min": 100,
+"title": "წარბების ლამინირება + კორექცია + შეღებვა / Ламинирование бровей + коррекция + окрашивание / Eyebrow lamination + correction + coloring",
+"weight": 6
 },
 {
 "category_id": 7072531,
@@ -1292,6 +1319,15 @@
 "weight": 5
 },
 {
+"category_id": 7171915,
+"duration": 0,
+"id": 10154468,
+"price_max": 70,
+"price_min": 70,
+"title": "წარბების ლამინირება / Ламинирование бровей / Eyebrow lamination",
+"weight": 5
+},
+{
 "category_id": 7072531,
 "duration": 0,
 "id": 7362859,
@@ -1299,6 +1335,15 @@
 "price_min": 300,
 "title": "ხალის, პაპილომის მოშორება / Удаление родинок, папиллом / Mole and papilloma removal",
 "weight": 4
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 10854114,
+"price_max": 35,
+"price_min": 35,
+"title": "წარბების/წამწამების შეღებვა / Окрашивание бровей/ресниц / Eyebrow/eyelash tinting",
+"weight": 3
 },
 {
 "category_id": 7072531,
@@ -1317,6 +1362,15 @@
 "price_min": 0,
 "title": "კონსულტაცია / Консультация / Consultation",
 "weight": 1
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 13504236,
+"price_max": 80,
+"price_min": 80,
+"title": "წარბების ლამინირება + კორექცია / Ламинирование + коррекция бровей / Eyebrow lamination + correction",
+"weight": 0
 },
 {
 "category_id": 7072531,
@@ -1343,60 +1397,6 @@
 "price_max": 290,
 "price_min": 290,
 "title": "კაპილარების მოშორება 500-800იმპ / Удаление капилляров 500-800имп / Capillary removal 500-800imp",
-"weight": 0
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 6566817,
-"price_max": 35,
-"price_min": 35,
-"title": "წარბების კორექცია ქალ. / Коррекция бровей женская / Eyebrow correction for women",
-"weight": 8
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 6566835,
-"price_max": 60,
-"price_min": 60,
-"title": "წარბების შეღებვა + კორექცია / Коррекция и окрашивание бровей / Eyebrow tinting + correction",
-"weight": 7
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 6545727,
-"price_max": 100,
-"price_min": 100,
-"title": "წარბების ლამინირება + კორექცია + შეღებვა / Ламинирование бровей + коррекция + окрашивание / Eyebrow lamination + correction + coloring",
-"weight": 6
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 10154468,
-"price_max": 70,
-"price_min": 70,
-"title": "წარბების ლამინირება / Ламинирование бровей / Eyebrow lamination",
-"weight": 5
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 10854114,
-"price_max": 35,
-"price_min": 35,
-"title": "წარბების/წამწამების შეღებვა / Окрашивание бровей/ресниц / Eyebrow/eyelash tinting",
-"weight": 3
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 13504236,
-"price_max": 80,
-"price_min": 80,
-"title": "წარბების ლამინირება + კორექცია / Ламинирование + коррекция бровей / Eyebrow lamination + correction",
 "weight": 0
 },
 {
