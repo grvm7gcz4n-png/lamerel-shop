@@ -101,14 +101,14 @@
 "weight": 4
 },
 {
+"id": 13903235,
+"title": "დიოდური ლაზერული ეპილაცია (ქალის ზონები) / Диодная лазерная эпиляция (женские зоны) / Diode Laser Hair removal for Women",
+"weight": 2
+},
+{
 "id": 7171919,
 "title": "ძაფით ეპილაცია / Тридинг / Treading",
 "weight": 1
-},
-{
-"id": 13903235,
-"title": "დიოდური ლაზერული ეპილაცია (ქალის ზონები) / Диодная лазерная эпиляция (женские зоны) / Diode Laser Hair Removal for Women",
-"weight": 3
 }
 ],
 "services": [
@@ -3101,6 +3101,222 @@
 "weight": 1
 },
 {
+"category_id": 13903235,
+"duration": 0,
+"id": 13903253,
+"price_max": 40,
+"price_min": 40,
+"title": "❤️S კომპლექსი ხელები+იღლიები / S комплекс руки и подмышки / S Complex: full arms and underarms",
+"weight": 24
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903282,
+"price_max": 50,
+"price_min": 50,
+"title": "❤️M კომპლექსი ფეხები+ღრმა ბიკინი / M комплекс ноги полностью и глубокое бикини / M Complex of Full legs and bikini area",
+"weight": 23
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903286,
+"price_max": 70,
+"price_min": 70,
+"title": "❤️L კომპლექსი ფეხები+იღლიები+ბიკინი / L комплекс ноги , подмышки , бикини / L Complex of full legs, underarms, bikini area",
+"weight": 22
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903288,
+"price_max": 90,
+"price_min": 90,
+"title": "❤️XL კომპლექსი ფეხები+ხელები+იღლიები+ბიკინი / XL комплекс ноги, руки, подмышки, бикини / XL Complex: full legs and arms, underarms, bikini area",
+"weight": 21
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903292,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️სახე მთლიანი / лицо полностью / full face",
+"weight": 20
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903295,
+"price_max": 15,
+"price_min": 15,
+"title": "❤️ზედა ტუჩი / верхняя губа /upper lip",
+"weight": 19
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903298,
+"price_max": 15,
+"price_min": 15,
+"title": "❤️ბაკები / бакенбарды / sideburns",
+"weight": 18
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903299,
+"price_max": 20,
+"price_min": 20,
+"title": "❤️ყელი / шея / Front of the neck",
+"weight": 17
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903300,
+"price_max": 20,
+"price_min": 20,
+"title": "❤️კეფა / Задняя сторона шеи / Back of the neck",
+"weight": 16
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903305,
+"price_max": 25,
+"price_min": 25,
+"title": "❤️გულ-მკერდი / грудь /Chest",
+"weight": 15
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903310,
+"price_max": 15,
+"price_min": 15,
+"title": "❤️დვრილები / ареолы /Areola",
+"weight": 14
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903328,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️მუცელი მთლიანი / живот полностью /Full belly",
+"weight": 13
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903330,
+"price_max": 15,
+"price_min": 15,
+"title": "❤️მუცლის თეთრი ხაზი / белая линия живота / Belly line",
+"weight": 12
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903335,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️ხელები მთლიანი / руки полностью / Full arms",
+"weight": 11
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903336,
+"price_max": 25,
+"price_min": 25,
+"title": "❤️ხელები იდაყვამდე / руки до локтя / Half arms",
+"weight": 10
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903337,
+"price_max": 20,
+"price_min": 20,
+"title": "❤️იღლიები / подмышки /Armpits",
+"weight": 9
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903339,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️კლასიკური ბიკინი / Классическое бикини/ Classic bikini",
+"weight": 8
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903340,
+"price_max": 40,
+"price_min": 40,
+"title": "❤️ღრმა ბიკინი / Глубокое бикини / Deep bikini",
+"weight": 7
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903341,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️დუნდულები / ягодицы / Buttocks",
+"weight": 6
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903450,
+"price_max": 30,
+"price_min": 30,
+"title": "❤️წვივები / голени / Shins",
+"weight": 5
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903454,
+"price_max": 40,
+"price_min": 40,
+"title": "❤️ბარძაყები / Бедра / Thighs",
+"weight": 4
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903456,
+"price_max": 60,
+"price_min": 60,
+"title": "❤️ფეხები მთლიანი / ноги полностью /Full legs",
+"weight": 3
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903462,
+"price_max": 50,
+"price_min": 50,
+"title": "❤️ზურგი მთლიანი / Спина полностью / Full back",
+"weight": 2
+},
+{
+"category_id": 13903235,
+"duration": 0,
+"id": 13903460,
+"price_max": 20,
+"price_min": 20,
+"title": "❤️წელი / Поясница / Lower back",
+"weight": 1
+},
+{
 "category_id": 7171919,
 "duration": 0,
 "id": 13010070,
@@ -3144,246 +3360,6 @@
 "price_min": 60,
 "title": "სახე მთლიანი ძაფი",
 "weight": 323
-},
-{
-"category_id": 13903235,
-"duration": 3600,
-"id": 13903253,
-"nob": 1,
-"price_max": 40,
-"price_min": 40,
-"title": "❤️S კომპლექსი ხელები+იღლიები / S комплекс руки и подмышки / S Complex: full arms and underarms",
-"weight": 24
-},
-{
-"category_id": 13903235,
-"duration": 2400,
-"id": 13903282,
-"nob": 1,
-"price_max": 50,
-"price_min": 50,
-"title": "❤️M კომპლექსი ფეხები+ღრმა ბიკინი / M комплекс ноги полностью и глубокое бикини / M Complex of Full legs and bikini area",
-"weight": 23
-},
-{
-"category_id": 13903235,
-"duration": 3600,
-"id": 13903286,
-"nob": 1,
-"price_max": 70,
-"price_min": 70,
-"title": "❤️L კომპლექსი ფეხები+იღლიები+ბიკინი / L комплекс ноги , подмышки , бикини / L Complex of full legs, underarms, bikini area",
-"weight": 22
-},
-{
-"category_id": 13903235,
-"duration": 4800,
-"id": 13903288,
-"nob": 1,
-"price_max": 90,
-"price_min": 90,
-"title": "❤️XL კომპლექსი ფეხები+ხელები+იღლიები+ბიკინი / XL комплекс ноги, руки, подмышки, бикини / XL Complex: full legs and arms, underarms, bikini area",
-"weight": 21
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903292,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️სახე მთლიანი / лицо полностью / full face",
-"weight": 20
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903295,
-"nob": 1,
-"price_max": 15,
-"price_min": 15,
-"title": "❤️ზედა ტუჩი / верхняя губа /upper lip",
-"weight": 19
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903298,
-"nob": 1,
-"price_max": 15,
-"price_min": 15,
-"title": "❤️ბაკები / бакенбарды / sideburns",
-"weight": 18
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903299,
-"nob": 1,
-"price_max": 20,
-"price_min": 20,
-"title": "❤️ყელი / шея / Front of the neck",
-"weight": 17
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903300,
-"nob": 1,
-"price_max": 20,
-"price_min": 20,
-"title": "❤️კეფა / Задняя сторона шеи / Back of the neck",
-"weight": 16
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903305,
-"nob": 1,
-"price_max": 25,
-"price_min": 25,
-"title": "❤️გულ-მკერდი / грудь /Chest",
-"weight": 15
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903310,
-"nob": 1,
-"price_max": 15,
-"price_min": 15,
-"title": "❤️დვრილები / ареолы /Areola",
-"weight": 14
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903328,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️მუცელი მთლიანი / живот полностью /Full belly",
-"weight": 13
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903330,
-"nob": 1,
-"price_max": 15,
-"price_min": 15,
-"title": "❤️მუცლის თეთრი ხაზი / белая линия живота / Belly line",
-"weight": 12
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903335,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️ხელები მთლიანი / руки полностью / Full arms",
-"weight": 11
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903336,
-"nob": 1,
-"price_max": 25,
-"price_min": 25,
-"title": "❤️ხელები იდაყვამდე / руки до локтя / Half arms",
-"weight": 10
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903337,
-"nob": 1,
-"price_max": 20,
-"price_min": 20,
-"title": "❤️იღლიები / подмышки /Armpits",
-"weight": 9
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903339,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️კლასიკური ბიკინი / Классическое бикини/ Classic bikini",
-"weight": 8
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903340,
-"nob": 1,
-"price_max": 40,
-"price_min": 40,
-"title": "❤️ღრმა ბიკინი / Глубокое бикини / Deep bikini",
-"weight": 7
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903341,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️დუნდულები / ягодицы / Buttocks",
-"weight": 6
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903450,
-"nob": 1,
-"price_max": 30,
-"price_min": 30,
-"title": "❤️წვივები / голени / Shins",
-"weight": 5
-},
-{
-"category_id": 13903235,
-"duration": 1800,
-"id": 13903454,
-"nob": 1,
-"price_max": 40,
-"price_min": 40,
-"title": "❤️ბარძაყები / Бедра / Thighs",
-"weight": 4
-},
-{
-"category_id": 13903235,
-"duration": 2400,
-"id": 13903456,
-"nob": 1,
-"price_max": 60,
-"price_min": 60,
-"title": "❤️ფეხები მთლიანი / ноги полностью /Full legs",
-"weight": 3
-},
-{
-"category_id": 13903235,
-"duration": 1200,
-"id": 13903460,
-"nob": 1,
-"price_max": 20,
-"price_min": 20,
-"title": "❤️წელი / Поясница / Lower back",
-"weight": 1
-},
-{
-"category_id": 13903235,
-"duration": 2400,
-"id": 13903462,
-"nob": 1,
-"price_max": 50,
-"price_min": 50,
-"title": "❤️ზურგი მთლიანი / Спина полностью / Full back",
-"weight": 2
 }
 ],
 "source": "book_services"
