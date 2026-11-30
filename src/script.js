@@ -556,11 +556,11 @@ const DIRS=[
 ];
 let SV=null;S.dir='all';S.lsub='all';
 const LASERS=[
- {k:'alex',c:[7239117,7239112],n:{ru:'Александритовый лазер',ka:'ალექსანდრიტის ლაზერი',en:'Alexandrite laser'},w:'755 nm',
+ {k:'alex',c:[7239117,7239112],dev:{img:'photos/laser_cynosure_elite.png',n:'Cynosure Elite+ (USA)'},n:{ru:'Александритовый лазер',ka:'ალექსანდრიტის ლაზერი',en:'Alexandrite laser'},w:'755 nm',
   d:{ru:'Самый быстрый и эффективный для светлой кожи и тёмных волос. Заметный результат уже после первых процедур, крупные зоны обрабатываются быстро. Сбривать волоски перед процедурой не нужно.',
      ka:'ყველაზე სწრაფი და ეფექტური ღია კანისა და მუქი თმისთვის. შესამჩნევი შედეგი პირველივე პროცედურებიდან. პროცედურამდე თმის გაპარსვა საჭირო არ არის.',
      en:'The fastest and most effective option for fair skin and dark hair. Visible results after the first sessions; large areas are treated quickly. No need to shave before the session.'}},
- {k:'nd',c:[12906472,13644329],n:{ru:'Неодимовый лазер',ka:'ნეოდიმის ლაზერი',en:'Nd:YAG laser'},w:'1064 nm',
+ {k:'nd',c:[12906472,13644329],dev:{img:'photos/laser_cynosure_elite.png',n:'Cynosure Elite+ (USA)'},n:{ru:'Неодимовый лазер',ka:'ნეოდიმის ლაზერი',en:'Nd:YAG laser'},w:'1064 nm',
   d:{ru:'Проникает глубже всех и безопасен для смуглой и загорелой кожи. Хорошо справляется с жёсткими волосами и также очень хорошо работает на светлых волосах. Перед процедурой волосы нужно сбрить.',
      ka:'ყველაზე ღრმად აღწევს და უსაფრთხოა მუქი და გარუჯული კანისთვის. კარგად შორდება უხეშ თმას და ასევე ძალიან კარგად მუშაობს ღია ფერის თმაზე. პროცედურამდე თმა უნდა გაიპარსოს.',
      en:'Penetrates the deepest and is safe for darker and tanned skin. Works well on coarse hair and also very well on light hair. Hair must be shaved before the session.'}},
@@ -569,6 +569,7 @@ const LASERS=[
      ka:'უნივერსალური და კომფორტული: შეესაბამება კანისა და თმის უმეტეს ტიპს. პროცედურამდე თმა უნდა გაიპარსოს.',
      en:'Versatile and comfortable: suits most skin and hair types, with a gentle treatment. Hair must be shaved before the session.'}}
 ];
+const LZDEV={ru:'Аппарат',ka:'აპარატი',en:'Device'};
 const LH={ru:{t:'У нас три вида лазерной эпиляции',p:'Какой лазер подойдёт именно вам, специалист подберёт на консультации по типу кожи и волос.',see:'Смотреть услуги',all:'Все лазеры',phone:'Запись через администратора'},
  ka:{t:'ჩვენთან ლაზერული ეპილაციის სამი სახეობაა',p:'რომელი ლაზერი მოგერგებათ, სპეციალისტი შეარჩევს კონსულტაციაზე.',see:'მომსახურებების ნახვა',all:'ყველა ლაზერი',phone:'ჩაწერა ადმინისტრატორთან'},
  en:{t:'We offer three types of laser hair removal',p:'Your specialist will choose the right laser for your skin and hair type at a consultation.',see:'See services',all:'All lasers',phone:'Book via reception'}};
@@ -697,7 +698,7 @@ function laserIntro(svs){
   const L=LH[S.lang];
   return `<div class="lz"><h3 class="lz-t">${L.t}</h3><p class="lz-p">${L.p}</p>
   <div class="lz-g">${LASERS.map(l=>{const n=svs.filter(x=>l.c.includes(x.cat)).length;
-    return `<div class="lz-c${S.lsub===l.k?' on':''}"><span class="lz-w">${l.w}</span><h4>${l.n[S.lang]}</h4><p>${l.d[S.lang]}</p>
+    return `<div class="lz-c${S.lsub===l.k?' on':''}${l.dev?' hasdev':''}">${l.dev?`<img class="lz-dev" src="${l.dev.img}" alt="${l.dev.n}" loading="lazy">`:''}<span class="lz-w">${l.w}</span><h4>${l.n[S.lang]}</h4>${l.dev?`<span class="lz-dn">${LZDEV[S.lang]} <b>${l.dev.n}</b></span>`:''}<p>${l.d[S.lang]}</p>
     ${n?`<button class="lz-b" data-lsub="${l.k}">${L.see} (${n}) →</button>`:`<a class="lz-b" href="tel:${PHONE_RAW}">${L.phone} →</a>`}</div>`}).join('')}</div>
   ${S.lsub!=='all'?`<button class="lz-all" data-lsub="all">← ${L.all}</button>`:''}</div>`;
 }
