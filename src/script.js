@@ -659,10 +659,10 @@ function laserBlock(list,svs,q){
   const total=list.filter(x=>lzCat(x.cat)).length;
   const subs=LASERS.flatMap(l=>l.c.map(id=>({l,c:cats.find(c=>c.id===id)}))).filter(o=>o.c&&list.some(x=>x.cat===o.c.id));
   const html=subs.map(({l,c})=>{const xs=list.filter(x=>x.cat===c.id);
-    return `<details class="svcat lzcat"${q?' open':''}><summary><h3><span class="sx">${lzSex(c)}</span>${esc(lzName(c))}<span>${xs.length}</span></h3></summary>
+    return `<details class="svcat lzsub"${q?' open':''}><summary><h3>${esc(lzName(c))}<span>${xs.length}</span></h3></summary>
     <p class="lzd"><b>${l.w}.</b> ${l.d[S.lang]}</p><ul class="svl">${xs.sort(svSort).map(x=>svLi(x,L)).join('')}</ul></details>`}).join('');
   const missing=q?[]:LASERS.filter(l=>!svs.some(x=>l.c.includes(x.cat)));
-  const extra=missing.map(l=>`<details class="svcat lzcat"><summary><h3><span class="sx">✦</span>${LZN[l.k][S.lang]}</h3></summary>
+  const extra=missing.map(l=>`<details class="svcat lzsub"><summary><h3>${LZN[l.k][S.lang]}</h3></summary>
     <p class="lzd"><b>${l.w}.</b> ${l.d[S.lang]}</p><p class="lzd"><a class="lz-b" href="tel:${PHONE_RAW}">📞 ${LL.phone}</a> &nbsp; <a class="lz-b" href="${waLink()}" target="_blank" rel="noopener">WhatsApp</a></p></details>`).join('');
   return `<details class="svcat lzgroup"${S.dir==='laser'||q?' open':''}><summary><h3>${DIRS.find(d=>d.k==='laser').n[S.lang]}<span>${total}</span></h3></summary>
     <p class="lzd">${LL.p}</p>${html}${extra}</details>`;
