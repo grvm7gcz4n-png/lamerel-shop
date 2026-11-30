@@ -624,7 +624,7 @@ function contactsHTML(){
 }
 function footHTML(upd){
   const L=h(),T0=t();
-  return `<div class="fl"><b>LamereL</b><p style="margin-top:10px">${L.kick}</p>
+  return `<div class="fl"><b>LamereL</b>
     <p style="margin-top:10px"><a href="${BOOK}" target="_blank" rel="noopener">${L.book} →</a></p></div>
     <div><h4>${L.addrL}</h4><p><a href="${MAP}" target="_blank" rel="noopener">${L.addr}</a></p><h4 style="margin-top:14px">${L.hoursL}</h4><p>${L.hours}</p></div>
     <div><h4>${L.phoneL}</h4><p><a href="tel:${PHONE_RAW}">${PHONE}</a></p><p><a href="${waLink()}" target="_blank" rel="noopener">WhatsApp</a></p><h4 style="margin-top:14px">${L.payL}</h4><div class="paybadges"><span class="pb">${CARD_ICON}Visa</span><span class="pb">${CARD_ICON}Mastercard</span></div><p>${L.payV}</p></div>
