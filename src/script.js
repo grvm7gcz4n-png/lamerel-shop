@@ -692,7 +692,7 @@ const SOLD={ru:{t:'Коллагеновый солярий Eva Eurosun',p:['Но
  ka:{t:'კოლაგენური სოლარიუმი Eva Eurosun',p:['უახლესი ნახევრად ღია სოლარიუმი Eva Eurosun: კომფორტულია მათთვისაც, ვისაც დახურული კაბინა არ უყვარს.','რუჯი რბილად და თანაბრად ეკვრის კანს, კოლაგენის ნათურები კი სეანსის დროს კანს უვლის.'],r:'პირველი რუჯისთვის გირჩევთ 13 წუთიდან.'},
  en:{t:'Eva Eurosun collagen solarium',p:['The latest semi-open Eva Eurosun solarium — comfortable even if you don’t like closed tanning beds.','The tan develops softly and evenly, while collagen lamps care for your skin during the session.'],r:'For your first tan we recommend from 13 minutes.'}};
 function solIntro(){const L=SOLD[S.lang]||SOLD.ru;
-  return `<div class="lz"><div class="lz-c"><span class="lz-w">Eva Eurosun</span><h4>${L.t}</h4>${L.p.map(x=>`<p>${x}</p>`).join('')}<p><b>${L.r}</b></p></div></div>`}
+  return `<div class="lz"><div class="lz-c solc"><span class="lz-w">Eva Eurosun</span><h4>${L.t}</h4>${L.p.map(x=>`<p>${x}</p>`).join('')}<p><b>${L.r}</b></p></div></div>`}
 function laserIntro(svs){
   const L=LH[S.lang];
   return `<div class="lz"><h3 class="lz-t">${L.t}</h3><p class="lz-p">${L.p}</p>
