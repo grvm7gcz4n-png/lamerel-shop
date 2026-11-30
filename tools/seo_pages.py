@@ -247,7 +247,7 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
                           + ''.join(f'<p>{esc(x)}</p>' for x in L['p']) + f'<p><b>{esc(L["r"])}</b></p></div></div>')
         for c in present:
             xs, lis = svc_list(c)
-            blocks.append(f'<details class="svcat"{" open" if len(present) == 1 else ""}><summary><h3>{esc(cat_name(c))}<span>{len(xs)}</span></h3></summary><ul class="svl">{lis}</ul></details>')
+            blocks.append(f'<details class="svcat"{" open" if len(present) == 1 and slug != "collagen-solarium" else ""}><summary><h3>{esc(cat_name(c))}<span>{len(xs)}</span></h3></summary><ul class="svl">{lis}</ul></details>')
     if not present: return None
     ld = {'@context': 'https://schema.org', '@type': 'BeautySalon', 'name': 'LamereL Beauty Center', 'url': SITE + '/',
           'telephone': '+995555277700', 'image': SITE + '/photos/facade_roses_full.jpg',

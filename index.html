@@ -1157,7 +1157,7 @@ function renderSalon(){
     <div class="subrow dirrow">${dirs.map(d=>d.k).map(k=>`<button class="schip dchip${k==='offers'?' hot':''}" data-dir="${k}" aria-pressed="${S.dir===k}">${k==='all'?L.allSvc:`<span class="di" aria-hidden="true">${DIRS.find(d=>d.k===k).ic}</span>`+DIRS.find(d=>d.k===k).n[S.lang]}</button>`).join('')}</div>
     ${S.dir==='sol'&&!q?solIntro():''}
     ${S.dir==='laser'&&!q?laserIntro(svs)+(lz?byCat.map(c=>svCatHTML(c,list,false,LZS[lzSex(c)][S.lang])).join(''):''):
-      svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,q||(S.dir!=='all'&&byCat.length===1))).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
+      svs.length?(byCat.length?byCat.map(c=>lzCat(c.id)?(c.id===lzFirst?laserBlock(list,svs,q):''):svCatHTML(c,list,q||(S.dir!=='all'&&S.dir!=='sol'&&byCat.length===1))).join(''):`<p class="empty">${L.noSvc}</p>`):`<p class="empty">${L.svcEmpty}</p>`}
   </div>${S.dir==='all'&&!q?contactsHTML():''}`;
 }
 const svLi=(x,L)=>`<li><div class="svn">${esc(svN(x))}${durFmt(x.dur)?`<small>${durFmt(x.dur)}</small>`:''}</div><div class="svp">${priceFmt(x)}</div><a class="svb" href="${x.nob?waSvc(x):bookSvc(x.id)}" target="_blank" rel="noopener">${L.bookS}</a></li>`;
