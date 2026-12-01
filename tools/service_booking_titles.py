@@ -28,6 +28,18 @@ def main():
     # кто входит: имя и id пользователя Altegio (без токена и пароля), логин — замаскирован
     lg = login.strip(); rep['user'] = {'id': a.get('id'), 'name': a.get('name'), 'login': (lg[:3] + '***' + lg[-4:]) if len(lg) > 7 else '***'}
     auth = f'Bearer {partner.strip()}, User {ut}'
+    if req.get('perms'):   # права этого пользователя, только пункты про услуги и настройки
+        def walk(o, path=''):
+            if isinstance(o, dict):
+                for k, v in o.items(): yield from walk(v, f'{path}.{k}' if path else str(k))
+            elif isinstance(o, list):
+                for i, v in enumerate(o): yield from walk(v, f'{path}[{i}]')
+            else: yield path, o
+        try:
+            pm = unwrap(call('GET', f'/locations/{LOCATION}/users/{a.get("id")}/permissions', auth))
+            rep['perms'] = {k: v for k, v in walk(pm) if any(w in k.lower() for w in ('serv', 'setting', 'settings'))}
+            rep['perms_total'] = sum(1 for _ in walk(pm))
+        except Exception as e: rep['perms_error'] = str(e)[:300]
     if req.get('who_only'):
         json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     for sid, new in req['titles'].items():
