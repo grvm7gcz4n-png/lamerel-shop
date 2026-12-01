@@ -1,8 +1,9 @@
 {
  "done": {},
- "errors": {
-  "14019527": {
-   "note": "PATCH /company/231935/services/14019527 -> HTTP 403: {\"success\":false,\"data\":null,\"meta\":{\"message\":\"Insufficient rights\"}}"
-  }
+ "errors": {},
+ "user": {
+  "id": 12956695,
+  "name": "Diana 2",
+  "login": "dia***.com"
  }
 }
