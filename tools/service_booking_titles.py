@@ -42,6 +42,12 @@ def main():
         except Exception as e: rep['perms_error'] = str(e)[:300]
     if req.get('who_only'):
         json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
+    if req.get('inspect'):   # полные карточки услуг (без клиентских данных) для сравнения
+        rep['inspect'] = {}
+        for sid in req['inspect']:
+            try: rep['inspect'][sid] = get(sid, auth)
+            except Exception as e: rep['inspect'][sid] = {'error': str(e)[:300]}
+        json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     if req.get('online_fix'):   # вернуть онлайн-запись: тот же PATCH с active=1 и is_online=true, до/после — в отчёт
         for sid in req['online_fix']:
             try:
