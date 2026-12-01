@@ -3,37 +3,37 @@
 {
 "id": 13490722,
 "title": "სპეც. შეთავაზებები / Спец. предложения / Special offers",
-"weight": 23
+"weight": 24
 },
 {
 "id": 12906473,
 "title": "კოლაგენური სოლარიუმი/ Коллагеновый солярий/ Collagen Solarium",
-"weight": 22
+"weight": 23
 },
 {
 "id": 13489348,
 "title": "თმის მომსახურებები / услуги для волос / hair services",
-"weight": 21
+"weight": 22
 },
 {
 "id": 10853988,
 "title": "მამაკაცთა თმის მომსახურებები/Мужские услуги для волос/Men's Hair&Barber Services",
-"weight": 20
+"weight": 21
 },
 {
 "id": 7239103,
 "title": "მანიკიური და პედიკიური/Маникюр и педикюр/Manicure&Pedicure",
-"weight": 19
+"weight": 20
 },
 {
 "id": 13534059,
 "title": "პოდოლოგია / Подология / Podiatry",
-"weight": 18
+"weight": 19
 },
 {
 "id": 7072531,
 "title": "ესთეტიკური და აპარატული კოსმეტოლოგია / Эстетическая и аппаратная косметология / Aesthetic & Hardware Cosmetology",
-"weight": 17
+"weight": 18
 },
 {
 "id": 7171915,
@@ -71,38 +71,43 @@
 "weight": 11
 },
 {
-"id": 7239107,
-"title": "ცვილით დეპილაცია ♀ / Восковая депиляция ♀ / Waxing♀",
-"weight": 9
-},
-{
 "id": 13234291,
 "title": "ელექტროეპილაცია / Электроэпиляция / Electrolysis Hair Removal",
-"weight": 8
+"weight": 9
 },
 {
 "id": 7239117,
 "title": "ალექსანდრიტის ლაზერული ეპილაცია ქალბატონებისთვის/ Александритовая лазерная эпиляция для женщин/ Alexandrite Laser Hair Removal for Women",
-"weight": 7
+"weight": 8
 },
 {
 "id": 7239112,
 "title": "ალექსანდრიტის ლაზერული ეპილაცია მამაკაცებისთვის/ Александритовая лазерная эпиляция для мужчин/ Alexandrite Laser Hair Removal for Men",
-"weight": 6
+"weight": 7
 },
 {
 "id": 12906472,
 "title": "ნეოდიმური ლაზერული ეპილაცია (ქალის ზონები) /  Неодимовая лазерная эпиляция (женские зоны) / ND:YAG Laser Hair Removal for Women",
-"weight": 5
+"weight": 6
 },
 {
 "id": 13644329,
 "title": "ნეოდიმური ლაზერული ეპილაცია (მამაკაცთა ზონები) ♂✴️/ Неодимовая лазерная эпиляция (мужские зоны) ♂✴️/ ND:YAG Laser Hair Removal for Men ♂✴️",
-"weight": 4
+"weight": 5
 },
 {
 "id": 13903235,
 "title": "დიოდური ლაზერული ეპილაცია (ქალის ზონები) / Диодная лазерная эпиляция (женские зоны) / Diode Laser Hair removal for Women",
+"weight": 4
+},
+{
+"id": 7239107,
+"title": "ცვილით დეპილაცია ♀ / Восковая депиляция ♀ / Waxing♀",
+"weight": 3
+},
+{
+"id": 12906474,
+"title": "ცვილით დეპილაცია მამაკაცებითსვის/ Восковая депиляция для мужчин/ Waxing for Men",
 "weight": 2
 },
 {
@@ -164,33 +169,6 @@
 "price_max": 500,
 "price_min": 500,
 "title": "RSL მასაჟი (ენდოსფერო) 5 პროცედურა + 1 პროცედურა საჩუქრად + 1 შეფუთვა საჩუქრად / RSL массаж (эндосфера) 5 процедур + 1 процедура в подарок + 1 обертывание в подарок / RSL massage (endospheres) 5 treatments + 1 treatment as a gift + 1 wrap as a gift",
-"weight": 0
-},
-{
-"category_id": 13490722,
-"duration": 0,
-"id": 13891843,
-"price_max": 140,
-"price_min": 140,
-"title": "მანიკიური + პედიკიური გელ ლაქით / Маникюр и педикюр с покрытием гель лак / Manicure + Pedicure with Gel polish",
-"weight": 0
-},
-{
-"category_id": 13490722,
-"duration": 0,
-"id": 13883388,
-"price_max": 506.6,
-"price_min": 178.5,
-"title": "თმის შეჭრა + თმის მოვლის პროცედურა / Стрижка волос + уходовая процедура для волос / Haircut + hair care treatment",
-"weight": 0
-},
-{
-"category_id": 13490722,
-"duration": 0,
-"id": 13883396,
-"price_max": 386.75,
-"price_min": 137.27,
-"title": "თმის შეჭრა + ცივი აღდგენის პროცედურა / Стрижка + процедура холодного восстановления волос / Haircut + cold hair restoration treatment",
 "weight": 0
 },
 {
@@ -692,8 +670,8 @@
 "category_id": 10853988,
 "duration": 0,
 "id": 13479310,
-"price_max": 40,
-"price_min": 40,
+"price_max": 45,
+"price_min": 45,
 "title": "მამაკაცთა წარბის კორექცია / Мужская коррекция бровей / Men’s eyebrow shaping",
 "weight": 0
 },
@@ -1265,24 +1243,6 @@
 "weight": 10
 },
 {
-"category_id": 7171915,
-"duration": 0,
-"id": 6566817,
-"price_max": 35,
-"price_min": 35,
-"title": "წარბების კორექცია ქალ. / Коррекция бровей женская / Eyebrow correction for women",
-"weight": 8
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 6566835,
-"price_max": 60,
-"price_min": 60,
-"title": "წარბების შეღებვა + კორექცია / Коррекция и окрашивание бровей / Eyebrow tinting + correction",
-"weight": 7
-},
-{
 "category_id": 7072531,
 "duration": 0,
 "id": 10854066,
@@ -1290,15 +1250,6 @@
 "price_min": 0,
 "title": "ელოს ლიფტინგი მუცელი / ELOS-лифтинг живота / ELOS abdominal lifting",
 "weight": 7
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 6545727,
-"price_max": 100,
-"price_min": 100,
-"title": "წარბების ლამინირება + კორექცია + შეღებვა / Ламинирование бровей + коррекция + окрашивание / Eyebrow lamination + correction + coloring",
-"weight": 6
 },
 {
 "category_id": 7072531,
@@ -1319,15 +1270,6 @@
 "weight": 5
 },
 {
-"category_id": 7171915,
-"duration": 0,
-"id": 10154468,
-"price_max": 70,
-"price_min": 70,
-"title": "წარბების ლამინირება / Ламинирование бровей / Eyebrow lamination",
-"weight": 5
-},
-{
 "category_id": 7072531,
 "duration": 0,
 "id": 7362859,
@@ -1335,15 +1277,6 @@
 "price_min": 300,
 "title": "ხალის, პაპილომის მოშორება / Удаление родинок, папиллом / Mole and papilloma removal",
 "weight": 4
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 10854114,
-"price_max": 35,
-"price_min": 35,
-"title": "წარბების/წამწამების შეღებვა / Окрашивание бровей/ресниц / Eyebrow/eyelash tinting",
-"weight": 3
 },
 {
 "category_id": 7072531,
@@ -1362,15 +1295,6 @@
 "price_min": 0,
 "title": "კონსულტაცია / Консультация / Consultation",
 "weight": 1
-},
-{
-"category_id": 7171915,
-"duration": 0,
-"id": 13504236,
-"price_max": 80,
-"price_min": 80,
-"title": "წარბების ლამინირება + კორექცია / Ламинирование + коррекция бровей / Eyebrow lamination + correction",
-"weight": 0
 },
 {
 "category_id": 7072531,
@@ -1397,6 +1321,60 @@
 "price_max": 290,
 "price_min": 290,
 "title": "კაპილარების მოშორება 500-800იმპ / Удаление капилляров 500-800имп / Capillary removal 500-800imp",
+"weight": 0
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 6566817,
+"price_max": 35,
+"price_min": 35,
+"title": "წარბების კორექცია ქალ. / Коррекция бровей женская / Eyebrow correction for women",
+"weight": 8
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 6566835,
+"price_max": 60,
+"price_min": 60,
+"title": "წარბების შეღებვა + კორექცია / Коррекция и окрашивание бровей / Eyebrow tinting + correction",
+"weight": 7
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 6545727,
+"price_max": 100,
+"price_min": 100,
+"title": "წარბების ლამინირება + კორექცია + შეღებვა / Ламинирование бровей + коррекция + окрашивание / Eyebrow lamination + correction + coloring",
+"weight": 6
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 10154468,
+"price_max": 70,
+"price_min": 70,
+"title": "წარბების ლამინირება / Ламинирование бровей / Eyebrow lamination",
+"weight": 5
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 10854114,
+"price_max": 35,
+"price_min": 35,
+"title": "წარბების/წამწამების შეღებვა / Окрашивание бровей/ресниц / Eyebrow/eyelash tinting",
+"weight": 3
+},
+{
+"category_id": 7171915,
+"duration": 0,
+"id": 13504236,
+"price_max": 80,
+"price_min": 80,
+"title": "წარბების ლამინირება + კორექცია / Ламинирование + коррекция бровей / Eyebrow lamination + correction",
 "weight": 0
 },
 {
@@ -2037,96 +2015,6 @@
 "price_min": 200,
 "title": "ნულოვანი ქუთოთოს დაფერვა / Татуаж межресничной зоны / Inter-eyelash tattooing",
 "weight": 2
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6567004,
-"price_max": 40,
-"price_min": 40,
-"title": "კლასიკური ბიკინი ვოსკი / Восковая депиляция: классическое бикини / Waxing: classic bikini",
-"weight": 310
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6567003,
-"price_max": 80,
-"price_min": 50,
-"title": "ღრმა ბიკინი ვოსკი / Восковая депиляция: глубокое бикини / Waxing: deep bikini",
-"weight": 309
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6567002,
-"price_max": 20,
-"price_min": 20,
-"title": "იღლიები ვოსკი / Восковая депиляция: подмышки / Waxing: underarms",
-"weight": 308
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6567001,
-"price_max": 25,
-"price_min": 25,
-"title": "ყელი/კეფა ვოსკი / Восковая депиляция: шея / Waxing: neck",
-"weight": 307
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6567000,
-"price_max": 15,
-"price_min": 15,
-"title": "შუბლი ვოსკი / Восковая депиляция: лоб / Waxing: forehead",
-"weight": 306
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6566999,
-"price_max": 15,
-"price_min": 15,
-"title": "ბაკები ვოსკი / Восковая депиляция: бакенбарды / Waxing: sideburns",
-"weight": 305
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6566998,
-"price_max": 15,
-"price_min": 15,
-"title": "ზედა ტუჩი ვოსკი / Восковая депиляция: верхняя губа / Waxing: upper lip",
-"weight": 304
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6566997,
-"price_max": 40,
-"price_min": 40,
-"title": "სახე მთლიანი ვოსკი / Восковая депиляция: лицо полностью / Waxing: full face",
-"weight": 303
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6566996,
-"price_max": 30,
-"price_min": 30,
-"title": "ხელები იდაყვამდე ვოსკი / Восковая депиляция: руки до локтя / Waxing: arms to the elbow",
-"weight": 302
-},
-{
-"category_id": 7239107,
-"duration": 0,
-"id": 6566995,
-"price_max": 50,
-"price_min": 50,
-"title": "ხელები მთლიანი ვოსკი / Восковая депиляция: руки полностью / Waxing: full arms",
-"weight": 301
 },
 {
 "category_id": 13234291,
@@ -3317,49 +3205,247 @@
 "weight": 1
 },
 {
+"category_id": 7239107,
+"duration": 0,
+"id": 6567004,
+"price_max": 40,
+"price_min": 40,
+"title": "კლასიკური ბიკინი ვოსკი / Восковая депиляция: классическое бикини / Waxing: classic bikini",
+"weight": 310
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6567003,
+"price_max": 80,
+"price_min": 50,
+"title": "ღრმა ბიკინი ვოსკი / Восковая депиляция: глубокое бикини / Waxing: deep bikini",
+"weight": 309
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6567002,
+"price_max": 25,
+"price_min": 25,
+"title": "იღლიები ვოსკი / Восковая депиляция: подмышки / Waxing: underarms",
+"weight": 308
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6567001,
+"price_max": 25,
+"price_min": 25,
+"title": "ყელი/კეფა ვოსკი / Восковая депиляция: шея / Waxing: neck",
+"weight": 307
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6567000,
+"price_max": 20,
+"price_min": 20,
+"title": "შუბლი ვოსკი / Восковая депиляция: лоб / Waxing: forehead",
+"weight": 306
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6566999,
+"price_max": 20,
+"price_min": 20,
+"title": "ბაკები ვოსკი / Восковая депиляция: бакенбарды / Waxing: sideburns",
+"weight": 305
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6566998,
+"price_max": 15,
+"price_min": 15,
+"title": "ზედა ტუჩი ვოსკი / Восковая депиляция: верхняя губа / Waxing: upper lip",
+"weight": 304
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6566997,
+"price_max": 50,
+"price_min": 50,
+"title": "სახე მთლიანი ვოსკი / Восковая депиляция: лицо полностью / Waxing: full face",
+"weight": 303
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6566996,
+"price_max": 35,
+"price_min": 35,
+"title": "ხელები იდაყვამდე ვოსკი / Восковая депиляция: руки до локтя / Waxing: arms to the elbow",
+"weight": 302
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 6566995,
+"price_max": 50,
+"price_min": 50,
+"title": "ხელები მთლიანი ვოსკი / Восковая депиляция: руки полностью / Waxing: full arms",
+"weight": 301
+},
+{
+"category_id": 7239107,
+"duration": 0,
+"id": 14018920,
+"price_max": 15,
+"price_min": 15,
+"title": "ნესტოები / Ноздри / Nostrils",
+"weight": 0
+},
+{
+"category_id": 12906474,
+"duration": 0,
+"id": 13010113,
+"price_max": 60,
+"price_min": 60,
+"title": "სახე მთლიანი / Лицо полностью / Full face",
+"weight": 0
+},
+{
+"category_id": 12906474,
+"duration": 0,
+"id": 13010114,
+"price_max": 20,
+"price_min": 20,
+"title": "ყურები / Уши / Ears",
+"weight": 0
+},
+{
+"category_id": 12906474,
+"duration": 0,
+"id": 13010115,
+"price_max": 20,
+"price_min": 20,
+"title": "ცხვირი / Нос / Nose",
+"weight": 0
+},
+{
+"category_id": 12906474,
+"duration": 0,
+"id": 13010116,
+"price_max": 30,
+"price_min": 30,
+"title": "წარბები / Брови / Eyebrows",
+"weight": 0
+},
+{
+"category_id": 12906474,
+"duration": 0,
+"id": 14018929,
+"price_max": 20,
+"price_min": 20,
+"title": "ღაწვები / Скулы / Chins",
+"weight": 0
+},
+{
+"category_id": 7171919,
+"duration": 0,
+"id": 13010076,
+"price_max": 80,
+"price_min": 80,
+"title": "ხელები მთლიანი / Руки полностью / Full Arms",
+"weight": 332
+},
+{
+"category_id": 7171919,
+"duration": 0,
+"id": 13010075,
+"price_max": 50,
+"price_min": 50,
+"title": "ხელები იდაყვამდე / Руки до локтей / Arms to the elbows",
+"weight": 331
+},
+{
+"category_id": 7171919,
+"duration": 0,
+"id": 13010069,
+"price_max": 30,
+"price_min": 30,
+"title": "იღლიები / Подмышки / Underarms",
+"weight": 330
+},
+{
+"category_id": 7171919,
+"duration": 0,
+"id": 13010073,
+"price_max": 30,
+"price_min": 30,
+"title": "ყელი / Шея / Front of the neck",
+"weight": 329
+},
+{
 "category_id": 7171919,
 "duration": 0,
 "id": 13010070,
 "price_max": 30,
 "price_min": 30,
-"title": "კეფა ძაფი",
+"title": "კეფა / Задняя сторона шеи / The back of the neck",
 "weight": 328
 },
 {
 "category_id": 7171919,
 "duration": 0,
 "id": 13010071,
-"price_max": 20,
-"price_min": 20,
-"title": "ნიკაპი ძაფი",
+"price_max": 15,
+"price_min": 15,
+"title": "ნიკაპი / Подбородок / Chin",
 "weight": 327
 },
 {
 "category_id": 7171919,
 "duration": 0,
+"id": 13010074,
+"price_max": 30,
+"price_min": 30,
+"title": "შუბლი / Область лба / Forehead",
+"weight": 326
+},
+{
+"category_id": 7171919,
+"duration": 0,
 "id": 13010067,
-"price_max": 25,
-"price_min": 25,
-"title": "ბაკები ძაფი",
+"price_max": 30,
+"price_min": 30,
+"title": "ბაკები / Бакенбарды / Whiskers",
 "weight": 325
 },
 {
 "category_id": 7171919,
 "duration": 0,
 "id": 13010068,
-"price_max": 20,
-"price_min": 20,
-"title": "ზედა ტუჩი ძაფი",
+"price_max": 15,
+"price_min": 15,
+"title": "ზედა ტუჩი / Усики / Upper lip",
 "weight": 324
 },
 {
 "category_id": 7171919,
 "duration": 0,
 "id": 13010072,
-"price_max": 60,
-"price_min": 60,
-"title": "სახე მთლიანი ძაფი",
+"price_max": 70,
+"price_min": 70,
+"title": "სახე მთლიანი / Лицо полностью / Full face",
 "weight": 323
+},
+{
+"category_id": 7171919,
+"duration": 0,
+"id": 14018909,
+"price_max": 80,
+"price_min": 80,
+"title": "სახე + ყელი / Лицо + шея / Face + neck",
+"weight": 0
 }
 ],
 "source": "book_services"
