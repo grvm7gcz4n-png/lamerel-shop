@@ -14,6 +14,9 @@ BRAND_CATEGORIES = {            # категория Altegio -> бренд на 
     1026089: 'MOCHEQI', 728170: "Philip Martin's",
     790220: 'ZO Skin Health', 983813: 'Dermalogica', 602624: 'GIGI', 1018100: 'iS Clinical',   # уход за лицом
 }
+# отдельные услуги, которые показываем на сайте, даже если онлайн-запись Altegio их не отдаёт (запись через WhatsApp)
+EXTRA_SERVICE_IDS = {14019527, 14019530, 14019531, 14019532, 14019533,   # укладка на брашинг по длине
+                     14019535, 14019536, 14019537, 14019538, 14019539}   # кудри на брашинг по длине
 SKIP_CATEGORIES = {599210, 614591}   # сертификаты, абонементы
 # категории услуг, которых нет в онлайн-записи, но которые показываем на сайте (запись через администратора)
 EXTRA_SERVICE_CATEGORIES = {
@@ -86,7 +89,7 @@ def sync_services(auth):
         if t and t.count('/') >= (x.get('title') or '').count('/'): x['title'] = t
     # услуги из EXTRA_SERVICE_CATEGORIES, которых нет в онлайн-записи
     have = {x.get('id') for x in services}
-    extra = [dict(x, nob=1) for x in allsv if x.get('category_id') in EXTRA_SERVICE_CATEGORIES
+    extra = [dict(x, nob=1) for x in allsv if (x.get('category_id') in EXTRA_SERVICE_CATEGORIES or x.get('id') in EXTRA_SERVICE_IDS)
              and x.get('id') not in have and x.get('active') not in (0, False)]
     if extra:
         services = list(services) + extra
