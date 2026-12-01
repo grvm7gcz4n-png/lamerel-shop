@@ -357,7 +357,7 @@
 "ka": "თმის შეჭრა, დაბანა და დავარცხნა",
 "en": "Haircut with washing and styling"
 },
-"pmin": 60,
+"pmin": 65,
 "pmax": 200,
 "dur": 0,
 "w": 50,
@@ -693,8 +693,8 @@
 "ka": "ძირების შეღებვა Farmavita",
 "en": "Root coloring Farmavita"
 },
-"pmin": 90,
-"pmax": 140,
+"pmin": 100,
+"pmax": 200,
 "dur": 0,
 "w": 16,
 "p": 21
@@ -703,11 +703,11 @@
 "id": 13485257,
 "cat": 13489348,
 "n": {
-"ru": "Окрашивание корней в один тон Londa ( более 2-х см )",
-"ka": "ძირების შეღებვა Londa (2 სმ-ზე მეტი)",
-"en": "Root coloring Londa (more than 2 cm)"
+"ru": "Окрашивание корней Londa",
+"ka": "ძირების შეღებვა Londa",
+"en": "Root coloring Londa"
 },
-"pmin": 110,
+"pmin": 120,
 "pmax": 250,
 "dur": 0,
 "w": 15,
@@ -717,29 +717,15 @@
 "id": 13485232,
 "cat": 13489348,
 "n": {
-"ru": "Окрашивание корней Wella, L'Oréal",
-"ka": "ძირების შეღებვა Wella, L'Oréal",
-"en": "Root coloring Wella, L'Oréal"
+"ru": "Окрашивание корней Wella, L'Oréal, Balmain",
+"ka": "ძირების შეღებვა Wella, L'Oréal, Balmain",
+"en": "Root coloring Wella, L'Oréal, Balmain"
 },
-"pmin": 120,
-"pmax": 250,
+"pmin": 140,
+"pmax": 260,
 "dur": 0,
 "w": 14,
 "p": 92
-},
-{
-"id": 13485226,
-"cat": 13489348,
-"n": {
-"ru": "Окрашивание корней Farmavita (более 2 см)",
-"ka": "ძირების შეღებვა Farmavita (2სმ-ზე მეტი)",
-"en": "Root coloring Farmavita (more than 2 cm)"
-},
-"pmin": 100,
-"pmax": 160,
-"dur": 0,
-"w": 13,
-"p": 3
 },
 {
 "id": 13485278,

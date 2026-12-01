@@ -212,7 +212,7 @@
 "duration": 0,
 "id": 13484922,
 "price_max": 200,
-"price_min": 60,
+"price_min": 65,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
 "weight": 50
 },
@@ -427,8 +427,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485224,
-"price_max": 140,
-"price_min": 90,
+"price_max": 200,
+"price_min": 100,
 "title": "ძირების შეღებვა Farmavita / Окрашивание корней Farmavita / Root coloring Farmavita",
 "weight": 16
 },
@@ -437,27 +437,18 @@
 "duration": 0,
 "id": 13485257,
 "price_max": 250,
-"price_min": 110,
-"title": "ძირების შეღებვა Londa (2 სმ-ზე მეტი) / Окрашивание корней в один тон Londa ( более 2-х см ) / Root coloring Londa (more than 2 cm)",
+"price_min": 120,
+"title": "ძირების შეღებვა Londa / Окрашивание корней Londa / Root coloring Londa",
 "weight": 15
 },
 {
 "category_id": 13489348,
 "duration": 0,
 "id": 13485232,
-"price_max": 250,
-"price_min": 120,
-"title": "ძირების შეღებვა Wella, L'Oréal / Окрашивание корней Wella, L'Oréal / Root coloring Wella, L'Oréal",
+"price_max": 260,
+"price_min": 140,
+"title": "ძირების შეღებვა Wella, L'Oréal, Balmain / Окрашивание корней Wella, L'Oréal, Balmain / Root coloring Wella, L'Oréal, Balmain",
 "weight": 14
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485226,
-"price_max": 160,
-"price_min": 100,
-"title": "ძირების შეღებვა Farmavita (2სმ-ზე მეტი) / Окрашивание корней Farmavita (более 2 см) / Root coloring Farmavita (more than 2 cm)",
-"weight": 13
 },
 {
 "category_id": 13489348,
