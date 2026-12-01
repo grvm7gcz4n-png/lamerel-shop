@@ -229,9 +229,17 @@ def build_services():
     I18N=json.load(open(i18f)) if os.path.exists(i18f) else {}
     pf=os.path.join(ROOT,'tools/service_popularity.json')
     POP=json.load(open(pf)) if os.path.exists(pf) else {}
+    # услуги с ценой по длине волос заменяют старые услуги с диапазоном: старые на сайте скрыты,
+    # новые встают на их место (популярность старой), внутри — от коротких к длинным (по weight Altegio)
+    REPLACED={13484932:[14019527,14019530,14019531,14019532,14019533],   # укладка на брашинг
+              13477938:[14019535,14019536,14019537,14019538,14019539]}   # кудри на брашинг
+    for old_id,new_ids in REPLACED.items():
+        for n_id in new_ids: POP.setdefault(str(n_id),POP.get(str(old_id),0))
+    live_ids={x['id'] for x in d['services']}
+    SKIP={o for o,ns in REPLACED.items() if all(n in live_ids for n in ns)}
     out=[]
     for x in d['services']:
-        if not x['title']: continue
+        if not x['title'] or x['id'] in SKIP: continue
         n=split3(x['title']); n.update(I18N.get(str(x['id']),{}))
         out.append(dict(id=x['id'],cat=x['category_id'],n=n,pmin=x['price_min'],pmax=x['price_max'],dur=x['duration'],w=x.get('weight',0),p=POP.get(str(x['id']),0)))
         if x.get('nob'): out[-1]['nob']=1
