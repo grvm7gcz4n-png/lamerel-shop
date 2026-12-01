@@ -52,6 +52,9 @@ def main():
         d = unwrap(call('GET', f'/book_services/{LOCATION}', auth)) or {}
         have = {x.get('id') for x in (d.get('services') or [])}
         return [int(i) for i in ids if int(i) in have]
+    if req.get('book_check'):   # только проверить, что видит онлайн-запись
+        rep['book_after'] = in_booking(req.get('watch') or [])
+        json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     if req.get('put_test'):   # booking_title через PUT /services (как в настройках), со всеми мастерами; до/после — в отчёт
         ids = list(req['put_test'])
         rep['book_before'] = in_booking(req.get('watch') or ids)
