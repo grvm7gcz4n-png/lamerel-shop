@@ -1,0 +1,38 @@
+name: Названия услуг для онлайн-записи в Altegio (разовое)
+
+on:
+  push:
+    paths:
+      - 'tools/booking_titles_request.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: altegio-sync
+  cancel-in-progress: false
+
+jobs:
+  booking_titles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Заполнить названия для онлайн-записи
+        env:
+          ALTEGIO_PARTNER_TOKEN: ${{ secrets.ALTEGIO_PARTNER_TOKEN }}
+          ALTEGIO_LOGIN: ${{ secrets.ALTEGIO_LOGIN }}
+          ALTEGIO_PASSWORD: ${{ secrets.ALTEGIO_PASSWORD }}
+        run: python tools/service_booking_titles.py
+      - name: Сохранить отчёт
+        if: always()
+        run: |
+          git config user.name "lamerel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/booking_titles_report.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Отчёт: названия услуг для онлайн-записи"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

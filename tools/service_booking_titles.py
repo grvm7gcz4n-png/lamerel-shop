@@ -1,0 +1,49 @@
+"""Разовое заполнение поля «Название для онлайн-записи» (booking_title) у услуг Altegio.
+Запрос: tools/booking_titles_request.json {"titles": {"<service_id>": "<название для клиентов>", ...}}
+Меняется только booking_title. Для каждой услуги: читаем карточку, отправляем booking_title,
+читаем снова и сверяем название, категорию, цены, длительность, активность и мастеров. При расхождении — стоп.
+Отчёт: tools/booking_titles_report.json"""
+import json, os, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sync_altegio import call, unwrap, LOCATION, ROOT
+
+CHECK = ['title', 'category_id', 'price_min', 'price_max', 'duration', 'active', 'comment']
+
+def staff(s):
+    return sorted((x.get('id'), x.get('seance_length')) for x in (s.get('staff') or []))
+
+def get(sid, auth):
+    s = unwrap(call('GET', f'/company/{LOCATION}/services/{sid}', auth))
+    return s[0] if isinstance(s, list) else s
+
+def main():
+    req = json.load(open(os.path.join(ROOT, 'tools/booking_titles_request.json')))
+    rep_f = os.path.join(ROOT, 'tools/booking_titles_report.json')
+    rep = {'done': {}, 'errors': {}}
+    partner, login, pw = (os.environ.get(k, '') for k in ('ALTEGIO_PARTNER_TOKEN', 'ALTEGIO_LOGIN', 'ALTEGIO_PASSWORD'))
+    ut = unwrap(call('POST', '/auth', f'Bearer {partner.strip()}', {'login': login.strip(), 'password': pw}))['user_token']
+    auth = f'Bearer {partner.strip()}, User {ut}'
+    for sid, new in req['titles'].items():
+        try:
+            s = get(sid, auth)
+            if (s.get('booking_title') or '').strip() == new:
+                rep['done'][sid] = {'title': s.get('title'), 'booking_title': new, 'note': 'уже было'}; continue
+            call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, {'booking_title': new})
+            time.sleep(0.4)
+            s2 = get(sid, auth)
+            diff = [k for k in CHECK if str(s.get(k)) != str(s2.get(k))]
+            if staff(s) != staff(s2): diff.append('staff')
+            if (s2.get('booking_title') or '').strip() != new: diff.append('booking_title не сменился')
+            if diff:
+                rep['errors'][sid] = {'title': s.get('title'), 'diff': {k: [s.get(k), s2.get(k)] for k in diff if k in s},
+                                      'booking_title': s2.get('booking_title'), 'note': ', '.join(diff)}
+                print('СТОП: расхождение', sid, diff); break
+            rep['done'][sid] = {'title': s2.get('title'), 'booking_title': new, 'old_booking_title': s.get('booking_title')}
+            print('ok', sid, new)
+        except Exception as e:
+            rep['errors'][sid] = {'note': str(e)[:400]}
+            print('ошибка', sid, e); break
+    json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1)
+
+if __name__ == '__main__':
+    main()
