@@ -210,119 +210,11 @@
 {
 "category_id": 13489348,
 "duration": 0,
-"id": 14019539,
-"price_max": 150,
-"price_min": 150,
-"title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Кудри на брашинг — очень длинные + наращённые волосы / Curls with brushing — extra long hair + extensions",
-"weight": 342
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019538,
-"price_max": 120,
-"price_min": 120,
-"title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ / Кудри на брашинг — очень длинные волосы / Curls with brushing — extra long hair",
-"weight": 341
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019537,
-"price_max": 85,
-"price_min": 85,
-"title": "დახვევა ბრაშინგზე — გრძელი თმა / Кудри на брашинг — длинные волосы / Curls with brushing — long hair",
-"weight": 340
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019536,
-"price_max": 65,
-"price_min": 65,
-"title": "დახვევა ბრაშინგზე — საშუალო თმა / Кудри на брашинг — средние волосы / Curls with brushing — medium hair",
-"weight": 339
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019535,
-"price_max": 50,
-"price_min": 50,
-"title": "დახვევა ბრაშინგზე — მოკლე თმა / Кудри на брашинг — короткие волосы / Curls with brushing — short hair",
-"weight": 338
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019533,
-"price_max": 120,
-"price_min": 120,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Укладка на брашинг — очень длинные + наращённые волосы / Blowout — extra long hair + extensions",
-"weight": 337
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019532,
-"price_max": 90,
-"price_min": 90,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — თმა წელის ქვემოთ / Укладка на брашинг — очень длинные волосы / Blowout — extra long hair",
-"weight": 336
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019531,
-"price_max": 70,
-"price_min": 70,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — გრძელი თმა / Укладка на брашинг — длинные волосы / Blowout — long hair",
-"weight": 335
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019530,
-"price_max": 55,
-"price_min": 55,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — საშუალო თმა / Укладка на брашинг — средние волосы / Blowout — medium hair",
-"weight": 334
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019527,
-"price_max": 40,
-"price_min": 40,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — მოკლე თმა / Укладка на брашинг — короткие волосы / Blowout — short hair",
-"weight": 333
-},
-{
-"category_id": 13489348,
-"duration": 0,
 "id": 13484922,
 "price_max": 200,
 "price_min": 60,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
 "weight": 39
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13484932,
-"price_max": 150,
-"price_min": 40,
-"title": "დავარცხნა ბრაშინგით / Blowout (straight) / Укладка на брашинг",
-"weight": 38
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13477938,
-"price_max": 150,
-"price_min": 50,
-"title": "დახვევა ბრაშინგით / Кудри на брашинг / Curls with brushing",
-"weight": 37
 },
 {
 "category_id": 13489348,
