@@ -42,7 +42,10 @@ def main():
         except Exception as e: rep['perms_error'] = str(e)[:300]
     if req.get('who_only'):
         json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
+    n = 0
     for sid, new in req['titles'].items():
+        if req.get('limit') and n >= req['limit']: break
+        n += 1
         try:
             s = get(sid, auth)
             if (s.get('booking_title') or '').strip() == new:
@@ -51,6 +54,7 @@ def main():
             for k in ('tax_variant', 'vat_id', 'seance_search_start', 'seance_search_finish', 'step', 'seance_search_step'):
                 if body[k] is None: body[k] = 0
             for k in ('is_multi', 'is_need_limit_date'): body[k] = bool(body[k])
+            body['active'] = s.get('active'); body['comment'] = s.get('comment') or ''   # иначе Altegio сбрасывает их
             body['booking_title'] = new
             call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, body)
             time.sleep(0.4)
