@@ -7,6 +7,8 @@ import json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sync_altegio import call, unwrap, LOCATION, ROOT
 
+REQ = ['title', 'category_id', 'price_min', 'price_max', 'duration', 'is_multi', 'tax_variant', 'vat_id',
+       'is_need_limit_date', 'seance_search_start', 'seance_search_finish', 'step', 'seance_search_step']
 CHECK = ['title', 'category_id', 'price_min', 'price_max', 'duration', 'active', 'comment']
 
 def staff(s):
@@ -28,7 +30,12 @@ def main():
             s = get(sid, auth)
             if (s.get('booking_title') or '').strip() == new:
                 rep['done'][sid] = {'title': s.get('title'), 'booking_title': new, 'note': 'уже было'}; continue
-            call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, {'booking_title': new})
+            body = {k: s.get(k) for k in REQ}   # обязательные поля — те же, что сейчас в карточке
+            for k in ('tax_variant', 'vat_id', 'seance_search_start', 'seance_search_finish', 'step', 'seance_search_step'):
+                if body[k] is None: body[k] = 0
+            for k in ('is_multi', 'is_need_limit_date'): body[k] = bool(body[k])
+            body['booking_title'] = new
+            call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, body)
             time.sleep(0.4)
             s2 = get(sid, auth)
             diff = [k for k in CHECK if str(s.get(k)) != str(s2.get(k))]
