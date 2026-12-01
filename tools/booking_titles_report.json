@@ -2,7 +2,7 @@
  "done": {},
  "errors": {
   "14019527": {
-   "note": "PATCH /company/231935/services/14019527 -> HTTP 422: {\"success\":false,\"data\":null,\"meta\":{\"message\":\"An error occurred\",\"errors\":{\"[price_min]\":[\"This field is missing.\"],\"[duration]\":[\"This field is missing.\"],\"[price_max]\":[\"This field is missing.\"],\"[title]\":[\"This field is missing.\"],\"[is_multi]\":[\"This field is missing.\"],\"[tax_variant]\":[\"This f"
+   "note": "PATCH /company/231935/services/14019527 -> HTTP 403: {\"success\":false,\"data\":null,\"meta\":{\"message\":\"Insufficient rights\"}}"
   }
  }
 }
