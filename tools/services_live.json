@@ -210,101 +210,29 @@
 {
 "category_id": 13489348,
 "duration": 0,
-"id": 14019727,
-"price_max": 150,
-"price_min": 150,
-"title": "დახვევა ბრაშინგზე — ძალიან გრძელი დაგრძელებული თმა / Укладка кудри на очень длинные наращённые волосы / Curls — extra long hair extensions",
-"weight": 352
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019726,
-"price_max": 120,
-"price_min": 120,
-"title": "დახვევა ბრაშინგზე — ძალიან გრძელი თმა / Укладка кудри на очень длинные волосы / Curls — extra long hair",
-"weight": 351
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019725,
-"price_max": 85,
-"price_min": 85,
-"title": "დახვევა ბრაშინგზე — გრძელი თმა / Укладка кудри на длинные волосы / Curls — long hair",
-"weight": 350
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019723,
-"price_max": 65,
-"price_min": 65,
-"title": "დახვევა ბრაშინგზე — საშუალო თმა / Укладка кудри на средние волосы / Curls — medium hair",
-"weight": 349
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019722,
-"price_max": 50,
-"price_min": 50,
-"title": "დახვევა ბრაშინგზე — მოკლე თმა / Укладка кудри на короткие волосы / Curls — short hair",
-"weight": 348
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019721,
-"price_max": 120,
-"price_min": 120,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — ძალიან გრძელი დაგრძელებული თმა / Укладка на очень длинные наращённые волосы / Blowout — extra long hair extensions",
-"weight": 347
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019720,
-"price_max": 90,
-"price_min": 90,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — ძალიან გრძელი თმა / Укладка на очень длинные волосы / Blowout — extra long hair",
-"weight": 346
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019719,
-"price_max": 70,
-"price_min": 70,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — გრძელი თმა / Укладка на длинные волосы / Blowout — long hair",
-"weight": 345
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019718,
-"price_max": 55,
-"price_min": 55,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — საშუალო თმა / Укладка на средние волосы / Blowout — medium hair",
-"weight": 344
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 14019711,
-"price_max": 40,
-"price_min": 40,
-"title": "დავარცხნა (დასწორება) ბრაშინგზე — მოკლე თმა / Укладка на короткие волосы / Blowout — short hair",
-"weight": 343
-},
-{
-"category_id": 13489348,
-"duration": 0,
 "id": 13484922,
 "price_max": 200,
 "price_min": 60,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
+"weight": 50
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484932,
+"price_max": 120,
+"price_min": 40,
+"title": "დავარცხნა ბრაშინგით / Blowout (straight) / Укладка на брашинг",
 "weight": 39
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13477938,
+"price_max": 150,
+"price_min": 50,
+"title": "დახვევა ბრაშინგით / Кудри на брашинг / Curls with brushing",
+"weight": 38
 },
 {
 "category_id": 13489348,
@@ -313,7 +241,7 @@
 "price_max": 120,
 "price_min": 50,
 "title": "სტაილერით დახვევა/ styling with a hair styler / Укладка на стайлер",
-"weight": 36
+"weight": 37
 },
 {
 "category_id": 13489348,
@@ -322,7 +250,7 @@
 "price_max": 150,
 "price_min": 60,
 "title": "ვარცხნილობა / Evening styling / Прическа",
-"weight": 35
+"weight": 36
 },
 {
 "category_id": 13489348,
@@ -331,7 +259,7 @@
 "price_max": 50,
 "price_min": 20,
 "title": "ჩოლკის შეჭრა / Стрижка челки / Bangs trim",
-"weight": 34
+"weight": 35
 },
 {
 "category_id": 13489348,
@@ -340,7 +268,7 @@
 "price_max": 150,
 "price_min": 30,
 "title": "თმის წნვა / braiding / Плетение",
-"weight": 33
+"weight": 34
 },
 {
 "category_id": 13489348,
@@ -349,7 +277,7 @@
 "price_max": 120,
 "price_min": 80,
 "title": "აფრო კულულები / afro curls / Афро кудри",
-"weight": 32
+"weight": 33
 },
 {
 "category_id": 13489348,
@@ -358,7 +286,7 @@
 "price_max": 50,
 "price_min": 50,
 "title": "თავის კანის დეტოქს პილინგის ნიღაბი Kerastase /Detox scalp peeling mask Kerastase / Детокс пилинг маска для кожи головы от Kerastase",
-"weight": 31
+"weight": 32
 },
 {
 "category_id": 13489348,
@@ -367,7 +295,7 @@
 "price_max": 400,
 "price_min": 150,
 "title": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's / Увлажняющий и восстанавливающий уход для волос Philip Martin's / Philip Martin's Moisturizing and Restorative Hair Care",
-"weight": 30
+"weight": 31
 },
 {
 "category_id": 13489348,
@@ -376,7 +304,7 @@
 "price_max": 250,
 "price_min": 130,
 "title": "Brae სამსაფეხურიანი თმის აღდგენის მოვლა /Brae трехступенчатый уход для восстановления волос / Brae three-step hair repair treatment",
-"weight": 29
+"weight": 30
 },
 {
 "category_id": 13489348,
@@ -385,7 +313,7 @@
 "price_max": 50,
 "price_min": 50,
 "title": "Mocheqi მოვლა / Mocheqi hair treatment / Уход Mocheqi",
-"weight": 28
+"weight": 29
 },
 {
 "category_id": 13489348,
@@ -394,7 +322,7 @@
 "price_max": 250,
 "price_min": 150,
 "title": "თმის აღდგენა K18 / Hair restoration K18 / Восстановление волос K18",
-"weight": 27
+"weight": 28
 },
 {
 "category_id": 13489348,
@@ -403,6 +331,15 @@
 "price_max": 50,
 "price_min": 50,
 "title": "თმის ღრმა მკვებავი მოვლა Kerastase Nutritive / Deep nourishing hair treatment Kerastase Nutritive / Уход для глубокого питания волос Kerastase Nutritive",
+"weight": 27
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485179,
+"price_max": 250,
+"price_min": 150,
+"title": "Kerastase Fusio-Dose ამპულური მოვლა / Kerastase Fusio-Dose ampoule treatment / Ампульный уход Kerastase Fusio Dose",
 "weight": 26
 },
 {
@@ -412,15 +349,6 @@
 "price_max": 600,
 "price_min": 250,
 "title": "ბიოდახვევა / Биозавивка волос / Bio-curling of hair",
-"weight": 25
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485179,
-"price_max": 250,
-"price_min": 150,
-"title": "Kerastase Fusio-Dose ამპულური მოვლა / Kerastase Fusio-Dose ampoule treatment / Ампульный уход Kerastase Fusio Dose",
 "weight": 25
 },
 {
