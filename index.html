@@ -1193,7 +1193,9 @@ function svRank(x){
   if(m)return KX.indexOf(m[2].toUpperCase());
   return /\+/.test(t)?10:99;
 }
-function svSort(a,b){const ra=svRank(a),rb=svRank(b);if(ra!==rb)return ra-rb;if(ra===10)return (b.pmin||0)-(a.pmin||0);return (b.p||0)-(a.p||0)||(a.w||0)-(b.w||0)||svN(a).localeCompare(svN(b))}
+// в этих категориях порядок как в Altegio (по «весу», при равенстве — как отдаёт Altegio)
+const ALT_ORDER=[7239103];
+function svSort(a,b){if(ALT_ORDER.includes(a.cat)&&a.cat===b.cat)return (b.w||0)-(a.w||0);const ra=svRank(a),rb=svRank(b);if(ra!==rb)return ra-rb;if(ra===10)return (b.pmin||0)-(a.pmin||0);return (b.p||0)-(a.p||0)||(a.w||0)-(b.w||0)||svN(a).localeCompare(svN(b))}
 // коллагеновый солярий: описание над списком услуг
 const SOLD={ru:{t:'Коллагеновый солярий Eva Eurosun',p:['Новейший полуоткрытый солярий Eva Eurosun: в нём комфортно даже тем, кто не любит закрытые кабины.','Загар ложится мягко и ровно, а коллагеновые лампы ухаживают за кожей во время сеанса.'],r:'Для первого загара рекомендуем от 13 минут.'},
  ka:{t:'კოლაგენური სოლარიუმი Eva Eurosun',p:['უახლესი ნახევრად ღია სოლარიუმი Eva Eurosun: კომფორტულია მათთვისაც, ვისაც დახურული კაბინა არ უყვარს.','რუჯი რბილად და თანაბრად ეკვრის კანს, კოლაგენის ნათურები კი სეანსის დროს კანს უვლის.'],r:'პირველი რუჯისთვის გირჩევთ 13 წუთიდან.'},

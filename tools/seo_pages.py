@@ -7,6 +7,7 @@ SITE = 'https://lamerel.ge'
 BOOK = 'https://n235464.alteg.io/'
 WA = 'https://wa.me/995555277700'
 PHONE = '+995 555 27-77-00'
+ALT_ORDER = {7239103}   # маникюр и педикюр: порядок как в Altegio (как ALT_ORDER в src/script.js)
 HIDE = {7239107, 12906474}   # восковая депиляция не показывается
 LANGS = ['ru', 'ka', 'en']
 PREFIX = {'ru': '', 'ka': 'ka/', 'en': 'en/'}
@@ -201,6 +202,7 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
             if m: return ['XL', 'L', 'M', 'S', 'XS'].index(m.group(2).upper())
             return 10 if '+' in t else 99
         xs.sort(key=lambda x: (rank(x), -(x.get('pmin') or 0) if rank(x) == 10 else 0, -(x.get('p') or 0), x.get('w') or 0))
+        if cid in ALT_ORDER: xs.sort(key=lambda x: -(x.get('w') or 0))   # порядок как в Altegio
         lis = ''
         for x in xs:
             nm = x['n'].get(lang) or x['n'].get('ru') or ''
