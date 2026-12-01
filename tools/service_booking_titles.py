@@ -23,8 +23,13 @@ def main():
     rep_f = os.path.join(ROOT, 'tools/booking_titles_report.json')
     rep = {'done': {}, 'errors': {}}
     partner, login, pw = (os.environ.get(k, '') for k in ('ALTEGIO_PARTNER_TOKEN', 'ALTEGIO_LOGIN', 'ALTEGIO_PASSWORD'))
-    ut = unwrap(call('POST', '/auth', f'Bearer {partner.strip()}', {'login': login.strip(), 'password': pw}))['user_token']
+    a = unwrap(call('POST', '/auth', f'Bearer {partner.strip()}', {'login': login.strip(), 'password': pw}))
+    ut = a['user_token']
+    # кто входит: имя и id пользователя Altegio (без токена и пароля), логин — замаскирован
+    lg = login.strip(); rep['user'] = {'id': a.get('id'), 'name': a.get('name'), 'login': (lg[:3] + '***' + lg[-4:]) if len(lg) > 7 else '***'}
     auth = f'Bearer {partner.strip()}, User {ut}'
+    if req.get('who_only'):
+        json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     for sid, new in req['titles'].items():
         try:
             s = get(sid, auth)
