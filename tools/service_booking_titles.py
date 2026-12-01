@@ -48,6 +48,35 @@ def main():
             try: rep['inspect'][sid] = get(sid, auth)
             except Exception as e: rep['inspect'][sid] = {'error': str(e)[:300]}
         json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
+    def in_booking(ids):   # какие из услуг видит клиентская онлайн-запись
+        d = unwrap(call('GET', f'/book_services/{LOCATION}', auth)) or {}
+        have = {x.get('id') for x in (d.get('services') or [])}
+        return [int(i) for i in ids if int(i) in have]
+    if req.get('put_test'):   # booking_title через PUT /services (как в настройках), со всеми мастерами; до/после — в отчёт
+        ids = list(req['put_test'])
+        rep['book_before'] = in_booking(req.get('watch') or ids)
+        for sid in ids:
+            new = req['put_test'][sid]
+            try:
+                s0 = get(sid, auth)
+                body = dict(title=s0.get('title'), category_id=s0.get('category_id'), price_min=s0.get('price_min'),
+                            price_max=s0.get('price_max'), duration=s0.get('duration'), comment=s0.get('comment') or '',
+                            booking_title=new, active=1, weight=s0.get('weight'),
+                            staff=[{'id': x.get('id'), 'seance_length': x.get('seance_length')} for x in (s0.get('staff') or [])])
+                call('PUT', f'/services/{LOCATION}/{sid}', auth, body)
+                time.sleep(0.5)
+                s2 = get(sid, auth)
+                diff = [k for k in CHECK if str(s0.get(k)) != str(s2.get(k))]
+                if staff(s0) != staff(s2): diff.append('staff')
+                rep.setdefault('put', {})[sid] = {'booking_title': s2.get('booking_title'), 'ok': (s2.get('booking_title') or '') == new,
+                    'flags_before': [s0.get('active'), s0.get('is_online'), s0.get('service_type')],
+                    'flags_after': [s2.get('active'), s2.get('is_online'), s2.get('service_type')], 'diff': diff}
+                if diff or (s2.get('booking_title') or '') != new: break
+            except Exception as e:
+                rep.setdefault('put', {})[sid] = {'error': str(e)[:400]}; break
+        time.sleep(2)
+        rep['book_after'] = in_booking(req.get('watch') or ids)
+        json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     if req.get('online_fix'):   # вернуть онлайн-запись: тот же PATCH с active=1 и is_online=true, до/после — в отчёт
         for sid in req['online_fix']:
             try:
