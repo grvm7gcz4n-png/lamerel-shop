@@ -42,6 +42,26 @@ def main():
         except Exception as e: rep['perms_error'] = str(e)[:300]
     if req.get('who_only'):
         json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
+    if req.get('online_fix'):   # вернуть онлайн-запись: тот же PATCH с active=1 и is_online=true, до/после — в отчёт
+        for sid in req['online_fix']:
+            try:
+                s0 = get(sid, auth)
+                body = {k: s0.get(k) for k in REQ}
+                for k in ('tax_variant', 'vat_id', 'seance_search_start', 'seance_search_finish', 'step', 'seance_search_step'):
+                    if body[k] is None: body[k] = 0
+                for k in ('is_multi', 'is_need_limit_date'): body[k] = bool(body[k])
+                body.update(booking_title=s0.get('booking_title') or '', comment=s0.get('comment') or '', active=1, is_online=True)
+                call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, body)
+                time.sleep(0.4)
+                s2 = get(sid, auth)
+                diff = [k for k in CHECK if k != 'active' and str(s0.get(k)) != str(s2.get(k))]
+                if staff(s0) != staff(s2): diff.append('staff')
+                if (s2.get('booking_title') or '') != (s0.get('booking_title') or ''): diff.append('booking_title')
+                rep.setdefault('online', {})[sid] = {'before': [s0.get('active'), s0.get('is_online')], 'after': [s2.get('active'), s2.get('is_online')], 'diff': diff}
+                if diff: break
+            except Exception as e:
+                rep.setdefault('online', {})[sid] = {'error': str(e)[:300]}; break
+        json.dump(rep, open(rep_f, 'w'), ensure_ascii=False, indent=1); return
     n = 0
     for sid, new in req['titles'].items():
         if req.get('limit') and n >= req['limit']: break
