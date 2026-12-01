@@ -59,14 +59,14 @@ def main():
             call('PATCH', f'/company/{LOCATION}/services/{sid}', auth, body)
             time.sleep(0.4)
             s2 = get(sid, auth)
-            diff = [k for k in CHECK if str(s.get(k)) != str(s2.get(k))]
+            diff = [k for k in CHECK if k != 'active' and str(s.get(k)) != str(s2.get(k))]   # активность включаем обратно отдельно (Altegio её сбрасывает)
             if staff(s) != staff(s2): diff.append('staff')
             if (s2.get('booking_title') or '').strip() != new: diff.append('booking_title не сменился')
             if diff:
                 rep['errors'][sid] = {'title': s.get('title'), 'diff': {k: [s.get(k), s2.get(k)] for k in diff if k in s},
                                       'booking_title': s2.get('booking_title'), 'note': ', '.join(diff)}
                 print('СТОП: расхождение', sid, diff); break
-            rep['done'][sid] = {'title': s2.get('title'), 'booking_title': new, 'old_booking_title': s.get('booking_title')}
+            rep['done'][sid] = {'title': s2.get('title'), 'booking_title': new, 'old_booking_title': s.get('booking_title'), 'active_after': s2.get('active')}
             print('ok', sid, new)
         except Exception as e:
             rep['errors'][sid] = {'note': str(e)[:400]}
