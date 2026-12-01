@@ -12,7 +12,7 @@
    "tax_variant": null,
    "vat_id": null,
    "print_title": "",
-   "service_type": 0,
+   "service_type": 1,
    "api_service_id": 0,
    "repeat_visit_days_step": null,
    "seance_search_start": 0,
@@ -45,7 +45,7 @@
    "discount": 0,
    "comment": "მხრებამდე / До плеч / Up to the shoulders\n\nდაბანა მომსახურების ღირებულებაში შედის. / Мытьё входит в стоимость услуги. / Washing is included in the service price.",
    "weight": 333,
-   "active": 0,
+   "active": 1,
    "api_id": "0",
    "prepaid": "forbidden",
    "is_multi": false,
@@ -112,7 +112,7 @@
    "dates": [],
    "duration": 2400,
    "resources": [],
-   "is_online": false
+   "is_online": true
   },
   "14019535": {
    "booking_title": "დახვევა ბრაშინგზე — მოკლე თმა (მხრებამდე) / Кудри на брашинг — короткие волосы (до плеч) / Curls with brushing — short hair (to the shoulders)",
@@ -205,8 +205,8 @@
    "resources": [],
    "is_online": true
   },
-  "13484922": {
-   "booking_title": "Стрижка с укладкой и мытьем / თმის შეჭრა, დაბანა და სტაილინგი / haircut with washing and styling",
+  "14019539": {
+   "booking_title": "დახვევა ბრაშინგზე — ძალიან გრძელი დაგრძელებული თმა (წელის ქვემოთ) / Кудри на брашинг — очень длинные наращённые волосы (ниже поясницы) / Curls with brushing — extra long hair extensions (below the waist)",
    "tax_variant": null,
    "vat_id": null,
    "print_title": "",
@@ -233,16 +233,16 @@
    "is_composite": false,
    "technical_break_duration": null,
    "default_technical_break_duration": 0,
-   "id": 13484922,
-   "salon_service_id": 14913202,
-   "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
-   "original_title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
+   "id": 14019539,
+   "salon_service_id": 15495110,
+   "title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Кудри на брашинг — очень длинные + наращённые волосы / Curls with brushing — extra long hair + extensions",
+   "original_title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Кудри на брашинг — очень длинные + наращённые волосы / Curls with brushing — extra long hair + extensions",
    "category_id": 13489348,
-   "price_min": 60,
-   "price_max": 120,
+   "price_min": 150,
+   "price_max": 150,
    "discount": 0,
-   "comment": "დაგრძელებული/ძალიან გრძელი თმისთვის ღირებულებას ემატება 30% / Для нарощенных, сверх длинных волос стоимость +30% /For hair extensions, extra-long hair +30% to the price",
-   "weight": 39,
+   "comment": "წელის ქვემოთ, დაგრძელებული თმა / Ниже поясницы, наращённые волосы / Below the waist, hair extensions\n\nდაბანა მომსახურების ღირებულებაში შედის. / Мытьё входит в стоимость услуги. / Washing is included in the service price.",
+   "weight": 342,
    "active": 1,
    "api_id": "0",
    "prepaid": "forbidden",
@@ -267,22 +267,6 @@
      "name": "Oto Abashidze"
     },
     {
-     "id": 1989699,
-     "seance_length": 3600,
-     "technological_card_id": 0,
-     "image_url": "https://assets.alteg.io/masters/sm/4/47/4793037614c95dd_20241205163154.png",
-     "price": null,
-     "name": "Evgenia Bregeda"
-    },
-    {
-     "id": 2160312,
-     "seance_length": 3600,
-     "technological_card_id": 0,
-     "image_url": "https://assets.alteg.io/masters/sm/2/2a/2ae0eeb868f7636_20240915111811.png",
-     "price": null,
-     "name": "Mariam Tsintsadze"
-    },
-    {
      "id": 2090595,
      "seance_length": 3600,
      "technological_card_id": 0,
@@ -291,15 +275,12 @@
      "name": "Natalia Petrovskaya"
     },
     {
-     "id": 3006717,
+     "id": 2160312,
      "seance_length": 3600,
      "technological_card_id": 0,
-     "image_url": "https://assets.alteg.io/masters/sm/7/79/79c7e42b69408d5_20260604140345.png",
-     "price": {
-      "min": 150,
-      "max": 200
-     },
-     "name": "Aram"
+     "image_url": "https://assets.alteg.io/masters/sm/2/2a/2ae0eeb868f7636_20240915111811.png",
+     "price": null,
+     "name": "Mariam Tsintsadze"
     },
     {
      "id": 3140100,
