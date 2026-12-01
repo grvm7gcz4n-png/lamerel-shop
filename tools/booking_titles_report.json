@@ -1,10 +1,25 @@
 {
  "done": {},
- "errors": {},
+ "errors": {
+  "14019527": {
+   "title": "დავარცხნა (დასწორება) ბრაშინგზე — მოკლე თმა / Укладка на брашинг — короткие волосы / Blowout — short hair",
+   "diff": {
+    "active": [
+     1,
+     0
+    ],
+    "comment": [
+     "მხრებამდე / До плеч / Up to the shoulders\n\nდაბანა მომსახურების ღირებულებაში შედის. / Мытьё входит в стоимость услуги. / Washing is included in the service price.",
+     ""
+    ]
+   },
+   "booking_title": "დავარცხნა (დასწორება) ბრაშინგზე — მოკლე თმა (მხრებამდე) / Укладка на брашинг — короткие волосы (до плеч) / Blowout — short hair (to the shoulders)",
+   "note": "active, comment"
+  }
+ },
  "user": {
   "id": 12956695,
   "name": "Diana 2",
   "login": "dia***.com"
- },
- "perms_error": "GET /locations/231935/users/12956695/permissions -> HTTP 403: {\"success\":false,\"data\":null,\"meta\":{\"message\":\"Insufficient rights\"}}"
+ }
 }
