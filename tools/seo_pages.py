@@ -305,7 +305,6 @@ def page(lang, slug, cats, txt, sv, cats_n, made):
 <div class="intro">{''.join(f'<p>{esc(p)}</p>' for p in ([] if slug in ('laser-epilation', 'collagen-solarium') else intro))}<p>LamereL Beauty Center — {U['addr']}. {U['hours']}.</p></div>
 <div class="cta"><a class="btn pri" href="{BOOK}" target="_blank" rel="noopener">{U['book2']}</a><a class="btn wa" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div>
 {''.join(blocks)}
-<p class="note">{U['note']}</p>
 <div class="more"><b>{U['more']}</b><br>{more}<a href="/#salon">{U['all']}</a></div></main>
 <footer><div class="wrap">{foot}</div></footer>
 <script>document.addEventListener('click',function(e){{var b=e.target.closest('[data-lsub]');if(!b)return;var k=b.dataset.lsub;

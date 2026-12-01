@@ -499,7 +499,7 @@ ru:{home:'Главная',bookShort:'Запись',salon:'Услуги',shop:'М
   'В магазине LamereL Beauty Shop — оригинальная косметика всех категорий: уход за волосами, лицом и телом, декоративная косметика, люкс-бренды и профессиональные марки. Чего нет в наличии, привезём под заказ.'],
  facts:[['400+','услуг'],['12','направлений'],['300 ₾','бесплатная доставка от']],
  contT:'Контакты',coopL:'Сотрудничество',coopM:'Менеджер',hoursL:'Часы работы',hours:'Ежедневно с 10:00 до 20:00',payL:'Оплата',payV:'Карта, перевод, наличные',addrL:'Адрес',addr:'Батуми, ул. Зураба Горгиладзе, 98',phoneL:'Телефон',map:'Открыть на карте',wa:'Написать в WhatsApp',
- svcT:'Услуги салона',svcNote:'Цены указаны в лари. Если указан диапазон, точная стоимость зависит от длины волос, зоны или препарата — мастер назовёт её на консультации. Самые популярные процедуры — в начале списка.',
+ svcT:'Услуги салона',
  allSvc:'Услуги',from:'от',free:'бесплатно',ask:'по консультации',bookS:'Записаться',min:'мин',hr:'ч',svcSearch:'Найти услугу',noSvc:'Ничего не нашлось. Позвоните нам, и мы подскажем.',svcLoading:'Загружаем услуги…',
  svcEmpty:'Список услуг скоро появится. Записаться можно онлайн или по телефону.'},
 ka:{home:'მთავარი',bookShort:'ჩაწერა',salon:'მომსახურებები',shop:'მაღაზია',book:'ონლაინ ჩაწერა',
@@ -516,7 +516,7 @@ ka:{home:'მთავარი',bookShort:'ჩაწერა',salon:'მომ
   'LamereL Beauty Shop-ში — ყველა კატეგორიის ორიგინალური კოსმეტიკა: თმის, სახისა და სხეულის მოვლა, დეკორატიული კოსმეტიკა, ლუქს და პროფესიონალური ბრენდები. რაც მარაგში არ არის, შეკვეთით ჩამოვიტანთ.'],
  facts:[['400+','მომსახურება'],['12','მიმართულება'],['300 ₾','უფასო მიწოდება']],
  contT:'კონტაქტი',coopL:'თანამშრომლობა',coopM:'მენეჯერი',hoursL:'სამუშაო საათები',hours:'ყოველდღე 10:00–20:00',payL:'გადახდა',payV:'ბარათი, გადარიცხვა, ნაღდი',addrL:'მისამართი',addr:'ბათუმი, ზურაბ გორგილაძის ქ. 98',phoneL:'ტელეფონი',map:'რუკაზე ნახვა',wa:'მოგვწერეთ WhatsApp-ში',
- svcT:'სალონის მომსახურებები',svcNote:'ფასები მითითებულია ლარში. დიაპაზონის შემთხვევაში ზუსტი ღირებულება დამოკიდებულია თმის სიგრძეზე, ზონაზე ან პრეპარატზე. ყველაზე პოპულარული პროცედურები სიის დასაწყისშია.',
+ svcT:'სალონის მომსახურებები',
  allSvc:'მომსახურებები',from:'-დან',free:'უფასო',ask:'კონსულტაციით',bookS:'ჩაწერა',min:'წთ',hr:'სთ',svcSearch:'მომსახურების ძებნა',noSvc:'ვერაფერი მოიძებნა. დაგვირეკეთ და დაგეხმარებით.',svcLoading:'იტვირთება…',
  svcEmpty:'მომსახურებების სია მალე გამოჩნდება. ჩაწერა შესაძლებელია ონლაინ ან ტელეფონით.'},
 en:{home:'Home',bookShort:'Book',salon:'Services',shop:'Shop',book:'Book online',
@@ -533,7 +533,7 @@ en:{home:'Home',bookShort:'Book',salon:'Services',shop:'Shop',book:'Book online'
   'LamereL Beauty Shop offers original cosmetics in every category: hair, face and body care, make-up, luxury and professional brands. Anything we don’t stock, we can order for you.'],
  facts:[['400+','services'],['12','service areas'],['300 ₾','free delivery from']],
  contT:'Contacts',coopL:'Partnerships',coopM:'Manager',hoursL:'Opening hours',hours:'Every day 10:00–20:00',payL:'Payment',payV:'Card, transfer, cash',addrL:'Address',addr:'98 Zurab Gorgiladze St, Batumi',phoneL:'Phone',map:'Open in maps',wa:'Message on WhatsApp',
- svcT:'Salon services',svcNote:'Prices in GEL. Where a range is shown, the final price depends on hair length, area or product — your specialist will confirm it. The most popular treatments are listed first.',
+ svcT:'Salon services',
  allSvc:'Services',from:'from',free:'free',ask:'on consultation',bookS:'Book',min:'min',hr:'h',svcSearch:'Find a service',noSvc:'Nothing found. Call us and we will help.',svcLoading:'Loading services…',
  svcEmpty:'The service list is coming soon. You can book online or by phone.'}
 };
