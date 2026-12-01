@@ -13,50 +13,42 @@
   "14019531": {
    "title": "დავარცხნა (დასწორება) ბრაშინგზე — გრძელი თმა / Укладка на брашинг — длинные волосы / Blowout — long hair",
    "booking_title": "დავარცხნა (დასწორება) ბრაშინგზე — გრძელი თმა (წელამდე) / Укладка на брашинг — длинные волосы (до поясницы) / Blowout — long hair (to the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019532": {
    "title": "დავარცხნა (დასწორება) ბრაშინგზე — თმა წელის ქვემოთ / Укладка на брашинг — очень длинные волосы / Blowout — extra long hair",
    "booking_title": "დავარცხნა (დასწორება) ბრაშინგზე — ძალიან გრძელი თმა (წელის ქვემოთ) / Укладка на брашинг — очень длинные волосы (ниже поясницы) / Blowout — extra long hair (below the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019533": {
    "title": "დავარცხნა (დასწორება) ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Укладка на брашинг — очень длинные + наращённые волосы / Blowout — extra long hair + extensions",
    "booking_title": "დავარცხნა (დასწორება) ბრაშინგზე — ძალიან გრძელი დაგრძელებული თმა (წელის ქვემოთ) / Укладка на брашинг — очень длинные наращённые волосы (ниже поясницы) / Blowout — extra long hair extensions (below the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019535": {
    "title": "დახვევა ბრაშინგზე — მოკლე თმა / Кудри на брашинг — короткие волосы / Curls with brushing — short hair",
    "booking_title": "დახვევა ბრაშინგზე — მოკლე თმა (მხრებამდე) / Кудри на брашинг — короткие волосы (до плеч) / Curls with brushing — short hair (to the shoulders)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019536": {
    "title": "დახვევა ბრაშინგზე — საშუალო თმა / Кудри на брашинг — средние волосы / Curls with brushing — medium hair",
    "booking_title": "დახვევა ბრაშინგზე — საშუალო თმა (ბეჭებამდე) / Кудри на брашинг — средние волосы (до лопаток) / Curls with brushing — medium hair (to the shoulder blades)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019537": {
    "title": "დახვევა ბრაშინგზე — გრძელი თმა / Кудри на брашинг — длинные волосы / Curls with brushing — long hair",
    "booking_title": "დახვევა ბრაშინგზე — გრძელი თმა (წელამდე) / Кудри на брашинг — длинные волосы (до поясницы) / Curls with brushing — long hair (to the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019538": {
    "title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ / Кудри на брашинг — очень длинные волосы / Curls with brushing — extra long hair",
    "booking_title": "დახვევა ბრაშინგზე — ძალიან გრძელი თმა (წელის ქვემოთ) / Кудри на брашинг — очень длинные волосы (ниже поясницы) / Curls with brushing — extra long hair (below the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   },
   "14019539": {
    "title": "დახვევა ბრაშინგზე — თმა წელის ქვემოთ + დაგრძელებული / Кудри на брашинг — очень длинные + наращённые волосы / Curls with brushing — extra long hair + extensions",
    "booking_title": "დახვევა ბრაშინგზე — ძალიან გრძელი დაგრძელებული თმა (წელის ქვემოთ) / Кудри на брашинг — очень длинные наращённые волосы (ниже поясницы) / Curls with brushing — extra long hair extensions (below the waist)",
-   "old_booking_title": "",
-   "active_after": 0
+   "note": "уже было"
   }
  },
  "errors": {},
