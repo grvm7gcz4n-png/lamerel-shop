@@ -7232,14 +7232,6 @@
 "stock": 0,
 "title": "Zo Exfoliating Cleanser Normal to Oily Skin 200ml ყუთის გარეშე"
 },
-"24014504": {
-"article": "",
-"barcode": "",
-"brand": "ZO Skin Health",
-"price": 135,
-"stock": 0,
-"title": "Zo Skin Exfoliating polish 65g ყუთის გარეშე"
-},
 "24032789": {
 "article": "",
 "barcode": "8004608248941",
@@ -9845,7 +9837,7 @@
 "barcode": "810866012761",
 "brand": "ZO Skin Health",
 "price": 195,
-"stock": 1,
+"stock": 2,
 "title": "ZO SKIN Exfoliating Polish 65g"
 },
 "26081961": {
@@ -10609,14 +10601,6 @@
 "price": 80,
 "stock": 1,
 "title": "SPOT ON MOISTURE BALANCE 50ML"
-},
-"23403297": {
-"article": "",
-"barcode": "4660222452672",
-"category_id": 594251,
-"price": 65,
-"stock": 1,
-"title": "PUSY წარბების ფიქსატორი ვარდისფერი"
 },
 "23418223": {
 "article": "",
@@ -12371,5 +12355,5 @@
 "title": "Patrick Ta Major Glow Creme & Powder Highlighter Duo Sugar"
 }
 },
-"updated": "2026-12-02T13:31:42+00:00"
+"updated": "2026-12-02T13:57:32+00:00"
 }
