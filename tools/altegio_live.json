@@ -8045,7 +8045,7 @@
 "barcode": "6961136589958",
 "brand": "MOCHEQI",
 "price": 70,
-"stock": 6,
+"stock": 5,
 "title": "Шампунь реконструирующий с маслом Арганы 518 мл"
 },
 "24447718": {
@@ -10586,6 +10586,14 @@
 "stock": 1,
 "title": "BabylissPRO Advanced Curl curling iron"
 },
+"23340319": {
+"article": "",
+"barcode": "3700448602435",
+"category_id": 912953,
+"price": 80,
+"stock": 1,
+"title": "Beauty Oil Orange Blossom 50ml"
+},
 "23367777": {
 "article": "",
 "barcode": "8436538413234",
@@ -10607,7 +10615,7 @@
 "barcode": "4660222452672",
 "category_id": 594251,
 "price": 65,
-"stock": 2,
+"stock": 1,
 "title": "PUSY წარბების ფიქსატორი ვარდისფერი"
 },
 "23418223": {
@@ -11130,6 +11138,14 @@
 "stock": 1,
 "title": "Bride's Elixir 50 ml - Rose Fragrance"
 },
+"24798961": {
+"article": "",
+"barcode": "3700448686770",
+"category_id": 912953,
+"price": 95,
+"stock": 1,
+"title": "Lait Corporel 50 ML- Senteur Musc Encens Vanil"
+},
 "24878271": {
 "article": "",
 "barcode": "314040",
@@ -11401,14 +11417,6 @@
 "price": 130,
 "stock": 2,
 "title": "Charlotte tilbury glossy lip kit"
-},
-"25220633": {
-"article": "",
-"barcode": "5907591500573",
-"category_id": 594251,
-"price": 12,
-"stock": 1,
-"title": "Bubble Gum крем для солярий"
 },
 "25220639": {
 "article": "",
@@ -12265,7 +12273,103 @@
 "price": 55,
 "stock": 2,
 "title": "KIKO high pigment 020"
+},
+"26098968": {
+"article": "LG4981",
+"barcode": "3614274881547",
+"category_id": 1103848,
+"price": 280,
+"stock": 1,
+"title": "Prada Beauty Gift Set LG4981"
+},
+"26098969": {
+"article": "90100-181",
+"barcode": "8720986615709",
+"category_id": 1103844,
+"price": 190,
+"stock": 1,
+"title": "Gisou The Mini Lip Collectibles Honey Infused Lip Oil Set 4 pcs"
+},
+"26098970": {
+"article": "",
+"barcode": "194251176741",
+"category_id": 1103845,
+"price": 300,
+"stock": 1,
+"title": "NARS Alpine Rush Cheek Palette 6x3.5g"
+},
+"26098971": {
+"article": "",
+"barcode": "810050388689",
+"category_id": 1103846,
+"price": 400,
+"stock": 1,
+"title": "Makeup by Mario Face & Eye Brush Trio with Case"
+},
+"26098973": {
+"article": "",
+"barcode": "810050388719",
+"category_id": 1103846,
+"price": 180,
+"stock": 1,
+"title": "Makeup by Mario Mini Lip Liner Trio Toasty, Smokey Pink, Travis 3x0.9g"
+},
+"26098974": {
+"article": "",
+"barcode": "5056446660730",
+"category_id": 1065012,
+"price": 230,
+"stock": 1,
+"title": "Charlotte Tilbury Big Lip Plumpgasm Mini Trio 3x2ml"
+},
+"26098975": {
+"article": "",
+"barcode": "5056446655651",
+"category_id": 1065012,
+"price": 130,
+"stock": 1,
+"title": "Charlotte Tilbury Hollywood Flawless Filter 1 Fair 5.5ml"
+},
+"26098976": {
+"article": "",
+"barcode": "5056446643849",
+"category_id": 1065012,
+"price": 130,
+"stock": 1,
+"title": "Charlotte Tilbury Hollywood Flawless Filter 2 Fair 5.5ml"
+},
+"26098977": {
+"article": "",
+"barcode": "843628140617",
+"category_id": 1103847,
+"price": 140,
+"stock": 1,
+"title": "Patrick Ta Creme & Powder Blush Duo She Goes To The Gym Mini"
+},
+"26098978": {
+"article": "",
+"barcode": "5056446662543",
+"category_id": 1065012,
+"price": 140,
+"stock": 1,
+"title": "Charlotte Tilbury Pillow Talk Plumpgasm Lip Kit"
+},
+"26098979": {
+"article": "",
+"barcode": "843628150579",
+"category_id": 1103847,
+"price": 190,
+"stock": 1,
+"title": "Patrick Ta Major Dimension Eye Shadow Duo Always On Your Mind 4g"
+},
+"26098980": {
+"article": "",
+"barcode": "843628140532",
+"category_id": 1103847,
+"price": 190,
+"stock": 1,
+"title": "Patrick Ta Major Glow Creme & Powder Highlighter Duo Sugar"
 }
 },
-"updated": "2026-12-02T11:59:59+00:00"
+"updated": "2026-12-02T13:31:42+00:00"
 }

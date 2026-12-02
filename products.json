@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T11:59:59+00:00",
+"updated": "2026-12-02T13:31:43+00:00",
 "products": [
 {
 "id": 15045810,
@@ -1211,6 +1211,19 @@
 "barcode": "3030050151732"
 },
 {
+"id": 23340319,
+"brand": "Beauty",
+"name": "Beauty Oil Orange Blossom",
+"name_ru": null,
+"dept": "body",
+"vol": "50 ml",
+"type": "oil",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "3700448602435"
+},
+{
 "id": 23367777,
 "brand": "pHformula",
 "name": "Eye Lift Serum",
@@ -1248,7 +1261,7 @@
 "type": "makeup",
 "need": "",
 "price": 65,
-"stock": 2,
+"stock": 1,
 "barcode": "4660222452672"
 },
 {
@@ -2073,6 +2086,19 @@
 "barcode": "3700448605405"
 },
 {
+"id": 24798961,
+"brand": "Lait",
+"name": "Lait Corporel - Senteur Musc Encens Vanil",
+"name_ru": null,
+"dept": "body",
+"vol": "50 ml",
+"type": "leavein",
+"need": "",
+"price": 95,
+"stock": 1,
+"barcode": "3700448686770"
+},
+{
 "id": 24878271,
 "brand": "",
 "name": "Hair Clip",
@@ -2509,20 +2535,6 @@
 "price": 130,
 "stock": 2,
 "barcode": "5056446655323"
-},
-{
-"id": 25220633,
-"brand": "Bubble Gum",
-"name": "Solarium Tanning Cream",
-"name_ru": "Крем для солярия",
-"dept": "body",
-"vol": "",
-"type": "tanning",
-"need": "",
-"price": 12,
-"stock": 1,
-"barcode": "5907591500573",
-"img": "photos/p/25220633.jpg"
 },
 {
 "id": 25220639,
@@ -3932,6 +3944,162 @@
 "price": 55,
 "stock": 2,
 "barcode": "8059385008103"
+},
+{
+"id": 26098968,
+"brand": "Prada",
+"name": "Prada Beauty Gift Set LG4981",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 280,
+"stock": 1,
+"barcode": "3614274881547"
+},
+{
+"id": 26098969,
+"brand": "Gisou",
+"name": "Gisou The Mini Lip Collectibles Honey Infused Lip Oil Set 4 pcs",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "oil",
+"need": "",
+"price": 190,
+"stock": 1,
+"barcode": "8720986615709"
+},
+{
+"id": 26098970,
+"brand": "Nars",
+"name": "NARS Alpine Rush Cheek Palette 6x",
+"name_ru": null,
+"dept": "body",
+"vol": "3.5 g",
+"type": "leavein",
+"need": "",
+"price": 300,
+"stock": 1,
+"barcode": "194251176741"
+},
+{
+"id": 26098971,
+"brand": "Makeup",
+"name": "Makeup by Mario Face & Eye Brush Trio with Case",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 400,
+"stock": 1,
+"barcode": "810050388689"
+},
+{
+"id": 26098973,
+"brand": "Makeup",
+"name": "Makeup by Mario Mini Lip Liner Trio Toasty, Smokey Pink, Travis 3x",
+"name_ru": null,
+"dept": "body",
+"vol": "0.9 g",
+"type": "leavein",
+"need": "",
+"price": 180,
+"stock": 1,
+"barcode": "810050388719"
+},
+{
+"id": 26098974,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Big Lip Plumpgasm Mini Trio 3x",
+"name_ru": null,
+"dept": "body",
+"vol": "2 ml",
+"type": "leavein",
+"need": "",
+"price": 230,
+"stock": 1,
+"barcode": "5056446660730"
+},
+{
+"id": 26098975,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Hollywood Flawless Filter 1 Fair",
+"name_ru": null,
+"dept": "body",
+"vol": "5.5 ml",
+"type": "leavein",
+"need": "",
+"price": 130,
+"stock": 1,
+"barcode": "5056446655651"
+},
+{
+"id": 26098976,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Hollywood Flawless Filter 2 Fair",
+"name_ru": null,
+"dept": "body",
+"vol": "5.5 ml",
+"type": "leavein",
+"need": "",
+"price": 130,
+"stock": 1,
+"barcode": "5056446643849"
+},
+{
+"id": 26098977,
+"brand": "Patrick",
+"name": "Patrick Ta Creme & Powder Blush Duo She Goes To The Gym Mini",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "843628140617"
+},
+{
+"id": 26098978,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury Pillow Talk Plumpgasm Lip Kit",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "5056446662543"
+},
+{
+"id": 26098979,
+"brand": "Patrick",
+"name": "Patrick Ta Major Dimension Eye Shadow Duo Always On Your Mind",
+"name_ru": null,
+"dept": "body",
+"vol": "4 g",
+"type": "leavein",
+"need": "",
+"price": 190,
+"stock": 1,
+"barcode": "843628150579"
+},
+{
+"id": 26098980,
+"brand": "Patrick",
+"name": "Patrick Ta Major Glow Creme & Powder Highlighter Duo Sugar",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 190,
+"stock": 1,
+"barcode": "843628140532"
 },
 {
 "id": 14176858,
@@ -5986,7 +6154,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 70,
-"stock": 6,
+"stock": 5,
 "barcode": "6961136589958",
 "img": "https://mocheqi.ru/assets/images/1m8a5482-1.webp"
 },
