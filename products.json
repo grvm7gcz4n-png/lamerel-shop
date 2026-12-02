@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T16:05:41+00:00",
+"updated": "2026-12-02T20:12:10+00:00",
 "products": [
 {
 "id": 15045810,
@@ -9488,7 +9488,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "blonde",
-"price": 135,
+"price": 145,
 "stock": 1,
 "barcode": "3474636692231",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/669/2231/front_en.3.400.jpg"
@@ -9613,7 +9613,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "color",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474637059002",
 "alt_ids": [
@@ -9629,7 +9629,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "color",
-"price": 135,
+"price": 145,
 "stock": 1,
 "barcode": "3474637059019",
 "img": "photos/p/22369503.jpg",
@@ -9850,7 +9850,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "curls",
-"price": 135,
+"price": 145,
 "stock": 2,
 "barcode": "3474636968688",
 "img": "photos/p/20692179.jpg"
@@ -9948,7 +9948,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "volume",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636403912"
 },
@@ -9974,7 +9974,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "hairloss",
-"price": 135,
+"price": 145,
 "stock": 1,
 "barcode": "3474636404384",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/640/4384/front_fr.3.400.jpg"
@@ -10029,7 +10029,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "shine",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636400195",
 "img": "photos/p/21732548.jpg"
@@ -10149,7 +10149,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "shine",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636614103",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/661/4103/front_es.8.400.jpg"
@@ -10284,7 +10284,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "hairloss",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636858033",
 "img": "photos/p/20692196.jpg"
@@ -10339,7 +10339,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "hairloss",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474637077525"
 },
@@ -10352,7 +10352,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "hairloss",
-"price": 135,
+"price": 145,
 "stock": 1,
 "barcode": "3474637077518",
 "img": "photos/p/23113561.jpg"
@@ -10573,7 +10573,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "dry",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474637154912"
 },
@@ -10586,7 +10586,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "dry",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474637154943",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/715/4943/front_fr.3.400.jpg"
@@ -10830,7 +10830,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "repair",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636612666",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/661/2666/front_fr.4.400.jpg"
@@ -10844,7 +10844,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "repair",
-"price": 135,
+"price": 145,
 "stock": 2,
 "barcode": "3474636397945",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/639/7945/front_en.3.400.jpg"
@@ -10885,7 +10885,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "volume",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636397891",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/639/7891/front_fr.17.400.jpg"
@@ -11061,7 +11061,7 @@
 "vol": "",
 "type": "shampoo",
 "need": "dry",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636695249",
 "alt_ids": [
@@ -11137,7 +11137,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "scalp",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636397402"
 },
@@ -11150,7 +11150,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "oily",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636954766",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/695/4766/front_fr.5.400.jpg"
@@ -11177,7 +11177,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "hairloss",
-"price": 135,
+"price": 145,
 "stock": 2,
 "barcode": "3474636397433",
 "img": "photos/p/20692186.jpg"
@@ -11191,7 +11191,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "scalp",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474636397396"
 },
@@ -11245,7 +11245,7 @@
 "vol": "250 ml",
 "type": "shampoo",
 "need": "scalp",
-"price": 135,
+"price": 145,
 "stock": 0,
 "barcode": "3474637135690"
 },
