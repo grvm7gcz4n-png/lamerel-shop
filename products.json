@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T10:29:02+00:00",
+"updated": "2026-12-02T07:19:56+00:00",
 "products": [
 {
 "id": 15045810,
@@ -208,6 +208,45 @@
 "stock": 1,
 "barcode": "7290011521448",
 "img": "https://cdn.shopify.com/s/files/1/0647/5540/0921/files/107_STYLE-FINISHER_CURL-CONTROL-MOUSSE_150mL_v3.jpg?v=1683622337"
+},
+{
+"id": 21759412,
+"brand": "Commage",
+"name": "Commage Scrub Ayurvedique Oriental",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 220,
+"stock": 1,
+"barcode": "3760092236967"
+},
+{
+"id": 21759415,
+"brand": "Body",
+"name": "Body Lotion Amber Vannila Patchouli",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 210,
+"stock": 1,
+"barcode": "3700448601230"
+},
+{
+"id": 21759416,
+"brand": "La Sultane de Saba",
+"name": "Amber Vanilla Patchouli Hand Cream",
+"name_ru": "Крем для рук «Амбра, ваниль, пачули»",
+"dept": "body",
+"vol": "",
+"type": "lotion",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "3700448601537"
 },
 {
 "id": 21759418,
@@ -547,9 +586,35 @@
 "type": "makeup",
 "need": "",
 "price": 250,
-"stock": 4,
+"stock": 5,
 "barcode": "3348901770552",
 "img": "photos/p/22225045.jpg"
+},
+{
+"id": 22241208,
+"brand": "Body",
+"name": "Body Lotion - Lotus and Frangipani Flower - Journey to Bali - / 6.8 Fl Oz",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "leavein",
+"need": "",
+"price": 210,
+"stock": 1,
+"barcode": "3700448601209"
+},
+{
+"id": 22247145,
+"brand": "Silk",
+"name": "Silk Protein Scrub",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 180,
+"stock": 1,
+"barcode": "3700448602008"
 },
 {
 "id": 22272630,
@@ -2431,6 +2496,19 @@
 "stock": 1,
 "barcode": "615908426496",
 "img": "photos/p/25142236.jpg"
+},
+{
+"id": 25197565,
+"brand": "Charlotte",
+"name": "Charlotte tilbury glossy lip kit",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 130,
+"stock": 2,
+"barcode": "5056446655323"
 },
 {
 "id": 25220633,

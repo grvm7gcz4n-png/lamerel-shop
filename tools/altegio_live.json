@@ -9994,6 +9994,30 @@
 "stock": 1,
 "title": "Moroccanoil-ხვეული თმის ქაფი 150მლ"
 },
+"21759412": {
+"article": "",
+"barcode": "3760092236967",
+"category_id": 912953,
+"price": 220,
+"stock": 1,
+"title": "Commage Scrub Ayurvedique Oriental"
+},
+"21759415": {
+"article": "",
+"barcode": "3700448601230",
+"category_id": 912953,
+"price": 210,
+"stock": 1,
+"title": "Body Lotion Amber Vannila Patchouli"
+},
+"21759416": {
+"article": "",
+"barcode": "3700448601537",
+"category_id": 912953,
+"price": 80,
+"stock": 1,
+"title": "Moisturizing Hand Cream Amber Vanilla Patchouli"
+},
 "21759418": {
 "article": "",
 "barcode": "3760092230750",
@@ -10191,8 +10215,24 @@
 "barcode": "3348901770552",
 "category_id": 594251,
 "price": 250,
-"stock": 4,
+"stock": 5,
 "title": "Dior Backstage Glow Face Palette 001 Universal"
+},
+"22241208": {
+"article": "",
+"barcode": "3700448601209",
+"category_id": 912953,
+"price": 210,
+"stock": 1,
+"title": "Body Lotion - Lotus and Frangipani Flower - Journey to Bali - 200ml / 6.8 Fl Oz"
+},
+"22247145": {
+"article": "",
+"barcode": "3700448602008",
+"category_id": 912953,
+"price": 180,
+"stock": 1,
+"title": "Silk Protein Scrub"
 },
 "22272630": {
 "article": "",
@@ -11354,6 +11394,14 @@
 "stock": 1,
 "title": "Tigi Bed Head Control Freak 255ml"
 },
+"25197565": {
+"article": "",
+"barcode": "5056446655323",
+"category_id": 1065012,
+"price": 130,
+"stock": 2,
+"title": "Charlotte tilbury glossy lip kit"
+},
 "25220633": {
 "article": "",
 "barcode": "5907591500573",
@@ -12219,5 +12267,5 @@
 "title": "KIKO high pigment 020"
 }
 },
-"updated": "2026-12-02T05:05:58+00:00"
+"updated": "2026-12-02T07:19:55+00:00"
 }
