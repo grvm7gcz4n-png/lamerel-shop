@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T13:57:32+00:00",
+"updated": "2026-12-02T16:05:41+00:00",
 "products": [
 {
 "id": 15045810,
@@ -3612,19 +3612,6 @@
 "stock": 1
 },
 {
-"id": 25986749,
-"brand": "Dior",
-"name": "Black Cosmetic Bag",
-"name_ru": "Косметичка чёрная",
-"dept": "style",
-"vol": "",
-"type": "bag",
-"need": "",
-"price": 150,
-"stock": 1,
-"barcode": "3348901752770"
-},
-{
 "id": 25986751,
 "brand": "Dior",
 "name": "Silver Puffer Cosmetic Bag",
@@ -4087,6 +4074,58 @@
 "price": 190,
 "stock": 1,
 "barcode": "843628140532"
+},
+{
+"id": 26099262,
+"brand": "Huda",
+"name": "Huda Beauty Baby Bake Ube Birthday Cake",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "6294018409175"
+},
+{
+"id": 26099283,
+"brand": "Prada",
+"name": "Prada Conceal LN2",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 220,
+"stock": 2,
+"barcode": "3614274422313"
+},
+{
+"id": 26099373,
+"brand": "Dior",
+"name": "Dior Light Blue",
+"name_ru": null,
+"dept": "body",
+"vol": "5 ml",
+"type": "leavein",
+"need": "",
+"price": 50,
+"stock": 1,
+"barcode": "8057971188246"
+},
+{
+"id": 26099376,
+"brand": "Feel",
+"name": "Feel Moment Body Scrub Balm",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 25,
+"stock": 1,
+"barcode": "4605922040811"
 },
 {
 "id": 14176858,
@@ -8303,7 +8342,7 @@
 "type": "mask",
 "need": "shine",
 "price": 35,
-"stock": 3,
+"stock": 2,
 "barcode": "8004608258155",
 "img": "https://davines.ru/upload/iblock/46a/u3nthb0xn2emrlp8bf0er159mqggzybk.jpg"
 },

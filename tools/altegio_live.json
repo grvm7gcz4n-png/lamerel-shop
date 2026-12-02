@@ -2285,7 +2285,7 @@
 "barcode": "8004608258155",
 "brand": "Davines",
 "price": 35,
-"stock": 3,
+"stock": 2,
 "title": "Spotlight Circle"
 },
 "21181086": {
@@ -12058,14 +12058,6 @@
 "stock": 1,
 "title": "Dior man bag косметичка синяя"
 },
-"25986749": {
-"article": "",
-"barcode": "3348901752770",
-"category_id": 594251,
-"price": 150,
-"stock": 1,
-"title": "Dior bag black  косметичка"
-},
 "25986751": {
 "article": "",
 "barcode": "3348901814096",
@@ -12353,7 +12345,39 @@
 "price": 190,
 "stock": 1,
 "title": "Patrick Ta Major Glow Creme & Powder Highlighter Duo Sugar"
+},
+"26099262": {
+"article": "",
+"barcode": "6294018409175",
+"category_id": 594251,
+"price": 140,
+"stock": 1,
+"title": "Huda Beauty Baby Bake Ube Birthday Cake"
+},
+"26099283": {
+"article": "",
+"barcode": "3614274422313",
+"category_id": 594251,
+"price": 220,
+"stock": 2,
+"title": "Prada Conceal LN2"
+},
+"26099373": {
+"article": "",
+"barcode": "8057971188246",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Dior Light Blue 5ml"
+},
+"26099376": {
+"article": "",
+"barcode": "4605922040811",
+"category_id": 594251,
+"price": 25,
+"stock": 1,
+"title": "Feel Moment Body Scrub Balm"
 }
 },
-"updated": "2026-12-02T13:57:32+00:00"
+"updated": "2026-12-02T16:05:40+00:00"
 }
