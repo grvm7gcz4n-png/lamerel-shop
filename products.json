@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T07:19:56+00:00",
+"updated": "2026-12-02T11:59:59+00:00",
 "products": [
 {
 "id": 15045810,
@@ -586,7 +586,7 @@
 "type": "makeup",
 "need": "",
 "price": 250,
-"stock": 5,
+"stock": 4,
 "barcode": "3348901770552",
 "img": "photos/p/22225045.jpg"
 },
@@ -11368,7 +11368,7 @@
 "type": "accessory",
 "need": "",
 "price": 195,
-"stock": 1,
+"stock": 0,
 "barcode": "8718969476294"
 },
 {
@@ -16145,7 +16145,7 @@
 "type": "mask",
 "need": "repair",
 "price": 120,
-"stock": 1,
+"stock": 0,
 "barcode": "8719874331692"
 },
 {

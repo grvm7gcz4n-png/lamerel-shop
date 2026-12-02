@@ -6245,7 +6245,7 @@
 "barcode": "8718969476294",
 "brand": "Balmain",
 "price": 195,
-"stock": 1,
+"stock": 0,
 "title": "BALMAIN- სავარცხელი ოქროსფერი"
 },
 "22829769": {
@@ -9797,7 +9797,7 @@
 "barcode": "8719874331692",
 "brand": "Balmain",
 "price": 120,
-"stock": 1,
+"stock": 0,
 "title": "BALMAIN 5week enriching hair treatment"
 },
 "26081900": {
@@ -10215,7 +10215,7 @@
 "barcode": "3348901770552",
 "category_id": 594251,
 "price": 250,
-"stock": 5,
+"stock": 4,
 "title": "Dior Backstage Glow Face Palette 001 Universal"
 },
 "22241208": {
@@ -12267,5 +12267,5 @@
 "title": "KIKO high pigment 020"
 }
 },
-"updated": "2026-12-02T09:53:34+00:00"
+"updated": "2026-12-02T11:59:59+00:00"
 }
