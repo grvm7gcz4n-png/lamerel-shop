@@ -314,3 +314,22 @@
 26082684|PUSY|makeup|makeup|Lip Tint Sugar Plum|Тинт для губ Sugar Plum
 26082689|PUSY|makeup|makeup|Lip Tint Cold Brew|Тинт для губ Cold Brew
 26082693|KIKO Milano|makeup|makeup|High Pigment Eyeshadow 020|Тени для век High Pigment 020
+21759412|La Sultane de Saba|body|peel|Ayurvedic Oriental Body Scrub|Скраб для тела «Аюрведа»
+21759415|La Sultane de Saba|body|lotion|Amber Vanilla Patchouli Body Lotion|Лосьон для тела «Амбра, ваниль, пачули»
+22241208|La Sultane de Saba|body|lotion|Voyage Balinais Lotus & Frangipani Body Lotion 200 ml|Лосьон для тела Voyage Balinais «Лотос и франжипани» 200 мл
+22247145|La Sultane de Saba|body|peel|Silk Protein Body Scrub|Скраб для тела с протеинами шёлка
+23340319|La Sultane de Saba|body|oil|Orange Blossom Beauty Oil 50 ml|Масло красоты «Цветок апельсина» 50 мл
+24798961|La Sultane de Saba|body|lotion|Musk Incense Vanilla Body Lotion 50 ml|Лосьон для тела «Мускус, ладан, ваниль» 50 мл
+25197565|Charlotte Tilbury|makeup|makeup|Glossy Lip Kit|Набор для губ Glossy Lip Kit
+26098968|Prada Beauty|gifts|kit|Prada Beauty Gift Set|Подарочный набор Prada Beauty
+26098969|Gisou|makeup|makeup|The Mini Lip Collectibles Honey Infused Lip Oil Set (4 pcs)|Набор мини-масел для губ с мёдом (4 шт.)
+26098970|NARS|makeup|makeup|Alpine Rush Cheek Palette (6 × 3.5 g)|Палетка для щёк Alpine Rush (6 × 3,5 г)
+26098971|Makeup by Mario|makeup|brush|Face & Eye Brush Trio with Case|Набор из 3 кистей для лица и глаз с футляром
+26098973|Makeup by Mario|makeup|makeup|Mini Lip Liner Trio: Toasty, Smokey Pink, Travis|Набор мини-карандашей для губ: Toasty, Smokey Pink, Travis
+26098974|Charlotte Tilbury|makeup|makeup|Big Lip Plumpgasm Mini Trio (3 × 2 ml)|Набор мини-блесков для объёма губ Big Lip Plumpgasm (3 × 2 мл)
+26098975|Charlotte Tilbury|makeup|makeup|Hollywood Flawless Filter 1 Fair (5.5 ml)|Праймер-хайлайтер Hollywood Flawless Filter 1 Fair (5,5 мл)
+26098976|Charlotte Tilbury|makeup|makeup|Hollywood Flawless Filter 2 Fair (5.5 ml)|Праймер-хайлайтер Hollywood Flawless Filter 2 Fair (5,5 мл)
+26098977|Patrick Ta|makeup|makeup|Major Headlines Crème & Powder Blush Duo Mini — She Goes to the Gym|Мини-дуо румян (крем + пудра) She Goes to the Gym
+26098978|Charlotte Tilbury|makeup|makeup|Pillow Talk Plumpgasm Lip Kit|Набор для губ Pillow Talk Plumpgasm
+26098979|Patrick Ta|makeup|makeup|Major Dimension Eyeshadow Duo — Always on Your Mind|Дуо теней Major Dimension Always on Your Mind
+26098980|Patrick Ta|makeup|makeup|Major Glow Crème & Powder Highlighter Duo — Sugar|Дуо хайлайтеров (крем + пудра) Major Glow Sugar
