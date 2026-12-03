@@ -10287,7 +10287,7 @@
 "barcode": "4045787999655",
 "category_id": 594251,
 "price": 55,
-"stock": 3,
+"stock": 2,
 "title": "osis flarliner 200ml"
 },
 "22796179": {
@@ -11295,7 +11295,7 @@
 "barcode": "615908431421",
 "category_id": 594251,
 "price": 110,
-"stock": 2,
+"stock": 1,
 "title": "TigiBed Head After Party Super Smoothing Cream"
 },
 "25114034": {
@@ -11495,7 +11495,7 @@
 "barcode": "5056446653305",
 "category_id": 995512,
 "price": 130,
-"stock": 3,
+"stock": 2,
 "title": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE"
 },
 "25347743": {
@@ -12379,5 +12379,5 @@
 "title": "Feel Moment Body Scrub Balm"
 }
 },
-"updated": "2026-12-03T11:37:09+00:00"
+"updated": "2026-12-03T13:39:09+00:00"
 }
