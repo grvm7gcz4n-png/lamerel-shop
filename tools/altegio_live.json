@@ -2821,7 +2821,7 @@
 "barcode": "3474636692231",
 "brand": "Kérastase",
 "price": 145,
-"stock": 1,
+"stock": 0,
 "title": "Kerastase Bain Ultra Violet"
 },
 "21732546": {
@@ -12379,5 +12379,5 @@
 "title": "Feel Moment Body Scrub Balm"
 }
 },
-"updated": "2026-12-03T13:39:09+00:00"
+"updated": "2026-12-03T16:05:00+00:00"
 }

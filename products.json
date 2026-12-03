@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T13:39:10+00:00",
+"updated": "2026-12-03T16:05:01+00:00",
 "products": [
 {
 "id": 15045810,
@@ -9489,7 +9489,7 @@
 "type": "shampoo",
 "need": "blonde",
 "price": 145,
-"stock": 1,
+"stock": 0,
 "barcode": "3474636692231",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/669/2231/front_en.3.400.jpg"
 },
