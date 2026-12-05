@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T10:33:26+00:00",
+"updated": "2026-12-05T11:29:05+00:00",
 "products": [
 {
 "id": 15045810,
@@ -671,20 +671,6 @@
 "barcode": "4045787817201"
 },
 {
-"id": 22474434,
-"brand": "La Sultane de Saba",
-"name": "Rassoul Clay",
-"name_ru": "Глина рассул",
-"dept": "body",
-"vol": "",
-"type": "mask",
-"need": "",
-"price": 70,
-"stock": 1,
-"barcode": "3700448606426",
-"img": "photos/p/22474434.jpg"
-},
-{
 "id": 22728796,
 "brand": "Schwarzkopf Professional",
 "name": "Dressing Brush",
@@ -1171,20 +1157,6 @@
 ]
 },
 {
-"id": 23285470,
-"brand": "La Sultane de Saba",
-"name": "Aloe Vera & Tiare Beauty Oil",
-"name_ru": "Масло красоты «Алоэ и тиаре»",
-"dept": "body",
-"vol": "50 ml",
-"type": "oil",
-"need": "",
-"price": 70,
-"stock": 1,
-"barcode": "3700448604262",
-"img": "https://cdn.shopify.com/s/files/1/0045/5294/9795/files/huile_tiare_AR004373_1.png?v=1789559212"
-},
-{
 "id": 23287086,
 "brand": "",
 "name": "Large Claw Clip",
@@ -1209,19 +1181,6 @@
 "price": 200,
 "stock": 1,
 "barcode": "3030050151732"
-},
-{
-"id": 23340319,
-"brand": "La Sultane de Saba",
-"name": "Orange Blossom Beauty Oil 50 ml",
-"name_ru": "Масло красоты «Цветок апельсина» 50 мл",
-"dept": "body",
-"vol": "50 ml",
-"type": "oil",
-"need": "",
-"price": 80,
-"stock": 1,
-"barcode": "3700448602435"
 },
 {
 "id": 23367777,
@@ -2390,19 +2349,6 @@
 25119708,
 25119694
 ]
-},
-{
-"id": 25126364,
-"brand": "La Sultane de Saba",
-"name": "Face Exfoliant with Organic Argan",
-"name_ru": "Скраб для лица с органическим арганом",
-"dept": "face",
-"vol": "50 ml",
-"type": "peel",
-"need": "",
-"price": 70,
-"stock": 1,
-"img": "photos/p/25126364.jpg"
 },
 {
 "id": 25135535,
@@ -4547,20 +4493,6 @@
 "stock": 1,
 "barcode": "810866017469",
 "img": "photos/p/21189206.jpg"
-},
-{
-"id": 21740443,
-"brand": "GIGI",
-"name": "Nutri-Peptide Vitality Serum",
-"name_ru": "Пептидная сыворотка Nutri-Peptide",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "dry",
-"price": 160,
-"stock": 1,
-"barcode": "7290015443357",
-"img": "photos/p/21740443.jpg"
 },
 {
 "id": 21740447,
@@ -11711,7 +11643,7 @@
 "type": "accessory",
 "need": "",
 "price": 380,
-"stock": 1,
+"stock": 0,
 "barcode": "8720791751968"
 },
 {

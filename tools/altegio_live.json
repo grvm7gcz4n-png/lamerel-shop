@@ -2869,7 +2869,7 @@
 "barcode": "7290015443357",
 "brand": "GIGI",
 "price": 160,
-"stock": 1,
+"stock": 0,
 "title": "GIGI Nutri Peptide Vitality Serum"
 },
 "21740444": {
@@ -5965,7 +5965,7 @@
 "barcode": "8720791751968",
 "brand": "Balmain",
 "price": 380,
-"stock": 1,
+"stock": 0,
 "title": "ბალმანი თმის აქსესუარი პრინსი პატარა კრემისფერი"
 },
 "22660617": {
@@ -10258,14 +10258,6 @@
 "stock": 3,
 "title": "SKP Mini Paddle Brush_პატარა ხის სავარცხელი"
 },
-"22474434": {
-"article": "",
-"barcode": "3700448606426",
-"category_id": 912953,
-"price": 70,
-"stock": 1,
-"title": "LaSultane de Saba Rassoul"
-},
 "22728796": {
 "article": "",
 "barcode": "4045787816600",
@@ -10546,14 +10538,6 @@
 "stock": 2,
 "title": "Janeke Superbrush small"
 },
-"23285470": {
-"article": "",
-"barcode": "3700448604262",
-"category_id": 912953,
-"price": 70,
-"stock": 1,
-"title": "Huile de Beauty Aloe Vera and Tiare beauty oil 50ml"
-},
 "23287086": {
 "article": "181811",
 "barcode": "181811",
@@ -10577,14 +10561,6 @@
 "price": 200,
 "stock": 1,
 "title": "BabylissPRO Advanced Curl curling iron"
-},
-"23340319": {
-"article": "",
-"barcode": "3700448602435",
-"category_id": 912953,
-"price": 80,
-"stock": 1,
-"title": "Beauty Oil Orange Blossom 50ml"
 },
 "23367777": {
 "article": "",
@@ -11321,14 +11297,6 @@
 "price": 235,
 "stock": 2,
 "title": "ALMAIN elastique pour cheveux"
-},
-"25126364": {
-"article": "",
-"barcode": "",
-"category_id": 912953,
-"price": 70,
-"stock": 1,
-"title": "Sultane de Saba Face Exfoliant With Organic Argan 50ml"
 },
 "25135535": {
 "article": "",
@@ -12379,5 +12347,5 @@
 "title": "Feel Moment Body Scrub Balm"
 }
 },
-"updated": "2026-12-05T10:33:26+00:00"
+"updated": "2026-12-05T11:29:05+00:00"
 }
