@@ -10314,14 +10314,6 @@
 "stock": 2,
 "title": "ALFAPARF volumizing mousse conditioner"
 },
-"22799768": {
-"article": "",
-"barcode": "8022297064932",
-"category_id": 970451,
-"price": 50,
-"stock": 1,
-"title": "ALFAPARF illumination low shampoo"
-},
 "22799793": {
 "article": "",
 "barcode": "8022297111216",
@@ -10409,14 +10401,6 @@
 "price": 75,
 "stock": 1,
 "title": "ALFAPARF smoothing cream"
-},
-"22799920": {
-"article": "",
-"barcode": "8022297157030",
-"category_id": 970451,
-"price": 70,
-"stock": 1,
-"title": "ALFAPARF extraordinary all in 1 fluid"
 },
 "22799923": {
 "article": "",
@@ -10599,7 +10583,7 @@
 "barcode": "8022297064277",
 "category_id": 970451,
 "price": 55,
-"stock": 2,
+"stock": 1,
 "title": "Alfaparf Nutritive Mask 250ml"
 },
 "23429158": {
@@ -11353,14 +11337,6 @@
 "price": 25,
 "stock": 12,
 "title": "Balmain крабик-заколка маленькая თმის სამაგრი ზაკოლკა"
-},
-"25139358": {
-"article": "",
-"barcode": "8436538413555",
-"category_id": 921876,
-"price": 110,
-"stock": 1,
-"title": "pHformula UV Protect Colour SPF 50+"
 },
 "25142236": {
 "article": "",
@@ -12355,5 +12331,5 @@
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-05T13:35:46+00:00"
+"updated": "2026-12-05T14:27:33+00:00"
 }

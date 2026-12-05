@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T12:23:26+00:00",
+"updated": "2026-12-05T14:27:34+00:00",
 "products": [
 {
 "id": 15045810,
@@ -766,19 +766,6 @@
 "img": "https://i5.walmartimages.com/asr/8e3e2ec1-c417-499b-b2b8-1fbd12b74e47.67e50a6fb25b5e88191c44d016a1534e.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
 },
 {
-"id": 22799768,
-"brand": "Alfaparf Milano",
-"name": "Illuminating Low Shampoo",
-"name_ru": "Шампунь для блеска Illuminating Low Shampoo",
-"dept": "hair",
-"vol": "",
-"type": "shampoo",
-"need": "",
-"price": 50,
-"stock": 1,
-"barcode": "8022297064932"
-},
-{
 "id": 22799793,
 "brand": "Alfaparf Milano",
 "name": "Smoothing Conditioner",
@@ -930,20 +917,6 @@
 "stock": 1,
 "barcode": "8022297111254",
 "img": "photos/p/22799912.jpg"
-},
-{
-"id": 22799920,
-"brand": "Alfaparf Milano",
-"name": "Extraordinary All-in-1 Fluid",
-"name_ru": "Многофункциональный флюид All-in-1",
-"dept": "hair",
-"vol": "",
-"type": "leavein",
-"need": "",
-"price": 70,
-"stock": 1,
-"barcode": "8022297157030",
-"img": "photos/p/22799920.jpg"
 },
 {
 "id": 22799923,
@@ -1232,7 +1205,7 @@
 "type": "mask",
 "need": "",
 "price": 55,
-"stock": 2,
+"stock": 1,
 "barcode": "8022297064277",
 "img": "photos/p/23429147.jpg"
 },
@@ -2439,20 +2412,6 @@
 "price": 25,
 "stock": 12,
 "best": 5
-},
-{
-"id": 25139358,
-"brand": "pHformula",
-"name": "U.V. Protect Colour SPF 50+",
-"name_ru": "Тонирующий солнцезащитный крем SPF 50+",
-"dept": "face",
-"vol": "",
-"type": "spf",
-"need": "",
-"price": 110,
-"stock": 1,
-"barcode": "8436538413555",
-"img": "photos/p/25139358.jpg"
 },
 {
 "id": 25142236,
