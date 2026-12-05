@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T14:27:34+00:00",
+"updated": "2026-12-05T15:51:22+00:00",
 "products": [
 {
 "id": 15045810,
@@ -3680,19 +3680,6 @@
 "price": 260,
 "stock": 1,
 "barcode": "840073505862"
-},
-{
-"id": 26046909,
-"brand": "Makeup by Mario",
-"name": "Blush & Bronzer Duo",
-"name_ru": "Дуо румяна и бронзер",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 180,
-"stock": 1,
-"barcode": "810050388399"
 },
 {
 "id": 26054718,
