@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T11:29:05+00:00",
+"updated": "2026-12-05T12:23:26+00:00",
 "products": [
 {
 "id": 15045810,
@@ -586,7 +586,7 @@
 "type": "makeup",
 "need": "",
 "price": 250,
-"stock": 4,
+"stock": 3,
 "barcode": "3348901770552",
 "img": "photos/p/22225045.jpg"
 },
@@ -2082,6 +2082,18 @@
 "stock": 3
 },
 {
+"id": 24919487,
+"brand": "Scalp",
+"name": "Scalp Brush For Professional for shampooing and stling",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "shampoo",
+"need": "",
+"price": 50,
+"stock": 1
+},
+{
 "id": 24953531,
 "brand": "L'Oréal Professionnel",
 "name": "Fix Anti-Frizz",
@@ -3041,7 +3053,7 @@
 "type": "makeup",
 "need": "",
 "price": 130,
-"stock": 2,
+"stock": 1,
 "barcode": "810175611334",
 "img": "photos/p/25575838.jpg"
 },
@@ -3646,19 +3658,6 @@
 "barcode": "4064666898957"
 },
 {
-"id": 26046384,
-"brand": "Bobbi Brown",
-"name": "Sparkle Moonstone",
-"name_ru": "Сияющие тени Sparkle, оттенок Moonstone",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 195,
-"stock": 1,
-"barcode": "716170196657"
-},
-{
 "id": 26046405,
 "brand": "Bobbi Brown",
 "name": "Vitamin Enriched Face Base 15 ml",
@@ -4072,6 +4071,19 @@
 "price": 25,
 "stock": 1,
 "barcode": "4605922040811"
+},
+{
+"id": 26108829,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury сердце pillow talk flawless rosewood",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 250,
+"stock": 1,
+"barcode": "5056446660198"
 },
 {
 "id": 14176858,
@@ -8967,7 +8979,7 @@
 "barcode": "8054726574125"
 },
 {
-"id": 14054594,
+"id": 25260814,
 "brand": "Philip Martin's",
 "name": "Pepe Nero",
 "name_ru": "Средство для укладки Pepe Nero",
@@ -8975,13 +8987,13 @@
 "vol": "75 ml",
 "type": "styling",
 "need": "hold",
-"price": 75,
-"stock": 3,
-"barcode": "8054726573876",
-"img": "photos/p/14054594.jpg",
+"price": 85,
+"stock": 2,
+"barcode": "8057587049672",
 "alt_ids": [
-25260814
-]
+14054594
+],
+"img": "photos/p/14054594.jpg"
 },
 {
 "id": 14054595,

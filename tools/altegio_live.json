@@ -413,7 +413,7 @@
 "barcode": "8054726573876",
 "brand": "Philip Martin's",
 "price": 75,
-"stock": 2,
+"stock": 1,
 "title": "PM_PEPENERO|თმის ცვილი გლუვი ეფექტით 75 მლ"
 },
 "14054595": {
@@ -10207,7 +10207,7 @@
 "barcode": "3348901770552",
 "category_id": 594251,
 "price": 250,
-"stock": 4,
+"stock": 3,
 "title": "Dior Backstage Glow Face Palette 001 Universal"
 },
 "22241208": {
@@ -11130,6 +11130,14 @@
 "stock": 3,
 "title": "თმის სამაგრი 5 ლარიანი"
 },
+"24919487": {
+"article": "",
+"barcode": "",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Scalp Brush For Professional for shampooing and stling"
+},
 "24953531": {
 "article": "",
 "barcode": "30162822",
@@ -11711,7 +11719,7 @@
 "barcode": "810175611334",
 "category_id": 594251,
 "price": 130,
-"stock": 2,
+"stock": 1,
 "title": "Rhode poket bronze (pebble)"
 },
 "25589901": {
@@ -12082,14 +12090,6 @@
 "stock": 1,
 "title": "Wella ocean spritz salt spray"
 },
-"26046384": {
-"article": "",
-"barcode": "716170196657",
-"category_id": 594251,
-"price": 195,
-"stock": 1,
-"title": "Bobbi Brown sparkle (moonstone)"
-},
 "26046405": {
 "article": "",
 "barcode": "716170303048",
@@ -12345,7 +12345,15 @@
 "price": 25,
 "stock": 1,
 "title": "Feel Moment Body Scrub Balm"
+},
+"26108829": {
+"article": "",
+"barcode": "5056446660198",
+"category_id": 1065012,
+"price": 250,
+"stock": 1,
+"title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-05T11:29:05+00:00"
+"updated": "2026-12-05T12:23:25+00:00"
 }
