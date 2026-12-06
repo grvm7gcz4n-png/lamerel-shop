@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T14:36:01+00:00",
+"updated": "2026-12-06T17:41:04+00:00",
 "products": [
 {
 "id": 15045810,
@@ -154,20 +154,6 @@
 "price": 45,
 "stock": 2,
 "barcode": "7290113142855"
-},
-{
-"id": 19320052,
-"brand": "Moroccanoil",
-"name": "Color Depositing Mask Rose Gold",
-"name_ru": "Тонирующая маска Rose Gold",
-"dept": "hair",
-"vol": "",
-"type": "mask",
-"need": "",
-"price": 45,
-"stock": 1,
-"barcode": "7290113140653",
-"img": "https://cdn.shopify.com/s/files/1/0647/5540/0921/files/35_COLOR-DEPOSITING-MASK_ROSE-GOLD_200mL_v2.jpg?v=1682818604"
 },
 {
 "id": 19320065,
@@ -3709,19 +3695,6 @@
 "barcode": "3348901873543"
 },
 {
-"id": 26046898,
-"brand": "Haus Labs",
-"name": "Foundation 070 Fair Neutral 30 ml",
-"name_ru": "Тональная основа, оттенок 070 Fair Neutral",
-"dept": "makeup",
-"vol": "30 ml",
-"type": "makeup",
-"need": "",
-"price": 260,
-"stock": 1,
-"barcode": "840073505862"
-},
-{
 "id": 26054718,
 "brand": "Yves Saint Laurent",
 "name": "Mascara 8 ml, 2 Brun Désinhibé",
@@ -3783,7 +3756,7 @@
 "type": "makeup",
 "need": "",
 "price": 110,
-"stock": 2
+"stock": 1
 },
 {
 "id": 26055318,
@@ -3927,19 +3900,6 @@
 "price": 230,
 "stock": 1,
 "barcode": "5056446660730"
-},
-{
-"id": 26098975,
-"brand": "Charlotte Tilbury",
-"name": "Hollywood Flawless Filter 1 Fair (5.5 ml)",
-"name_ru": "Праймер-хайлайтер Hollywood Flawless Filter 1 Fair (5,5 мл)",
-"dept": "makeup",
-"vol": "5.5 ml",
-"type": "makeup",
-"need": "",
-"price": 130,
-"stock": 1,
-"barcode": "5056446655651"
 },
 {
 "id": 26098976,

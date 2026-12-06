@@ -9954,14 +9954,6 @@
 "stock": 2,
 "title": "Color Depositing Mask Lilac"
 },
-"19320052": {
-"article": "",
-"barcode": "7290113140653",
-"category_id": 748281,
-"price": 45,
-"stock": 1,
-"title": "Color Depositing Mask Rose Gold"
-},
 "19320065": {
 "article": "",
 "barcode": "7290113140639",
@@ -10967,7 +10959,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 31,
+"stock": 29,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24700182": {
@@ -12122,14 +12114,6 @@
 "stock": 1,
 "title": "Dior Addict Lip Gllow 113 icy rosy"
 },
-"26046898": {
-"article": "",
-"barcode": "840073505862",
-"category_id": 594251,
-"price": 260,
-"stock": 1,
-"title": "HAUS LABS BY LADY GAGA 070 fair neutral 30ml"
-},
 "26054718": {
 "article": "",
 "barcode": "3614273913799",
@@ -12167,7 +12151,7 @@
 "barcode": "",
 "category_id": 1065012,
 "price": 110,
-"stock": 2,
+"stock": 1,
 "title": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray 34ml"
 },
 "26055318": {
@@ -12258,14 +12242,6 @@
 "stock": 1,
 "title": "Charlotte Tilbury Big Lip Plumpgasm Mini Trio 3x2ml"
 },
-"26098975": {
-"article": "",
-"barcode": "5056446655651",
-"category_id": 1065012,
-"price": 130,
-"stock": 1,
-"title": "Charlotte Tilbury Hollywood Flawless Filter 1 Fair 5.5ml"
-},
 "26098976": {
 "article": "",
 "barcode": "5056446643849",
@@ -12347,5 +12323,5 @@
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-06T17:00:26+00:00"
+"updated": "2026-12-06T17:41:03+00:00"
 }
