@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T07:45:36+00:00",
+"updated": "2026-12-06T14:36:01+00:00",
 "products": [
 {
 "id": 15045810,
@@ -2441,6 +2441,20 @@
 "barcode": "5056446655323"
 },
 {
+"id": 25220633,
+"brand": "Bubble Gum",
+"name": "Solarium Tanning Cream",
+"name_ru": "Крем для солярия",
+"dept": "body",
+"vol": "",
+"type": "tanning",
+"need": "",
+"price": 12,
+"stock": 5,
+"barcode": "5907591500573",
+"img": "photos/p/25220633.jpg"
+},
+{
 "id": 25220639,
 "brand": "Yarche",
 "name": "Solarium Cream",
@@ -3164,6 +3178,19 @@
 "barcode": "6901003101722"
 },
 {
+"id": 25697518,
+"brand": "Soleo",
+"name": "Soleo Jungle Fruit 12X bronzer",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 15,
+"stock": 2,
+"barcode": "5907591500528"
+},
+{
 "id": 25723273,
 "brand": "Alfaparf Milano",
 "name": "Semi di Lino Original Hairspray",
@@ -3492,6 +3519,19 @@
 "img": "https://cdn.shopify.com/s/files/1/0081/1660/0950/files/2000x2000-72dpi_0001_VeilSettingPowder_Open_64f22869-b80b-474e-b639-121b898f804f.png?v=1754510202"
 },
 {
+"id": 25951353,
+"brand": "Toplash",
+"name": "Eyelash Serum XS",
+"name_ru": "Сыворотка для роста ресниц XS",
+"dept": "face",
+"vol": "",
+"type": "serum",
+"need": "",
+"price": 110,
+"stock": 1,
+"barcode": "2037696999309"
+},
+{
 "id": 25973262,
 "brand": "La Sultane de Saba",
 "name": "Voyage Thaï Palace Shower Cream",
@@ -3794,7 +3834,7 @@
 "type": "makeup",
 "need": "",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "barcode": "4660222454836"
 },
 {

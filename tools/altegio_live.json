@@ -11354,6 +11354,14 @@
 "stock": 1,
 "title": "Charlotte tilbury glossy lip kit"
 },
+"25220633": {
+"article": "",
+"barcode": "5907591500573",
+"category_id": 594251,
+"price": 12,
+"stock": 5,
+"title": "Bubble Gum крем для солярий"
+},
 "25220639": {
 "article": "",
 "barcode": "2042671488501",
@@ -11786,6 +11794,14 @@
 "stock": 4,
 "title": "101B shampoo 50ml"
 },
+"25697518": {
+"article": "",
+"barcode": "5907591500528",
+"category_id": 594251,
+"price": 15,
+"stock": 2,
+"title": "Soleo Jungle Fruit 12X bronzer"
+},
 "25723273": {
 "article": "",
 "barcode": "8022297141534",
@@ -11986,6 +12002,14 @@
 "stock": 1,
 "title": "hourglass veil translucent setting powder 9gr"
 },
+"25951353": {
+"article": "",
+"barcode": "2037696999309",
+"category_id": 594251,
+"price": 110,
+"stock": 1,
+"title": "Toplash Xs"
+},
 "25973262": {
 "article": "",
 "barcode": "",
@@ -12175,7 +12199,7 @@
 "barcode": "4660222454836",
 "category_id": 594251,
 "price": 55,
-"stock": 1,
+"stock": 2,
 "title": "PUSY tint cold brew"
 },
 "26082693": {
@@ -12323,5 +12347,5 @@
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-06T13:51:57+00:00"
+"updated": "2026-12-06T14:36:01+00:00"
 }
