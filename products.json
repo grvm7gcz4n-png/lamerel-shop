@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T15:51:22+00:00",
+"updated": "2026-12-06T05:43:51+00:00",
 "products": [
 {
 "id": 15045810,
@@ -2056,12 +2056,12 @@
 },
 {
 "id": 24919487,
-"brand": "Scalp",
-"name": "Scalp Brush For Professional for shampooing and stling",
-"name_ru": null,
-"dept": "body",
+"brand": "",
+"name": "Scalp Massage Shampoo Brush",
+"name_ru": "Массажная щётка для мытья головы и укладки",
+"dept": "acc",
 "vol": "",
-"type": "shampoo",
+"type": "accessory",
 "need": "",
 "price": 50,
 "stock": 1
@@ -4020,12 +4020,12 @@
 },
 {
 "id": 26108829,
-"brand": "Charlotte",
-"name": "Charlotte Tilbury сердце pillow talk flawless rosewood",
-"name_ru": null,
-"dept": "body",
+"brand": "Charlotte Tilbury",
+"name": "Pillow Talk Heart — Flawless Rosewood",
+"name_ru": "Pillow Talk в форме сердца, оттенок Flawless Rosewood",
+"dept": "makeup",
 "vol": "",
-"type": "leavein",
+"type": "makeup",
 "need": "",
 "price": 250,
 "stock": 1,

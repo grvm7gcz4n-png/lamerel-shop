@@ -337,3 +337,5 @@
 26099283|Prada Beauty|makeup|makeup|Prada Conceal Concealer — LN2|Консилер Prada Conceal, оттенок LN2
 26099373|Dolce & Gabbana|body|fragrance|Light Blue Eau de Toilette 5 ml|Туалетная вода Light Blue 5 мл
 26099376|Feel Moment|body|peel|Body Scrub Balm|Скраб-бальзам для тела
+24919487||acc|accessory|Scalp Massage Shampoo Brush|Массажная щётка для мытья головы и укладки
+26108829|Charlotte Tilbury|makeup|makeup|Pillow Talk Heart — Flawless Rosewood|Pillow Talk в форме сердца, оттенок Flawless Rosewood
