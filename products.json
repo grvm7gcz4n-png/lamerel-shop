@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T05:43:51+00:00",
+"updated": "2026-12-06T07:45:36+00:00",
 "products": [
 {
 "id": 15045810,
@@ -53,7 +53,7 @@
 "type": "mask",
 "need": "",
 "price": 10,
-"stock": 10,
+"stock": 7,
 "barcode": "8809744060293",
 "img": "photos/p/23418223.jpg",
 "alt_ids": [
