@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T05:43:58+00:00",
+"updated": "2026-12-07T15:43:21+00:00",
 "products": [
 {
 "id": 15045810,
@@ -194,32 +194,6 @@
 "stock": 1,
 "barcode": "7290011521448",
 "img": "https://cdn.shopify.com/s/files/1/0647/5540/0921/files/107_STYLE-FINISHER_CURL-CONTROL-MOUSSE_150mL_v3.jpg?v=1683622337"
-},
-{
-"id": 21759412,
-"brand": "La Sultane de Saba",
-"name": "Ayurvedic Oriental Body Scrub",
-"name_ru": "Скраб для тела «Аюрведа»",
-"dept": "body",
-"vol": "",
-"type": "peel",
-"need": "",
-"price": 220,
-"stock": 1,
-"barcode": "3760092236967"
-},
-{
-"id": 21759415,
-"brand": "La Sultane de Saba",
-"name": "Amber Vanilla Patchouli Body Lotion",
-"name_ru": "Лосьон для тела «Амбра, ваниль, пачули»",
-"dept": "body",
-"vol": "",
-"type": "lotion",
-"need": "",
-"price": 210,
-"stock": 1,
-"barcode": "3700448601230"
 },
 {
 "id": 21759416,
@@ -3680,19 +3654,6 @@
 "price": 150,
 "stock": 1,
 "barcode": "8800283667196"
-},
-{
-"id": 26046888,
-"brand": "Dior",
-"name": "Dior Addict Lip Glow 113 Icy Rosy",
-"name_ru": "Бальзам для губ Dior Addict Lip Glow 113 Icy Rosy",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 190,
-"stock": 1,
-"barcode": "3348901873543"
 },
 {
 "id": 26054718,
