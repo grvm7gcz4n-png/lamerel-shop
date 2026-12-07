@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T17:41:04+00:00",
+"updated": "2026-12-07T05:43:58+00:00",
 "products": [
 {
 "id": 15045810,
@@ -3166,11 +3166,11 @@
 {
 "id": 25697518,
 "brand": "Soleo",
-"name": "Soleo Jungle Fruit 12X bronzer",
-"name_ru": null,
+"name": "Jungle Fruit 12x Bronzer Tanning Cream",
+"name_ru": "Крем для солярия с бронзатором Jungle Fruit 12x",
 "dept": "body",
 "vol": "",
-"type": "leavein",
+"type": "tanning",
 "need": "",
 "price": 15,
 "stock": 2,
