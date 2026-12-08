@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:14:24+00:00",
+"updated": "2026-12-08T10:22:37+00:00",
 "products": [
 {
 "id": 15045810,
@@ -726,6 +726,33 @@
 "img": "https://i5.walmartimages.com/asr/8e3e2ec1-c417-499b-b2b8-1fbd12b74e47.67e50a6fb25b5e88191c44d016a1534e.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
 },
 {
+"id": 22799752,
+"brand": "Alfaparf Milano",
+"name": "Illuminating Mask",
+"name_ru": "Маска для блеска",
+"dept": "hair",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297064970",
+"img": "photos/p/22799752.jpg"
+},
+{
+"id": 22799768,
+"brand": "Alfaparf Milano",
+"name": "Illuminating Low Shampoo",
+"name_ru": "Шампунь для блеска Illuminating Low Shampoo",
+"dept": "hair",
+"vol": "",
+"type": "shampoo",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297064932"
+},
+{
 "id": 22799793,
 "brand": "Alfaparf Milano",
 "name": "Smoothing Conditioner",
@@ -740,6 +767,20 @@
 "img": "photos/p/22799793.jpg"
 },
 {
+"id": 22799805,
+"brand": "Alfaparf Milano",
+"name": "Illuminating Conditioner",
+"name_ru": "Кондиционер для блеска",
+"dept": "hair",
+"vol": "",
+"type": "conditioner",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297064956",
+"img": "photos/p/22799805.jpg"
+},
+{
 "id": 22799808,
 "brand": "Alfaparf Milano",
 "name": "Balancing Low Shampoo",
@@ -752,6 +793,19 @@
 "stock": 1,
 "barcode": "8022297095912",
 "img": "photos/p/22799808.jpg"
+},
+{
+"id": 22799812,
+"brand": "Alfaparf",
+"name": "ALFAPARF calming tonic",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 85,
+"stock": 1,
+"barcode": "8022297095950"
 },
 {
 "id": 22799832,
@@ -851,6 +905,20 @@
 "img": "photos/p/22799894.jpg"
 },
 {
+"id": 22799898,
+"brand": "Alfaparf Milano",
+"name": "Reparative Low Shampoo",
+"name_ru": "Восстанавливающий шампунь",
+"dept": "hair",
+"vol": "",
+"type": "shampoo",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297175294",
+"img": "photos/p/22799898.jpg"
+},
+{
 "id": 22799904,
 "brand": "Alfaparf Milano",
 "name": "Smoothing Low Shampoo",
@@ -877,6 +945,20 @@
 "stock": 1,
 "barcode": "8022297111254",
 "img": "photos/p/22799912.jpg"
+},
+{
+"id": 22799920,
+"brand": "Alfaparf Milano",
+"name": "Extraordinary All-in-1 Fluid",
+"name_ru": "Многофункциональный флюид All-in-1",
+"dept": "hair",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 70,
+"stock": 1,
+"barcode": "8022297157030",
+"img": "photos/p/22799920.jpg"
 },
 {
 "id": 22799923,
@@ -1168,6 +1250,32 @@
 "stock": 1,
 "barcode": "8022297064277",
 "img": "photos/p/23429147.jpg"
+},
+{
+"id": 23429152,
+"brand": "Alfaparf",
+"name": "Alfaparf Nutritive Conditioner",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "conditioner",
+"need": "",
+"price": 60,
+"stock": 2,
+"barcode": "8022297064291"
+},
+{
+"id": 23429155,
+"brand": "Alfaparf",
+"name": "Alfaparf Nutritive Shampoo",
+"name_ru": null,
+"dept": "body",
+"vol": "250 ml",
+"type": "shampoo",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297064253"
 },
 {
 "id": 23429158,
@@ -3992,6 +4100,19 @@
 "price": 250,
 "stock": 1,
 "barcode": "5056446660198"
+},
+{
+"id": 26118102,
+"brand": "Alfaparf",
+"name": "ALFAPARF reparative lotion",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "8022297152455"
 },
 {
 "id": 14176858,
@@ -8706,7 +8827,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "barcode": "8054726578345"
 },
 {
@@ -8719,7 +8840,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "barcode": "8054726578376"
 },
 {
@@ -8813,7 +8934,7 @@
 "type": "oil",
 "need": "shine",
 "price": 135,
-"stock": 0,
+"stock": 1,
 "barcode": "8054726574132"
 },
 {
@@ -8991,7 +9112,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 70,
-"stock": 1,
+"stock": 2,
 "barcode": "8057587040952"
 },
 {
@@ -9218,7 +9339,7 @@
 "type": "shampoo",
 "need": "dry",
 "price": 90,
-"stock": 1,
+"stock": 2,
 "barcode": "8057587040914",
 "alt_ids": [
 25260812

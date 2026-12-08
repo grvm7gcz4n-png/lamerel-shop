@@ -277,7 +277,7 @@
 "barcode": "8054726578345",
 "brand": "Philip Martin's",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "PM_Purifying Wash|გამწმენდი შამპუნი 250 მლ"
 },
 "14054577": {
@@ -285,7 +285,7 @@
 "barcode": "8054726578376",
 "brand": "Philip Martin's",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "PM_Calming Wash|დამამშვიდებელი შამპუნი 250 მლ"
 },
 "14054578": {
@@ -349,7 +349,7 @@
 "barcode": "8054726574132",
 "brand": "Philip Martin's",
 "price": 135,
-"stock": 0,
+"stock": 1,
 "title": "PM_Shine Rose|ვარდის ბზინვარება 50 მლ"
 },
 "14054587": {
@@ -7245,7 +7245,7 @@
 "barcode": "8057587040914",
 "brand": "Philip Martin's",
 "price": 90,
-"stock": 1,
+"stock": 2,
 "title": "PM_შამპუნი \"Maple Aqua Wash\" მშრალი თმის 320 მლ"
 },
 "24032797": {
@@ -7253,7 +7253,7 @@
 "barcode": "8057587040952",
 "brand": "Philip Martin's",
 "price": 70,
-"stock": 1,
+"stock": 2,
 "title": "PM_ნიღაბი \"Maple Aqua Rinse\" დამატენიანებელი 200 მლ"
 },
 "24087746": {
@@ -10290,6 +10290,22 @@
 "stock": 2,
 "title": "ALFAPARF volumizing mousse conditioner"
 },
+"22799752": {
+"article": "",
+"barcode": "8022297064970",
+"category_id": 970451,
+"price": 55,
+"stock": 2,
+"title": "ALFAPARF illumination mask"
+},
+"22799768": {
+"article": "",
+"barcode": "8022297064932",
+"category_id": 970451,
+"price": 55,
+"stock": 2,
+"title": "ALFAPARF illumination low shampoo"
+},
 "22799793": {
 "article": "",
 "barcode": "8022297111216",
@@ -10298,6 +10314,14 @@
 "stock": 1,
 "title": "ALFAPARF smoothing conditioner"
 },
+"22799805": {
+"article": "",
+"barcode": "8022297064956",
+"category_id": 970451,
+"price": 55,
+"stock": 2,
+"title": "ALFAPARF illuminating conditioner"
+},
 "22799808": {
 "article": "",
 "barcode": "8022297095912",
@@ -10305,6 +10329,14 @@
 "price": 55,
 "stock": 1,
 "title": "ALFAPARF balancing low shampoo"
+},
+"22799812": {
+"article": "",
+"barcode": "8022297095950",
+"category_id": 970451,
+"price": 85,
+"stock": 1,
+"title": "ALFAPARF calming tonic"
 },
 "22799832": {
 "article": "",
@@ -10362,6 +10394,14 @@
 "stock": 1,
 "title": "ALFAPARF reparative mask"
 },
+"22799898": {
+"article": "",
+"barcode": "8022297175294",
+"category_id": 970451,
+"price": 55,
+"stock": 2,
+"title": "ALFAPARF reparative low shampoo"
+},
 "22799904": {
 "article": "",
 "barcode": "8022297111193",
@@ -10377,6 +10417,14 @@
 "price": 75,
 "stock": 1,
 "title": "ALFAPARF smoothing cream"
+},
+"22799920": {
+"article": "",
+"barcode": "8022297157030",
+"category_id": 970451,
+"price": 70,
+"stock": 1,
+"title": "ALFAPARF extraordinary all in 1 fluid"
 },
 "22799923": {
 "article": "",
@@ -10561,6 +10609,22 @@
 "price": 55,
 "stock": 1,
 "title": "Alfaparf Nutritive Mask 250ml"
+},
+"23429152": {
+"article": "",
+"barcode": "8022297064291",
+"category_id": 970451,
+"price": 60,
+"stock": 2,
+"title": "Alfaparf Nutritive Conditioner 200ml"
+},
+"23429155": {
+"article": "",
+"barcode": "8022297064253",
+"category_id": 970451,
+"price": 55,
+"stock": 2,
+"title": "Alfaparf Nutritive Shampoo 250ml"
 },
 "23429158": {
 "article": "",
@@ -12297,7 +12361,15 @@
 "price": 250,
 "stock": 1,
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
+},
+"26118102": {
+"article": "",
+"barcode": "8022297152455",
+"category_id": 970451,
+"price": 80,
+"stock": 1,
+"title": "ALFAPARF reparative lotion"
 }
 },
-"updated": "2026-12-08T09:14:24+00:00"
+"updated": "2026-12-08T10:22:37+00:00"
 }
