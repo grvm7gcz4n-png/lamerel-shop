@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T12:26:25+00:00",
+"updated": "2026-12-08T13:45:54+00:00",
 "products": [
 {
 "id": 15045810,
@@ -3584,6 +3584,19 @@
 "price": 75,
 "stock": 9,
 "barcode": "7640123857025"
+},
+{
+"id": 25873712,
+"brand": "Hourglass",
+"name": "Hourglass Ambient love",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 470,
+"stock": 1,
+"barcode": "810177474241"
 },
 {
 "id": 25897902,
