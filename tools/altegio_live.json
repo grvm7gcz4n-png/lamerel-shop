@@ -5,7 +5,7 @@
 "barcode": "3474636976072",
 "brand": "L'Oréal Professionnel",
 "price": 125,
-"stock": 0,
+"stock": 1,
 "title": "ЛП СЭ ПРО ЛОНГЕР маска 250мл"
 },
 "14010463": {
@@ -93,7 +93,7 @@
 "barcode": "3474636974382",
 "brand": "L'Oréal Professionnel",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "LP SE BLONDIF SHP GLOSS 300ML VG61"
 },
 "14010490": {
@@ -1037,7 +1037,7 @@
 "barcode": "3474636975518",
 "brand": "L'Oréal Professionnel",
 "price": 80,
-"stock": 0,
+"stock": 2,
 "title": "ЛП СЭ21 Витамино шампунь 300 мл"
 },
 "17443150": {
@@ -1173,7 +1173,7 @@
 "barcode": "3474636976096",
 "brand": "L'Oréal Professionnel",
 "price": 95,
-"stock": 0,
+"stock": 1,
 "title": "L'Oreal Absolut Repair Conditioner"
 },
 "18408866": {
@@ -1709,7 +1709,7 @@
 "barcode": "3474636976119",
 "brand": "L'Oréal Professionnel",
 "price": 95,
-"stock": 0,
+"stock": 2,
 "title": "ЛП СЭ21 ПРО ЛОНГЕР СМЫВ.УХ. 200 мл"
 },
 "20301493": {
@@ -5325,7 +5325,7 @@
 "barcode": "3474637069247",
 "brand": "L'Oréal Professionnel",
 "price": 165,
-"stock": 0,
+"stock": 1,
 "title": "SE маска CURL 250мл"
 },
 "22260758": {
@@ -8077,7 +8077,7 @@
 "barcode": "3474637285012",
 "brand": "Kérastase",
 "price": 170,
-"stock": 0,
+"stock": 2,
 "title": "GLOSS ABSOLU Glaze Drops"
 },
 "24468620": {
@@ -8125,7 +8125,7 @@
 "barcode": "3474637268527",
 "brand": "L'Oréal Professionnel",
 "price": 100,
-"stock": 0,
+"stock": 1,
 "title": "Vitamino Color Spectrum Shampoo 300ml"
 },
 "24468640": {
@@ -12371,5 +12371,5 @@
 "title": "ALFAPARF reparative lotion"
 }
 },
-"updated": "2026-12-08T10:22:37+00:00"
+"updated": "2026-12-08T11:25:03+00:00"
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T10:22:37+00:00",
+"updated": "2026-12-08T11:25:04+00:00",
 "products": [
 {
 "id": 15045810,
@@ -10486,7 +10486,7 @@
 "type": "serum",
 "need": "shine",
 "price": 170,
-"stock": 0,
+"stock": 2,
 "barcode": "3474637285012",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/728/5012/front_fr.3.400.jpg",
 "best": 21
@@ -14385,7 +14385,7 @@
 "type": "conditioner",
 "need": "repair",
 "price": 95,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636976096"
 },
 {
@@ -14602,7 +14602,7 @@
 "type": "shampoo",
 "need": "blonde",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636974382"
 },
 {
@@ -14786,7 +14786,7 @@
 "type": "mask",
 "need": "curls",
 "price": 165,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637069247"
 },
 {
@@ -15186,7 +15186,7 @@
 "type": "conditioner",
 "need": "repair",
 "price": 95,
-"stock": 0,
+"stock": 2,
 "barcode": "3474636976119",
 "img": "photos/p/20181964.jpg"
 },
@@ -15213,7 +15213,7 @@
 "type": "mask",
 "need": "repair",
 "price": 125,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636976072",
 "img": "photos/p/13967448.jpg"
 },
@@ -15695,7 +15695,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 80,
-"stock": 0,
+"stock": 2,
 "barcode": "3474636975518",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/697/5518/front_fr.5.400.jpg"
 },
@@ -15748,7 +15748,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 100,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637268527",
 "img": "photos/p/24468638.jpg"
 },
