@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T15:43:21+00:00",
+"updated": "2026-12-08T08:09:26+00:00",
 "products": [
 {
 "id": 15045810,
@@ -2397,7 +2397,7 @@
 "type": "makeup",
 "need": "",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "5056446655323"
 },
 {
@@ -2564,7 +2564,7 @@
 "type": "makeup",
 "need": "",
 "price": 130,
-"stock": 2,
+"stock": 3,
 "barcode": "5056446653305"
 },
 {
@@ -3717,7 +3717,8 @@
 "type": "makeup",
 "need": "",
 "price": 110,
-"stock": 1
+"stock": 2,
+"barcode": "5056446658928"
 },
 {
 "id": 26055318,
@@ -3872,7 +3873,7 @@
 "type": "makeup",
 "need": "",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "5056446643849"
 },
 {

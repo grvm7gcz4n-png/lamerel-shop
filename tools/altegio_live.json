@@ -11327,7 +11327,7 @@
 "barcode": "5056446655323",
 "category_id": 1065012,
 "price": 130,
-"stock": 1,
+"stock": 2,
 "title": "Charlotte tilbury glossy lip kit"
 },
 "25220633": {
@@ -11431,7 +11431,7 @@
 "barcode": "5056446653305",
 "category_id": 995512,
 "price": 130,
-"stock": 2,
+"stock": 3,
 "title": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE"
 },
 "25347743": {
@@ -12124,10 +12124,10 @@
 },
 "26054828": {
 "article": "",
-"barcode": "",
+"barcode": "5056446658928",
 "category_id": 1065012,
 "price": 110,
-"stock": 1,
+"stock": 2,
 "title": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray 34ml"
 },
 "26055318": {
@@ -12223,7 +12223,7 @@
 "barcode": "5056446643849",
 "category_id": 1065012,
 "price": 130,
-"stock": 1,
+"stock": 2,
 "title": "Charlotte Tilbury Hollywood Flawless Filter 2 Fair 5.5ml"
 },
 "26098977": {
@@ -12299,5 +12299,5 @@
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-08T06:43:34+00:00"
+"updated": "2026-12-08T08:09:25+00:00"
 }
