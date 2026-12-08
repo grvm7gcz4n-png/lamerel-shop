@@ -284,7 +284,7 @@
 "article": "",
 "barcode": "8054726578376",
 "brand": "Philip Martin's",
-"price": 80,
+"price": 85,
 "stock": 0,
 "title": "PM_Calming Wash|დამამშვიდებელი შამპუნი 250 მლ"
 },
@@ -348,7 +348,7 @@
 "article": "",
 "barcode": "8054726574132",
 "brand": "Philip Martin's",
-"price": 130,
+"price": 135,
 "stock": 0,
 "title": "PM_Shine Rose|ვარდის ბზინვარება 50 მლ"
 },
@@ -7252,7 +7252,7 @@
 "article": "",
 "barcode": "8057587040952",
 "brand": "Philip Martin's",
-"price": 60,
+"price": 70,
 "stock": 1,
 "title": "PM_ნიღაბი \"Maple Aqua Rinse\" დამატენიანებელი 200 მლ"
 },
@@ -11775,7 +11775,7 @@
 "barcode": "5907591500528",
 "category_id": 594251,
 "price": 15,
-"stock": 2,
+"stock": 5,
 "title": "Soleo Jungle Fruit 12X bronzer"
 },
 "25723273": {
@@ -12299,5 +12299,5 @@
 "title": "Charlotte Tilbury сердце pillow talk flawless rosewood"
 }
 },
-"updated": "2026-12-08T08:09:25+00:00"
+"updated": "2026-12-08T09:14:24+00:00"
 }
