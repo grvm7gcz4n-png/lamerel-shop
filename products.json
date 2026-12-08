@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T13:45:54+00:00",
+"updated": "2026-12-08T15:43:56+00:00",
 "products": [
 {
 "id": 15045810,
@@ -2073,19 +2073,6 @@
 "barcode": "3700448605405"
 },
 {
-"id": 24798961,
-"brand": "La Sultane de Saba",
-"name": "Musk Incense Vanilla Body Lotion 50 ml",
-"name_ru": "Лосьон для тела «Мускус, ладан, ваниль» 50 мл",
-"dept": "body",
-"vol": "50 ml",
-"type": "lotion",
-"need": "",
-"price": 95,
-"stock": 1,
-"barcode": "3700448686770"
-},
-{
 "id": 24878271,
 "brand": "",
 "name": "Hair Clip",
@@ -3268,7 +3255,7 @@
 "type": "tanning",
 "need": "",
 "price": 15,
-"stock": 5,
+"stock": 1,
 "barcode": "5907591500528"
 },
 {
@@ -4126,6 +4113,32 @@
 "price": 80,
 "stock": 1,
 "barcode": "8022297152455"
+},
+{
+"id": 26119452,
+"brand": "Global",
+"name": "Global fashion пилка для ногтей",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 15,
+"stock": 11,
+"barcode": "6951939708014"
+},
+{
+"id": 26119455,
+"brand": "Monarda",
+"name": "Monarda oil",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "oil",
+"need": "",
+"price": 30,
+"stock": 2,
+"barcode": "7930101670143"
 },
 {
 "id": 14176858,

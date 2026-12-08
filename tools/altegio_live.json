@@ -11122,14 +11122,6 @@
 "stock": 1,
 "title": "Bride's Elixir 50 ml - Rose Fragrance"
 },
-"24798961": {
-"article": "",
-"barcode": "3700448686770",
-"category_id": 912953,
-"price": 95,
-"stock": 1,
-"title": "Lait Corporel 50 ML- Senteur Musc Encens Vanil"
-},
 "24878271": {
 "article": "",
 "barcode": "314040",
@@ -11847,7 +11839,7 @@
 "barcode": "5907591500528",
 "category_id": 594251,
 "price": 15,
-"stock": 5,
+"stock": 1,
 "title": "Soleo Jungle Fruit 12X bronzer"
 },
 "25723273": {
@@ -12377,7 +12369,23 @@
 "price": 80,
 "stock": 1,
 "title": "ALFAPARF reparative lotion"
+},
+"26119452": {
+"article": "",
+"barcode": "6951939708014",
+"category_id": 594251,
+"price": 15,
+"stock": 11,
+"title": "Global fashion пилка для ногтей"
+},
+"26119455": {
+"article": "",
+"barcode": "7930101670143",
+"category_id": 594251,
+"price": 30,
+"stock": 2,
+"title": "Monarda oil"
 }
 },
-"updated": "2026-12-08T14:47:09+00:00"
+"updated": "2026-12-08T15:43:55+00:00"
 }
