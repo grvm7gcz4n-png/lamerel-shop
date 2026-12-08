@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T11:25:04+00:00",
+"updated": "2026-12-08T12:26:25+00:00",
 "products": [
 {
 "id": 15045810,
@@ -2814,6 +2814,19 @@
 "img": "https://cdn.shopify.com/s/files/1/0156/3905/2336/files/PDRN_00_07e52dee-265e-4cf0-9cf6-c91b927411b5.jpg?v=1750144554"
 },
 {
+"id": 25411904,
+"brand": "101B",
+"name": "101B tonic fabao",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 170,
+"stock": 1,
+"barcode": "6946616902205"
+},
+{
 "id": 25440616,
 "brand": "Hourglass",
 "name": "Brush Set",
@@ -3749,19 +3762,6 @@
 "price": 230,
 "stock": 1,
 "barcode": "716170025001"
-},
-{
-"id": 26046419,
-"brand": "Laneige",
-"name": "Lip Sleeping Mask 22 g",
-"name_ru": "Ночная маска для губ Lip Sleeping Mask",
-"dept": "face",
-"vol": "22 g",
-"type": "mask",
-"need": "",
-"price": 150,
-"stock": 1,
-"barcode": "8800283667196"
 },
 {
 "id": 26054718,
@@ -6839,7 +6839,7 @@
 "type": "mask",
 "need": "dry",
 "price": 35,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608264170",
 "img": "https://davines.ru/upload/iblock/8a0/j3edet8741v6c0h9pkw6hquv59vzd10n.jpg"
 },
