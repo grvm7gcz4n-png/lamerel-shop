@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:43:56+00:00",
+"updated": "2026-12-09T21:46:44+00:00",
 "products": [
 {
 "id": 15045810,
@@ -466,7 +466,7 @@
 "type": "styling",
 "need": "",
 "price": 70,
-"stock": 4,
+"stock": 3,
 "barcode": "4045787669886"
 },
 {
@@ -693,7 +693,7 @@
 "type": "shampoo",
 "need": "",
 "price": 55,
-"stock": 2,
+"stock": 1,
 "barcode": "8022297104362",
 "img": "https://i5.walmartimages.com/asr/638916e0-bf20-49b3-82d5-9fe90739477a.8e22c061f045532aff240c926f10fc00.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
 },
@@ -1238,20 +1238,6 @@
 "stock": 1
 },
 {
-"id": 23429147,
-"brand": "Alfaparf Milano",
-"name": "Nutritive Mask",
-"name_ru": "Питательная маска",
-"dept": "hair",
-"vol": "250 ml",
-"type": "mask",
-"need": "",
-"price": 55,
-"stock": 1,
-"barcode": "8022297064277",
-"img": "photos/p/23429147.jpg"
-},
-{
 "id": 23429152,
 "brand": "Alfaparf",
 "name": "Alfaparf Nutritive Conditioner",
@@ -1790,6 +1776,19 @@
 "barcode": "806881974481"
 },
 {
+"id": 24292108,
+"brand": "Soleo",
+"name": "Soleo Orange Cake",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 12,
+"stock": 5,
+"barcode": "5907591500726"
+},
+{
 "id": 24367444,
 "brand": "Sun Luxe",
 "name": "Collagen Tan Activator",
@@ -1802,6 +1801,19 @@
 "stock": 1,
 "barcode": "4605319015613",
 "img": "photos/p/24367444.jpg"
+},
+{
+"id": 24387705,
+"brand": "Sun",
+"name": "Sun Luxe Black Bronzer",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 50,
+"stock": 1,
+"barcode": "4640624280462"
 },
 {
 "id": 24415410,
@@ -1882,6 +1894,32 @@
 "price": 110,
 "stock": 1,
 "barcode": "5060630048655"
+},
+{
+"id": 24570403,
+"brand": "Sun",
+"name": "SUN LUXE 25X Bronzer",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 50,
+"stock": 1,
+"barcode": "4640624280424"
+},
+{
+"id": 24634191,
+"brand": "Sun",
+"name": "Sun Luxe 30x Bronzer",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 50,
+"stock": 1,
+"barcode": "4605319013398"
 },
 {
 "id": 24700182,
@@ -2341,9 +2379,22 @@
 "type": "cream",
 "need": "",
 "price": 190,
-"stock": 1,
+"stock": 3,
 "barcode": "8809594502042",
 "img": "photos/p/25107801.jpg"
+},
+{
+"id": 25107807,
+"brand": "Asce",
+"name": "ASCE Plus Soothing Gel Mask",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 30,
+"stock": 3,
+"barcode": "8809594501236"
 },
 {
 "id": 25107816,
@@ -2704,19 +2755,6 @@
 "barcode": "5414343020970"
 },
 {
-"id": 25378044,
-"brand": "Touchy",
-"name": "Hand & Body Cream Apricot",
-"name_ru": "Крем для рук и тела «Абрикос»",
-"dept": "body",
-"vol": "",
-"type": "lotion",
-"need": "",
-"price": 45,
-"stock": 1,
-"barcode": "4673749829995"
-},
-{
 "id": 25378053,
 "brand": "Touchy",
 "name": "Wellness Coconut Oil",
@@ -2920,6 +2958,21 @@
 "price": 300,
 "stock": 4,
 "best": 29
+},
+{
+"id": 25486177,
+"brand": "Mango Tango",
+"name": "Tanning Accelerator",
+"name_ru": "Ускоритель загара для солярия",
+"dept": "body",
+"vol": "",
+"type": "tanning",
+"need": "",
+"price": 12,
+"stock": 5,
+"barcode": "5907591515515",
+"img": "photos/p/25486177.jpg",
+"best": 14
 },
 {
 "id": 25492166,
@@ -3255,7 +3308,7 @@
 "type": "tanning",
 "need": "",
 "price": 15,
-"stock": 1,
+"stock": 3,
 "barcode": "5907591500528"
 },
 {
@@ -6488,7 +6541,7 @@
 "type": "conditioner",
 "need": "shine",
 "price": 100,
-"stock": 2,
+"stock": 4,
 "barcode": "8004608266495",
 "img": "https://davines.ru/upload/iblock/1de/w2hbmpinqni9z54knqht9syc7a4zaniu.jpg",
 "best": 6
@@ -6503,7 +6556,7 @@
 "type": "mask",
 "need": "repair",
 "price": 35,
-"stock": 1,
+"stock": 3,
 "barcode": "8004608258230",
 "img": "https://davines.ru/upload/iblock/c5e/ejvj1zq8cyjs7by20y2nopuxw0d4i2bl.jpg"
 },
@@ -6517,7 +6570,7 @@
 "type": "mask",
 "need": "scalp",
 "price": 35,
-"stock": 2,
+"stock": 5,
 "barcode": "8004608258179",
 "img": "https://davines.ru/upload/iblock/e09/4vw28ukcbab6gg7ttaxjr46ez4or98i2.jpg"
 },
@@ -6589,8 +6642,8 @@
 "type": "styling",
 "need": "dry",
 "price": 80,
-"stock": 0,
-"barcode": "8004608237495"
+"stock": 1,
+"barcode": "8004608284420"
 },
 {
 "id": 21847390,
@@ -6852,7 +6905,7 @@
 "type": "shampoo",
 "need": "curls",
 "price": 75,
-"stock": 2,
+"stock": 3,
 "barcode": "8004608296379"
 },
 {
@@ -6943,7 +6996,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 75,
-"stock": 0,
+"stock": 2,
 "barcode": "8004608293422",
 "alt_ids": [
 21762572
@@ -7073,8 +7126,8 @@
 "type": "shampoo",
 "need": "color",
 "price": 75,
-"stock": 1,
-"barcode": "8004608242550",
+"stock": 2,
+"barcode": "8004608293378",
 "img": "https://davines.ru/upload/iblock/49f/1s91tfn3ih4sz5mcpoissdyu67s6o0ui.jpg"
 },
 {
@@ -7101,7 +7154,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 90,
-"stock": 0,
+"stock": 6,
 "barcode": "8004608247630",
 "img": "https://davines.ru/upload/iblock/427/6h7g3l48bddx00zyuh0b09y1k1upvmr1.png",
 "best": 3
@@ -7116,8 +7169,8 @@
 "type": "shampoo",
 "need": "repair",
 "price": 75,
-"stock": 1,
-"barcode": "8004608246206",
+"stock": 2,
+"barcode": "8004608290322",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-70006UCL-MELU-SH-250ML-8004608301356-1.jpg?v=1777569340"
 },
 {
@@ -7253,7 +7306,7 @@
 "type": "shampoo",
 "need": "hairloss",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608255505",
 "img": "https://davines.ru/upload/iblock/9e9/98s236z64awl62p79d90dnyrge1nd8l2.jpg"
 },
@@ -7507,8 +7560,8 @@
 "vol": "125 ml",
 "type": "leavein",
 "need": "volume",
-"price": 65,
-"stock": 1,
+"price": 85,
+"stock": 2,
 "barcode": "8004608286417",
 "img": "https://davines.ru/upload/iblock/e3f/cxta88xwk2vw3e90thoyfhg2xrlqk3hm.jpg",
 "alt_ids": [
@@ -7674,7 +7727,7 @@
 "type": "leavein",
 "need": "shine",
 "price": 95,
-"stock": 4,
+"stock": 3,
 "barcode": "8004608285199",
 "img": "https://davines.ru/upload/iblock/dcd/1op7uubxrraciqb3o42bh6e64n0ubeur.jpg",
 "best": 17
@@ -7689,7 +7742,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608236580",
 "img": "https://davines.ru/upload/iblock/627/s2ajl19wdza1y21mkbe6k67x0un04cey.jpg"
 },
@@ -7745,7 +7798,7 @@
 "type": "mask",
 "need": "dry",
 "price": 105,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608269151",
 "img": "https://davines.ru/upload/iblock/141/q8qyrsl25u0q94fq8ddsf2tc0vj4g5p5.jpg"
 },
@@ -7758,8 +7811,8 @@
 "vol": "",
 "type": "leavein",
 "need": "",
-"price": 70,
-"stock": 0,
+"price": 75,
+"stock": 1,
 "barcode": "8004608247746"
 },
 {
@@ -7983,7 +8036,7 @@
 "type": "conditioner",
 "need": "repair",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608240419",
 "img": "https://davines.ru/upload/iblock/6cb/n0i799o6b3krqpe1uqxhu2e2gr8ju9kp.jpg"
 },
@@ -8067,7 +8120,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608230762"
 },
 {
@@ -14410,7 +14463,7 @@
 "vol": "",
 "type": "conditioner",
 "need": "repair",
-"price": 95,
+"price": 100,
 "stock": 1,
 "barcode": "3474636976096"
 },
@@ -14627,7 +14680,7 @@
 "vol": "300 ml",
 "type": "shampoo",
 "need": "blonde",
-"price": 80,
+"price": 85,
 "stock": 1,
 "barcode": "3474636974382"
 },
@@ -14839,7 +14892,7 @@
 "type": "mask",
 "need": "curls",
 "price": 160,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637069223",
 "img": "photos/p/22260751.jpg"
 },
@@ -15211,7 +15264,7 @@
 "vol": "200 ml",
 "type": "conditioner",
 "need": "repair",
-"price": 95,
+"price": 100,
 "stock": 2,
 "barcode": "3474636976119",
 "img": "photos/p/20181964.jpg"
@@ -15238,7 +15291,7 @@
 "vol": "250 ml",
 "type": "mask",
 "need": "repair",
-"price": 125,
+"price": 130,
 "stock": 1,
 "barcode": "3474636976072",
 "img": "photos/p/13967448.jpg"
@@ -15720,7 +15773,7 @@
 "vol": "300 ml",
 "type": "shampoo",
 "need": "color",
-"price": 80,
+"price": 85,
 "stock": 2,
 "barcode": "3474636975518",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/697/5518/front_fr.5.400.jpg"
@@ -15773,7 +15826,7 @@
 "vol": "300 ml",
 "type": "shampoo",
 "need": "color",
-"price": 100,
+"price": 110,
 "stock": 1,
 "barcode": "3474637268527",
 "img": "photos/p/24468638.jpg"
@@ -16379,6 +16432,19 @@
 "price": 70,
 "stock": 0,
 "barcode": "8004608251842"
+},
+{
+"id": 26121111,
+"brand": "Davines",
+"name": "Love Curl Defining Moisutrizing Cream for Curly cream",
+"name_ru": "Крем для восстановления Love Curl Defining Moisutrizing for Curly",
+"dept": "hair",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 95,
+"stock": 1,
+"barcode": "8004608296508"
 }
 ]
 }

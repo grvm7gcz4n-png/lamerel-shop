@@ -4,7 +4,7 @@
 "article": "",
 "barcode": "3474636976072",
 "brand": "L'Oréal Professionnel",
-"price": 125,
+"price": 130,
 "stock": 1,
 "title": "ЛП СЭ ПРО ЛОНГЕР маска 250мл"
 },
@@ -92,7 +92,7 @@
 "article": "",
 "barcode": "3474636974382",
 "brand": "L'Oréal Professionnel",
-"price": 80,
+"price": 85,
 "stock": 1,
 "title": "LP SE BLONDIF SHP GLOSS 300ML VG61"
 },
@@ -1036,7 +1036,7 @@
 "article": "",
 "barcode": "3474636975518",
 "brand": "L'Oréal Professionnel",
-"price": 80,
+"price": 85,
 "stock": 2,
 "title": "ЛП СЭ21 Витамино шампунь 300 мл"
 },
@@ -1122,10 +1122,10 @@
 },
 "17905451": {
 "article": "",
-"barcode": "8004608242550",
+"barcode": "8004608293378",
 "brand": "Davines",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "title": "Minu Shampoo"
 },
 "18184728": {
@@ -1172,7 +1172,7 @@
 "article": "",
 "barcode": "3474636976096",
 "brand": "L'Oréal Professionnel",
-"price": 95,
+"price": 100,
 "stock": 1,
 "title": "L'Oreal Absolut Repair Conditioner"
 },
@@ -1197,7 +1197,7 @@
 "barcode": "8004608266495",
 "brand": "Davines",
 "price": 100,
-"stock": 2,
+"stock": 4,
 "title": "Daviness Oi Conditioner"
 },
 "18744685": {
@@ -1205,7 +1205,7 @@
 "barcode": "8004608285199",
 "brand": "Davines",
 "price": 95,
-"stock": 4,
+"stock": 3,
 "title": "Oi All In One Milk"
 },
 "18981174": {
@@ -1708,7 +1708,7 @@
 "article": "",
 "barcode": "3474636976119",
 "brand": "L'Oréal Professionnel",
-"price": 95,
+"price": 100,
 "stock": 2,
 "title": "ЛП СЭ21 ПРО ЛОНГЕР СМЫВ.УХ. 200 мл"
 },
@@ -2261,7 +2261,7 @@
 "barcode": "8004608247630",
 "brand": "Davines",
 "price": 90,
-"stock": 0,
+"stock": 6,
 "title": "DENC OI შამპუნი"
 },
 "21180535": {
@@ -2269,7 +2269,7 @@
 "barcode": "8004608236580",
 "brand": "Davines",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "title": "Purifying Shampoo"
 },
 "21180571": {
@@ -2450,10 +2450,10 @@
 },
 "21343284": {
 "article": "",
-"barcode": "8004608246206",
+"barcode": "8004608290322",
 "brand": "Davines",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "title": "Melu Shampoo"
 },
 "21343290": {
@@ -2501,15 +2501,15 @@
 "barcode": "8004608269151",
 "brand": "Davines",
 "price": 105,
-"stock": 0,
+"stock": 1,
 "title": "Nourishing Vegetarian Miracle Mask"
 },
 "21343479": {
 "article": "",
 "barcode": "8004608247746",
 "brand": "Davines",
-"price": 70,
-"stock": 0,
+"price": 75,
+"stock": 1,
 "title": "OI Hand Balm"
 },
 "21343483": {
@@ -2765,7 +2765,7 @@
 "barcode": "8004608258230",
 "brand": "Davines",
 "price": 35,
-"stock": 1,
+"stock": 3,
 "title": "Davines Renaissance Circle"
 },
 "21723306": {
@@ -2773,7 +2773,7 @@
 "barcode": "8004608258179",
 "brand": "Davines",
 "price": 35,
-"stock": 2,
+"stock": 5,
 "title": "Davines Purity Circle"
 },
 "21723313": {
@@ -3133,7 +3133,7 @@
 "barcode": "8004608255505",
 "brand": "Davines",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "title": "Energizing shampoo"
 },
 "21824062": {
@@ -3266,10 +3266,10 @@
 },
 "21847388": {
 "article": "",
-"barcode": "8004608237495",
+"barcode": "8004608284420",
 "brand": "Davines",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "Davines relaxing moisturizing fluid 125ml სტიალინგი"
 },
 "21847390": {
@@ -3613,7 +3613,7 @@
 "barcode": "8004608240419",
 "brand": "Davines",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "title": "NT replumping conditioner კონდეციონერი 150მლ"
 },
 "21885776": {
@@ -4981,7 +4981,7 @@
 "barcode": "8004608230762",
 "brand": "Davines",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "title": "NT WELL BEING CONDITIONER 150 ML"
 },
 "22161997": {
@@ -5317,7 +5317,7 @@
 "barcode": "3474637069223",
 "brand": "L'Oréal Professionnel",
 "price": 160,
-"stock": 1,
+"stock": 0,
 "title": "LP SE КЁРЛ БАТТЕР МАСКА 250МЛ"
 },
 "22260753": {
@@ -6356,8 +6356,8 @@
 "article": "",
 "barcode": "8004608286417",
 "brand": "Davines",
-"price": 65,
-"stock": 1,
+"price": 85,
+"stock": 2,
 "title": "LS REINFORCING BODIFYINGFLUID 125ML"
 },
 "23029606": {
@@ -8124,7 +8124,7 @@
 "article": "",
 "barcode": "3474637268527",
 "brand": "L'Oréal Professionnel",
-"price": 100,
+"price": 110,
 "stock": 1,
 "title": "Vitamino Color Spectrum Shampoo 300ml"
 },
@@ -9165,7 +9165,7 @@
 "barcode": "8004608296379",
 "brand": "Davines",
 "price": 75,
-"stock": 2,
+"stock": 3,
 "title": "Davines Love curl-enchancing shampoo"
 },
 "25439274": {
@@ -9597,7 +9597,7 @@
 "barcode": "8004608293422",
 "brand": "Davines",
 "price": 75,
-"stock": 0,
+"stock": 2,
 "title": "davines nounou shampoo nutriente  250ml"
 },
 "25873653": {
@@ -9863,6 +9863,14 @@
 "price": 195,
 "stock": 2,
 "title": "ZO SKIN Coil control pads 30pads"
+},
+"26121111": {
+"article": "",
+"barcode": "8004608296508",
+"brand": "Davines",
+"price": 95,
+"stock": 1,
+"title": "Love Curl Defining Moisutrizing Cream for Curly cream"
 }
 },
 "other": {
@@ -10135,7 +10143,7 @@
 "barcode": "4045787669886",
 "category_id": 594251,
 "price": 70,
-"stock": 4,
+"stock": 3,
 "title": "Schwarzkopf თმის ლაქი super strong"
 },
 "22085891": {
@@ -10271,7 +10279,7 @@
 "barcode": "8022297104362",
 "category_id": 970451,
 "price": 55,
-"stock": 2,
+"stock": 1,
 "title": "ALFAPARF volume fine hair"
 },
 "22799745": {
@@ -10602,14 +10610,6 @@
 "stock": 1,
 "title": "ყელსაბამი"
 },
-"23429147": {
-"article": "",
-"barcode": "8022297064277",
-"category_id": 970451,
-"price": 55,
-"stock": 1,
-"title": "Alfaparf Nutritive Mask 250ml"
-},
 "23429152": {
 "article": "",
 "barcode": "8022297064291",
@@ -10938,6 +10938,14 @@
 "stock": 1,
 "title": "BI_შამპუნი \"Nabucco\" მგძნობიარე კანისთვის 250მლ"
 },
+"24292108": {
+"article": "",
+"barcode": "5907591500726",
+"category_id": 594251,
+"price": 12,
+"stock": 5,
+"title": "Soleo Orange Cake"
+},
 "24367444": {
 "article": "",
 "barcode": "4605319015613",
@@ -10945,6 +10953,14 @@
 "price": 45,
 "stock": 1,
 "title": "Sun Luxe Collagen Tan Activator Rejuvanation"
+},
+"24387705": {
+"article": "",
+"barcode": "4640624280462",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Sun Luxe Black Bronzer"
 },
 "24415410": {
 "article": "",
@@ -11002,6 +11018,14 @@
 "stock": 176,
 "title": "ამერიკანო"
 },
+"24570403": {
+"article": "",
+"barcode": "4640624280424",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "SUN LUXE 25X Bronzer"
+},
 "24618829": {
 "article": "",
 "barcode": "777444666",
@@ -11009,6 +11033,14 @@
 "price": 3,
 "stock": 29,
 "title": "ხელჩანთა პატარა пакет маленький"
+},
+"24634191": {
+"article": "",
+"barcode": "4605319013398",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Sun Luxe 30x Bronzer"
 },
 "24700182": {
 "article": "",
@@ -11287,8 +11319,16 @@
 "barcode": "8809594502042",
 "category_id": 594251,
 "price": 190,
-"stock": 1,
+"stock": 3,
 "title": "ASCE Plus Firming Moisturizer Pro"
+},
+"25107807": {
+"article": "",
+"barcode": "8809594501236",
+"category_id": 594251,
+"price": 30,
+"stock": 3,
+"title": "ASCE Plus Soothing Gel Mask"
 },
 "25107816": {
 "article": "",
@@ -11514,14 +11554,6 @@
 "stock": 1,
 "title": "olivia garden 35"
 },
-"25378044": {
-"article": "",
-"barcode": "4673749829995",
-"category_id": 594251,
-"price": 45,
-"stock": 1,
-"title": "Touchy крем для рук и тела apricot"
-},
 "25378053": {
 "article": "",
 "barcode": "4673749829902",
@@ -11641,6 +11673,14 @@
 "price": 300,
 "stock": 4,
 "title": "MIU MIU ОЧКИ"
+},
+"25486177": {
+"article": "",
+"barcode": "5907591515515",
+"category_id": 594251,
+"price": 12,
+"stock": 5,
+"title": "Mango tango accelerator"
 },
 "25492166": {
 "article": "",
@@ -11839,7 +11879,7 @@
 "barcode": "5907591500528",
 "category_id": 594251,
 "price": 15,
-"stock": 1,
+"stock": 3,
 "title": "Soleo Jungle Fruit 12X bronzer"
 },
 "25723273": {
@@ -12387,5 +12427,5 @@
 "title": "Monarda oil"
 }
 },
-"updated": "2026-12-09T06:47:54+00:00"
+"updated": "2026-12-09T21:46:43+00:00"
 }
