@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T09:58:52+00:00",
+"updated": "2026-12-11T03:00:58+00:00",
 "products": [
 {
 "id": 15045810,
@@ -194,19 +194,6 @@
 "stock": 1,
 "barcode": "7290011521448",
 "img": "https://cdn.shopify.com/s/files/1/0647/5540/0921/files/107_STYLE-FINISHER_CURL-CONTROL-MOUSSE_150mL_v3.jpg?v=1683622337"
-},
-{
-"id": 21759416,
-"brand": "La Sultane de Saba",
-"name": "Amber Vanilla Patchouli Hand Cream",
-"name_ru": "Крем для рук «Амбра, ваниль, пачули»",
-"dept": "body",
-"vol": "",
-"type": "lotion",
-"need": "",
-"price": 80,
-"stock": 1,
-"barcode": "3700448601537"
 },
 {
 "id": 21759418,
@@ -7645,7 +7632,7 @@
 "type": "styling",
 "need": "volume",
 "price": 80,
-"stock": 5,
+"stock": 4,
 "barcode": "8004608248941",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-87154-this-is-a-dry-texturizer-250ml-8004608288817-1_1.jpg?v=1760460117",
 "best": 10
@@ -7713,7 +7700,7 @@
 "type": "shampoo",
 "need": "oily",
 "price": 60,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608282013",
 "img": "https://davines.ru/upload/iblock/6d1/bgp3s13119k2ghdccnp0tfbaltlyofge.jpg"
 },
@@ -7812,7 +7799,7 @@
 "type": "leavein",
 "need": "",
 "price": 75,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608247746"
 },
 {
@@ -9013,7 +9000,7 @@
 "type": "oil",
 "need": "shine",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "barcode": "8054726574132"
 },
 {
@@ -13032,7 +13019,7 @@
 "type": "shampoo",
 "need": "oily",
 "price": 80,
-"stock": 2,
+"stock": 1,
 "barcode": "8719281124405",
 "img": "photos/p/24334097.jpg"
 },

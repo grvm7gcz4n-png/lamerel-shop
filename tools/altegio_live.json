@@ -349,7 +349,7 @@
 "barcode": "8054726574132",
 "brand": "Philip Martin's",
 "price": 135,
-"stock": 1,
+"stock": 0,
 "title": "PM_Shine Rose|ვარდის ბზინვარება 50 მლ"
 },
 "14054587": {
@@ -2509,7 +2509,7 @@
 "barcode": "8004608247746",
 "brand": "Davines",
 "price": 75,
-"stock": 1,
+"stock": 0,
 "title": "OI Hand Balm"
 },
 "21343483": {
@@ -7237,7 +7237,7 @@
 "barcode": "8004608248941",
 "brand": "Davines",
 "price": 80,
-"stock": 5,
+"stock": 4,
 "title": "Dry Texturizer 250ml"
 },
 "24032795": {
@@ -7853,7 +7853,7 @@
 "barcode": "8719281124405",
 "brand": "Keune",
 "price": 80,
-"stock": 2,
+"stock": 1,
 "title": "CLEAN SLATE მშრალი შამპუნი 200 მლ"
 },
 "24334098": {
@@ -8709,7 +8709,7 @@
 "barcode": "8004608282013",
 "brand": "Davines",
 "price": 60,
-"stock": 2,
+"stock": 1,
 "title": "MI DRY SHAMPOO 100 ML"
 },
 "25116351": {
@@ -9986,14 +9986,6 @@
 "stock": 1,
 "title": "Moroccanoil-ხვეული თმის ქაფი 150მლ"
 },
-"21759416": {
-"article": "",
-"barcode": "3700448601537",
-"category_id": 912953,
-"price": 80,
-"stock": 1,
-"title": "Moisturizing Hand Cream Amber Vanilla Patchouli"
-},
 "21759418": {
 "article": "",
 "barcode": "3760092230750",
@@ -11015,7 +11007,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 176,
+"stock": 175,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -12427,5 +12419,5 @@
 "title": "Monarda oil"
 }
 },
-"updated": "2026-12-10T09:58:51+00:00"
+"updated": "2026-12-11T03:00:57+00:00"
 }
