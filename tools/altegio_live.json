@@ -6669,7 +6669,7 @@
 "barcode": "8004608255093",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "title": "Naturaltech Renewing Shampoo"
 },
 "23260528": {
@@ -10138,6 +10138,14 @@
 "stock": 3,
 "title": "Schwarzkopf თმის ლაქი super strong"
 },
+"21963206": {
+"article": "",
+"barcode": "777444555",
+"category_id": 1045663,
+"price": 5,
+"stock": 49,
+"title": "ხელჩანთა დიდი пакет большой"
+},
 "22085891": {
 "article": "",
 "barcode": "641628504510",
@@ -10831,7 +10839,7 @@
 "barcode": "5056446620482",
 "category_id": 594251,
 "price": 180,
-"stock": 3,
+"stock": 2,
 "title": "CHarlotte TIlbury Pillow Talk MakeUP Bag косметичка"
 },
 "24068816": {
@@ -11194,14 +11202,6 @@
 "stock": 1,
 "title": "Charlotte Tilbury Lip Kit"
 },
-"24994745": {
-"article": "",
-"barcode": "",
-"category_id": 594251,
-"price": 90,
-"stock": 1,
-"title": "Bvlgari კოსმეტიკური ჩანთა"
-},
 "25107753": {
 "article": "",
 "barcode": "8068020410645",
@@ -11311,7 +11311,7 @@
 "barcode": "8809594502042",
 "category_id": 594251,
 "price": 190,
-"stock": 3,
+"stock": 1,
 "title": "ASCE Plus Firming Moisturizer Pro"
 },
 "25107807": {
@@ -11553,14 +11553,6 @@
 "price": 100,
 "stock": 1,
 "title": "Touchy wellness kokos oil"
-},
-"25378057": {
-"article": "",
-"barcode": "2000144820005",
-"category_id": 594251,
-"price": 160,
-"stock": 1,
-"title": "Toplash"
 },
 "25378979": {
 "article": "",
@@ -11871,7 +11863,7 @@
 "barcode": "5907591500528",
 "category_id": 594251,
 "price": 15,
-"stock": 3,
+"stock": 2,
 "title": "Soleo Jungle Fruit 12X bronzer"
 },
 "25723273": {
@@ -12419,5 +12411,5 @@
 "title": "Monarda oil"
 }
 },
-"updated": "2026-12-11T03:00:57+00:00"
+"updated": "2026-12-11T19:20:29+00:00"
 }

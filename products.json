@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T03:00:58+00:00",
+"updated": "2026-12-11T19:20:30+00:00",
 "products": [
 {
 "id": 15045810,
@@ -1615,7 +1615,7 @@
 "type": "bag",
 "need": "",
 "price": 180,
-"stock": 3,
+"stock": 2,
 "barcode": "5056446620482"
 },
 {
@@ -2174,18 +2174,6 @@
 "barcode": "5056446641067"
 },
 {
-"id": 24994745,
-"brand": "Bvlgari",
-"name": "Cosmetic Bag",
-"name_ru": "Косметичка",
-"dept": "style",
-"vol": "",
-"type": "bag",
-"need": "",
-"price": 90,
-"stock": 1
-},
-{
 "id": 25107753,
 "brand": "Barba Italiana",
 "name": "Amarone Strong Hold Gel",
@@ -2366,7 +2354,7 @@
 "type": "cream",
 "need": "",
 "price": 190,
-"stock": 3,
+"stock": 1,
 "barcode": "8809594502042",
 "img": "photos/p/25107801.jpg"
 },
@@ -2753,20 +2741,6 @@
 "price": 100,
 "stock": 1,
 "barcode": "4673749829902"
-},
-{
-"id": 25378057,
-"brand": "Toplash",
-"name": "Eyelash Serum",
-"name_ru": "Сыворотка для роста ресниц",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "",
-"price": 160,
-"stock": 1,
-"barcode": "2000144820005",
-"img": "photos/p/25378057.jpg"
 },
 {
 "id": 25378979,
@@ -3295,7 +3269,7 @@
 "type": "tanning",
 "need": "",
 "price": 15,
-"stock": 3,
+"stock": 2,
 "barcode": "5907591500528"
 },
 {
@@ -8217,7 +8191,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608255093",
 "img": "https://davines.ru/upload/iblock/9df/1mb1hvwo5ybi66xk179wa26kih7fue31.jpg"
 },
