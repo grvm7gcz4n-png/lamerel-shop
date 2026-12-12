@@ -340,3 +340,16 @@
 24919487||acc|accessory|Scalp Massage Shampoo Brush|Массажная щётка для мытья головы и укладки
 26108829|Charlotte Tilbury|makeup|makeup|Pillow Talk Heart — Flawless Rosewood|Pillow Talk в форме сердца, оттенок Flawless Rosewood
 25697518|Soleo|body|tanning|Jungle Fruit 12x Bronzer Tanning Cream|Крем для солярия с бронзатором Jungle Fruit 12x
+22799812|Alfaparf Milano|hair|tonic|Calming Scalp Tonic|Успокаивающий тоник для кожи головы
+23429152|Alfaparf Milano|hair|conditioner|Nutritive Conditioner 200 ml|Питательный кондиционер 200 мл
+23429155|Alfaparf Milano|hair|shampoo|Nutritive Low Shampoo 250 ml|Питательный шампунь 250 мл
+26118102|Alfaparf Milano|hair|ampoule|Reparative Lotion|Восстанавливающий лосьон для волос
+24292108|Soleo|body|tanning|Orange Cake Tanning Cream|Крем для солярия Orange Cake
+24387705|Sun Luxe|body|tanning|Black Bronzer Tanning Cream|Крем для солярия с бронзатором Black
+24570403|Sun Luxe|body|tanning|25x Bronzer Tanning Cream|Крем для солярия с бронзатором 25x
+24634191|Sun Luxe|body|tanning|30x Bronzer Tanning Cream|Крем для солярия с бронзатором 30x
+25107807|ASCE+|face|mask|Soothing Gel Mask|Успокаивающая гелевая маска
+25411904|Zhangguang 101|hair|tonic|101B Hair Tonic|Тоник для волос 101B
+25873712|Hourglass|makeup|makeup|Ambient Lighting — Love|Ambient Lighting Love
+26119452|Global Fashion|acc|tool|Nail File|Пилка для ногтей
+26119455|Monarda|body|oil|Oil|Масло Monarda

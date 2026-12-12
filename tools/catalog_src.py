@@ -1792,3 +1792,11 @@ FACE.update({
  22121353:('Recovery Night Cream','cream','antiage','Восстанавливающий ночной крем Recovery'),
  26031958:('Skin Expert Chamomile Azulene Toner','toner','sensitive','Тоник с ромашкой и азуленом Skin Expert'),
 })
+
+# Новинки 12.12.2026
+P.update({
+ 26121111: ('Davines', 'LOVE Curl Cream', '', 'styling', 'curls', 95, 1),
+})
+RU.update({
+ 26121111:'Увлажняющий крем для кудрей LOVE Curl',
+})
