@@ -10135,7 +10135,7 @@
 "barcode": "4045787669886",
 "category_id": 594251,
 "price": 70,
-"stock": 3,
+"stock": 2,
 "title": "Schwarzkopf თმის ლაქი super strong"
 },
 "21963206": {
@@ -10946,6 +10946,22 @@
 "stock": 5,
 "title": "Soleo Orange Cake"
 },
+"24332541": {
+"article": "",
+"barcode": "8809937360834",
+"category_id": 594251,
+"price": 20,
+"stock": 1,
+"title": "Biodance Bio Collagen Real Deep Mask"
+},
+"24332562": {
+"article": "",
+"barcode": "8809937360629",
+"category_id": 594251,
+"price": 20,
+"stock": 1,
+"title": "Biodance Hydro Cera Nol Real Deep Mask"
+},
 "24367444": {
 "article": "",
 "barcode": "4605319015613",
@@ -11015,7 +11031,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 175,
+"stock": 172,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11994,14 +12010,6 @@
 "stock": 1,
 "title": "olivia garden blowout speed 35"
 },
-"25841252": {
-"article": "",
-"barcode": "5414343021250",
-"category_id": 594251,
-"price": 120,
-"stock": 1,
-"title": "olivia garden blowout speed 25"
-},
 "25844308": {
 "article": "",
 "barcode": "6959280501612",
@@ -12322,14 +12330,6 @@
 "stock": 1,
 "title": "Patrick Ta Creme & Powder Blush Duo She Goes To The Gym Mini"
 },
-"26098978": {
-"article": "",
-"barcode": "5056446662543",
-"category_id": 1065012,
-"price": 140,
-"stock": 1,
-"title": "Charlotte Tilbury Pillow Talk Plumpgasm Lip Kit"
-},
 "26098979": {
 "article": "",
 "barcode": "843628150579",
@@ -12409,7 +12409,23 @@
 "price": 30,
 "stock": 2,
 "title": "Monarda oil"
+},
+"26130222": {
+"article": "",
+"barcode": "4677258476657",
+"category_id": 594251,
+"price": 15,
+"stock": 30,
+"title": "Vois тканевая маска"
+},
+"26130240": {
+"article": "",
+"barcode": "8809937361459",
+"category_id": 594251,
+"price": 20,
+"stock": 1,
+"title": "Biodance Radiant Reel Deep Mask"
 }
 },
-"updated": "2026-12-12T10:10:57+00:00"
+"updated": "2026-12-13T02:01:11+00:00"
 }

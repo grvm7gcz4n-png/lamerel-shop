@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T05:44:34+00:00",
+"updated": "2026-12-13T02:01:11+00:00",
 "products": [
 {
 "id": 15045810,
@@ -453,7 +453,7 @@
 "type": "styling",
 "need": "",
 "price": 70,
-"stock": 3,
+"stock": 2,
 "barcode": "4045787669886"
 },
 {
@@ -1774,6 +1774,32 @@
 "price": 12,
 "stock": 5,
 "barcode": "5907591500726"
+},
+{
+"id": 24332541,
+"brand": "Biodance",
+"name": "Biodance Bio Collagen Real Deep Mask",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 20,
+"stock": 1,
+"barcode": "8809937360834"
+},
+{
+"id": 24332562,
+"brand": "Biodance",
+"name": "Biodance Hydro Cera Nol Real Deep Mask",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 20,
+"stock": 1,
+"barcode": "8809937360629"
 },
 {
 "id": 24367444,
@@ -3481,19 +3507,6 @@
 "barcode": "5414343021267"
 },
 {
-"id": 25841252,
-"brand": "Olivia Garden",
-"name": "Blowout Speed 25",
-"name_ru": "Брашинг Blowout Speed 25 мм",
-"dept": "acc",
-"vol": "",
-"type": "accessory",
-"need": "",
-"price": 120,
-"stock": 1,
-"barcode": "5414343021250"
-},
-{
 "id": 25844308,
 "brand": "An Guo Er",
 "name": "Makeup Sponge",
@@ -4012,19 +4025,6 @@
 "barcode": "843628140617"
 },
 {
-"id": 26098978,
-"brand": "Charlotte Tilbury",
-"name": "Pillow Talk Plumpgasm Lip Kit",
-"name_ru": "Набор для губ Pillow Talk Plumpgasm",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 140,
-"stock": 1,
-"barcode": "5056446662543"
-},
-{
 "id": 26098979,
 "brand": "Patrick Ta",
 "name": "Major Dimension Eyeshadow Duo — Always on Your Mind",
@@ -4153,6 +4153,32 @@
 "price": 30,
 "stock": 2,
 "barcode": "7930101670143"
+},
+{
+"id": 26130222,
+"brand": "Vois",
+"name": "Vois тканевая маска",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 15,
+"stock": 30,
+"barcode": "4677258476657"
+},
+{
+"id": 26130240,
+"brand": "Biodance",
+"name": "Biodance Radiant Reel Deep Mask",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 20,
+"stock": 1,
+"barcode": "8809937361459"
 },
 {
 "id": 14176858,
