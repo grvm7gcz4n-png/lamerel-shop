@@ -353,3 +353,7 @@
 25873712|Hourglass|makeup|makeup|Ambient Lighting — Love|Ambient Lighting Love
 26119452|Global Fashion|acc|tool|Nail File|Пилка для ногтей
 26119455|Monarda|body|oil|Oil|Масло Monarda
+24332541|Biodance|face|mask|Bio-Collagen Real Deep Mask|Ночная коллагеновая маска Bio-Collagen Real Deep Mask
+24332562|Biodance|face|mask|Hydro Cera-nol Real Deep Mask|Увлажняющая маска с керамидами Hydro Cera-nol Real Deep Mask
+26130240|Biodance|face|mask|Radiant Vita Niacinamide Real Deep Mask|Маска для сияния с ниацинамидом Radiant Real Deep Mask
+26130222|Vois|face|mask|Sheet Mask|Тканевая маска для лица Vois

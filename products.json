@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T02:01:11+00:00",
+"updated": "2026-12-13T05:44:15+00:00",
 "products": [
 {
 "id": 15045810,
@@ -1778,9 +1778,9 @@
 {
 "id": 24332541,
 "brand": "Biodance",
-"name": "Biodance Bio Collagen Real Deep Mask",
-"name_ru": null,
-"dept": "body",
+"name": "Bio-Collagen Real Deep Mask",
+"name_ru": "Ночная коллагеновая маска Bio-Collagen Real Deep Mask",
+"dept": "face",
 "vol": "",
 "type": "mask",
 "need": "",
@@ -1791,9 +1791,9 @@
 {
 "id": 24332562,
 "brand": "Biodance",
-"name": "Biodance Hydro Cera Nol Real Deep Mask",
-"name_ru": null,
-"dept": "body",
+"name": "Hydro Cera-nol Real Deep Mask",
+"name_ru": "Увлажняющая маска с керамидами Hydro Cera-nol Real Deep Mask",
+"dept": "face",
 "vol": "",
 "type": "mask",
 "need": "",
@@ -4157,9 +4157,9 @@
 {
 "id": 26130222,
 "brand": "Vois",
-"name": "Vois тканевая маска",
-"name_ru": null,
-"dept": "body",
+"name": "Sheet Mask",
+"name_ru": "Тканевая маска для лица Vois",
+"dept": "face",
 "vol": "",
 "type": "mask",
 "need": "",
@@ -4170,9 +4170,9 @@
 {
 "id": 26130240,
 "brand": "Biodance",
-"name": "Biodance Radiant Reel Deep Mask",
-"name_ru": null,
-"dept": "body",
+"name": "Radiant Vita Niacinamide Real Deep Mask",
+"name_ru": "Маска для сияния с ниацинамидом Radiant Real Deep Mask",
+"dept": "face",
 "vol": "",
 "type": "mask",
 "need": "",
