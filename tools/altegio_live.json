@@ -61,7 +61,7 @@
 "barcode": "3474636976034",
 "brand": "L'Oréal Professionnel",
 "price": 90,
-"stock": 4,
+"stock": 3,
 "title": "LP SE BLONDIFIER MASQUE 250 ML V235"
 },
 "14010479": {
@@ -5389,7 +5389,7 @@
 "barcode": "8004608276944",
 "brand": "Davines",
 "price": 85,
-"stock": 2,
+"stock": 1,
 "title": "DEHC SOLU SALT SCRUB 250ML"
 },
 "22297077": {
@@ -8501,7 +8501,7 @@
 "barcode": "8004608250623",
 "brand": "Davines",
 "price": 60,
-"stock": 2,
+"stock": 1,
 "title": "MORE INSIDE STRONG HAIRSPRAY 100 MLMINISIZE"
 },
 "24868156": {
@@ -12427,5 +12427,5 @@
 "title": "Biodance Radiant Reel Deep Mask"
 }
 },
-"updated": "2026-12-13T02:01:11+00:00"
+"updated": "2026-12-13T15:53:46+00:00"
 }

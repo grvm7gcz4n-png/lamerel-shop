@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T05:44:15+00:00",
+"updated": "2026-12-13T15:53:46+00:00",
 "products": [
 {
 "id": 15045810,
@@ -7492,7 +7492,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 85,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608276944",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-70015SLC-SOLU-SEA-SALT-SCRUB-250ML-8004608302070-1.jpg?v=1777570255"
 },
@@ -8287,7 +8287,7 @@
 "type": "styling",
 "need": "hold",
 "price": 60,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608250623",
 "img": "https://davines.ru/upload/iblock/b5a/wv6xg36i4qhlduhqkhmz7b4ks3ak9rbc.jpg"
 },
@@ -14681,7 +14681,7 @@
 "type": "mask",
 "need": "blonde",
 "price": 90,
-"stock": 4,
+"stock": 3,
 "barcode": "3474636976034",
 "img": "photos/p/14010473.jpg"
 },
