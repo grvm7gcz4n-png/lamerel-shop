@@ -357,7 +357,7 @@
 "ka": "თმის შეჭრა, დაბანა და დავარცხნა",
 "en": "Haircut with washing and styling"
 },
-"pmin": 65,
+"pmin": 70,
 "pmax": 200,
 "dur": 0,
 "w": 50,
@@ -372,7 +372,7 @@
 "en": "Blowout (straight)"
 },
 "pmin": 40,
-"pmax": 120,
+"pmax": 100,
 "dur": 0,
 "w": 39,
 "p": 650
@@ -399,8 +399,8 @@
 "ka": "სტაილერით დახვევა",
 "en": "Styling with a hair styler"
 },
-"pmin": 50,
-"pmax": 120,
+"pmin": 60,
+"pmax": 200,
 "dur": 0,
 "w": 37,
 "p": 51
@@ -427,7 +427,7 @@
 "ka": "ჩოლკის შეჭრა",
 "en": "Bangs trim"
 },
-"pmin": 20,
+"pmin": 30,
 "pmax": 50,
 "dur": 0,
 "w": 35,
@@ -455,25 +455,11 @@
 "ka": "აფრო კულულები",
 "en": "Afro curls"
 },
-"pmin": 80,
-"pmax": 120,
+"pmin": 90,
+"pmax": 300,
 "dur": 0,
 "w": 33,
 "p": 0
-},
-{
-"id": 13485156,
-"cat": 13489348,
-"n": {
-"ru": "Детокс пилинг маска для кожи головы от Kerastase",
-"ka": "თავის კანის დეტოქს პილინგის ნიღაბი Kerastase",
-"en": "Detox scalp peeling mask Kerastase"
-},
-"pmin": 50,
-"pmax": 50,
-"dur": 0,
-"w": 32,
-"p": 11
 },
 {
 "id": 13092945,
@@ -484,7 +470,7 @@
 "en": "Philip Martin's Moisturizing and Restorative Hair Care"
 },
 "pmin": 150,
-"pmax": 400,
+"pmax": 300,
 "dur": 0,
 "w": 31,
 "p": 49
@@ -665,25 +651,11 @@
 "ka": "ნანოპლასტიკა",
 "en": "Nanoplasty"
 },
-"pmin": 300,
-"pmax": 900,
+"pmin": 350,
+"pmax": 700,
 "dur": 0,
 "w": 18,
 "p": 17
-},
-{
-"id": 13485216,
-"cat": 13489348,
-"n": {
-"ru": "Кератиновое выпрямление волос",
-"ka": "კერატინით თმის გასწორება",
-"en": "Keratin hair straightening"
-},
-"pmin": 250,
-"pmax": 800,
-"dur": 0,
-"w": 17,
-"p": 4
 },
 {
 "id": 13485224,
@@ -707,7 +679,7 @@
 "ka": "ძირების შეღებვა Londa",
 "en": "Root coloring Londa"
 },
-"pmin": 120,
+"pmin": 140,
 "pmax": 250,
 "dur": 0,
 "w": 15,
@@ -721,8 +693,8 @@
 "ka": "ძირების შეღებვა Wella, L'Oréal, Balmain",
 "en": "Root coloring Wella, L'Oréal, Balmain"
 },
-"pmin": 140,
-"pmax": 260,
+"pmin": 150,
+"pmax": 250,
 "dur": 0,
 "w": 14,
 "p": 92
@@ -735,7 +707,7 @@
 "ka": "ერთტონიანი თმის შეღებვა Farmavita",
 "en": "Single-tone hair coloring Farmavita"
 },
-"pmin": 100,
+"pmin": 150,
 "pmax": 500,
 "dur": 0,
 "w": 12,
@@ -749,8 +721,8 @@
 "ka": "ერთტონიანი თმის შეღებვა Londa",
 "en": "Single-tone hair coloring Londa"
 },
-"pmin": 120,
-"pmax": 200,
+"pmin": 180,
+"pmax": 300,
 "dur": 0,
 "w": 11,
 "p": 45
@@ -763,7 +735,7 @@
 "ka": "ერთტონიანი თმის შეღებვა Wella",
 "en": "L'Oréal"
 },
-"pmin": 150,
+"pmin": 200,
 "pmax": 500,
 "dur": 0,
 "w": 10,
@@ -889,8 +861,8 @@
 "ka": "თმის შეღებვა მომხმარებლის საღებავით",
 "en": "Hair coloring with the client’s own dye"
 },
-"pmin": 60,
-"pmax": 120,
+"pmin": 80,
+"pmax": 102,
 "dur": 0,
 "w": 1,
 "p": 82
@@ -903,7 +875,7 @@
 "ka": "შეჭრა მამ.",
 "en": "Men's Haircut"
 },
-"pmin": 40,
+"pmin": 50,
 "pmax": 100,
 "dur": 0,
 "w": 6,
@@ -917,8 +889,8 @@
 "ka": "შეჭრა + წვერი",
 "en": "Hair&Beard Cut"
 },
-"pmin": 60,
-"pmax": 60,
+"pmin": 70,
+"pmax": 70,
 "dur": 0,
 "w": 5,
 "p": 290
@@ -945,8 +917,8 @@
 "ka": "გადაპარსვა",
 "en": "Hair Shave"
 },
-"pmin": 30,
-"pmax": 30,
+"pmin": 40,
+"pmax": 40,
 "dur": 0,
 "w": 3,
 "p": 4
@@ -980,20 +952,6 @@
 "p": 14
 },
 {
-"id": 13479267,
-"cat": 10853988,
-"n": {
-"ru": "Камуфляж седины",
-"ka": "ჭაღარა თმის კამუფლაჟი",
-"en": "Gray hair camouflage"
-},
-"pmin": 60,
-"pmax": 100,
-"dur": 0,
-"w": 0,
-"p": 1
-},
-{
 "id": 13479277,
 "cat": 10853988,
 "n": {
@@ -1001,8 +959,8 @@
 "ka": "ცვილით დეპილაცია (წარბები, ცხვირი, ყურები, ლოყები)",
 "en": "Waxing (eyebrows, nose, ears, cheekbones)"
 },
-"pmin": 15,
-"pmax": 15,
+"pmin": 20,
+"pmax": 20,
 "dur": 0,
 "w": 0,
 "p": 12
@@ -1043,8 +1001,8 @@
 "ka": "ნესტოები",
 "en": "Nostrils"
 },
-"pmin": 15,
-"pmax": 15,
+"pmin": 20,
+"pmax": 20,
 "dur": 0,
 "w": 0,
 "p": 3
@@ -1073,6 +1031,20 @@
 },
 "pmin": 50,
 "pmax": 50,
+"dur": 0,
+"w": 0,
+"p": 0
+},
+{
+"id": 14050776,
+"cat": 10853988,
+"n": {
+"ru": "შეჭრა + წვერის კორექცია + ყურების და ცხვირის დეპილაცია",
+"ka": "შეჭრა + წვერის კორექცია + ყურების და ცხვირის დეპილაცია",
+"en": "შეჭრა + წვერის კორექცია + ყურების და ცხვირის დეპილაცია"
+},
+"pmin": 100,
+"pmax": 100,
 "dur": 0,
 "w": 0,
 "p": 0

@@ -485,7 +485,7 @@
 "barcode": "7290011905286",
 "brand": "GIGI",
 "price": 130,
-"stock": 1,
+"stock": 0,
 "title": "LOTUS BEAUTY გამწენდი ტონიკი 250მლ"
 },
 "14176869": {
@@ -2429,7 +2429,7 @@
 "barcode": "3474636397945",
 "brand": "Kérastase",
 "price": 145,
-"stock": 2,
+"stock": 1,
 "title": "KER RES BAIN FORCE ARCHI"
 },
 "21327942": {
@@ -8029,7 +8029,7 @@
 "barcode": "6961136589941",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 8,
+"stock": 7,
 "title": "Шампунь реконструирующий с маслом Арганы 318 мл"
 },
 "24447702": {
@@ -8045,7 +8045,7 @@
 "barcode": "6961136590008",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 8,
+"stock": 7,
 "title": "Кондиционер реконструирующий с маслом Арганы 318мл"
 },
 "24447722": {
@@ -9085,7 +9085,7 @@
 "barcode": "",
 "brand": "MOCHEQI",
 "price": 20,
-"stock": 8,
+"stock": 7,
 "title": "MOCHEQI FILLER"
 },
 "25355891": {
@@ -9597,7 +9597,7 @@
 "barcode": "8004608293422",
 "brand": "Davines",
 "price": 75,
-"stock": 2,
+"stock": 1,
 "title": "davines nounou shampoo nutriente  250ml"
 },
 "25873653": {
@@ -10201,14 +10201,6 @@
 "price": 210,
 "stock": 1,
 "title": "Body Lotion - Lotus and Frangipani Flower - Journey to Bali - 200ml / 6.8 Fl Oz"
-},
-"22247145": {
-"article": "",
-"barcode": "3700448602008",
-"category_id": 912953,
-"price": 180,
-"stock": 1,
-"title": "Silk Protein Scrub"
 },
 "22272630": {
 "article": "",
@@ -11394,14 +11386,6 @@
 "stock": 1,
 "title": "D'Alba aromatic spray serum"
 },
-"25137023": {
-"article": "",
-"barcode": "",
-"category_id": 594251,
-"price": 35,
-"stock": 1,
-"title": "Balmain крабик-заколка большая თმის სამაგრი ზაკოლკა"
-},
 "25137027": {
 "article": "",
 "barcode": "",
@@ -12170,14 +12154,6 @@
 "stock": 1,
 "title": "Wella ocean spritz salt spray"
 },
-"26046405": {
-"article": "",
-"barcode": "716170303048",
-"category_id": 594251,
-"price": 150,
-"stock": 1,
-"title": "Bobbi Brown vitamin enriched fase base+ 15ml"
-},
 "26046416": {
 "article": "",
 "barcode": "716170025001",
@@ -12185,14 +12161,6 @@
 "price": 230,
 "stock": 1,
 "title": "Bobbi Brown extra fase oil 30ml"
-},
-"26054718": {
-"article": "",
-"barcode": "3614273913799",
-"category_id": 594251,
-"price": 160,
-"stock": 1,
-"title": "Yves Saint Lauren maskara 8ml (2 brun desinhibe)"
 },
 "26054722": {
 "article": "",
@@ -12241,14 +12209,6 @@
 "price": 55,
 "stock": 1,
 "title": "osis session extra strong 300ml"
-},
-"26082684": {
-"article": "",
-"barcode": "4660222454843",
-"category_id": 594251,
-"price": 55,
-"stock": 1,
-"title": "PUSY tint sugar plum"
 },
 "26082689": {
 "article": "",
@@ -12329,22 +12289,6 @@
 "price": 140,
 "stock": 1,
 "title": "Patrick Ta Creme & Powder Blush Duo She Goes To The Gym Mini"
-},
-"26098979": {
-"article": "",
-"barcode": "843628150579",
-"category_id": 1103847,
-"price": 190,
-"stock": 1,
-"title": "Patrick Ta Major Dimension Eye Shadow Duo Always On Your Mind 4g"
-},
-"26098980": {
-"article": "",
-"barcode": "843628140532",
-"category_id": 1103847,
-"price": 190,
-"stock": 1,
-"title": "Patrick Ta Major Glow Creme & Powder Highlighter Duo Sugar"
 },
 "26099262": {
 "article": "",
@@ -12427,5 +12371,5 @@
 "title": "Biodance Radiant Reel Deep Mask"
 }
 },
-"updated": "2026-12-15T00:21:52+00:00"
+"updated": "2026-12-15T19:42:03+00:00"
 }

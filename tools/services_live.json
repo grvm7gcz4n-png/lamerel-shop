@@ -212,7 +212,7 @@
 "duration": 0,
 "id": 13484922,
 "price_max": 200,
-"price_min": 65,
+"price_min": 70,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
 "weight": 50
 },
@@ -220,7 +220,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13484932,
-"price_max": 120,
+"price_max": 100,
 "price_min": 40,
 "title": "დავარცხნა ბრაშინგით / Blowout (straight) / Укладка на брашинг",
 "weight": 39
@@ -238,8 +238,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13484943,
-"price_max": 120,
-"price_min": 50,
+"price_max": 200,
+"price_min": 60,
 "title": "სტაილერით დახვევა/ styling with a hair styler / Укладка на стайлер",
 "weight": 37
 },
@@ -257,7 +257,7 @@
 "duration": 0,
 "id": 13484923,
 "price_max": 50,
-"price_min": 20,
+"price_min": 30,
 "title": "ჩოლკის შეჭრა / Стрижка челки / Bangs trim",
 "weight": 35
 },
@@ -274,25 +274,16 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13484988,
-"price_max": 120,
-"price_min": 80,
+"price_max": 300,
+"price_min": 90,
 "title": "აფრო კულულები / afro curls / Афро кудри",
 "weight": 33
 },
 {
 "category_id": 13489348,
 "duration": 0,
-"id": 13485156,
-"price_max": 50,
-"price_min": 50,
-"title": "თავის კანის დეტოქს პილინგის ნიღაბი Kerastase /Detox scalp peeling mask Kerastase / Детокс пилинг маска для кожи головы от Kerastase",
-"weight": 32
-},
-{
-"category_id": 13489348,
-"duration": 0,
 "id": 13092945,
-"price_max": 400,
+"price_max": 300,
 "price_min": 150,
 "title": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's / Увлажняющий и восстанавливающий уход для волос Philip Martin's / Philip Martin's Moisturizing and Restorative Hair Care",
 "weight": 31
@@ -409,19 +400,10 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485208,
-"price_max": 900,
-"price_min": 300,
+"price_max": 700,
+"price_min": 350,
 "title": "ნანოპლასტიკა / Nanoplasty / Нанопластика",
 "weight": 18
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485216,
-"price_max": 800,
-"price_min": 250,
-"title": "კერატინით თმის გასწორება / Keratin hair straightening / Кератиновое выпрямление волос/",
-"weight": 17
 },
 {
 "category_id": 13489348,
@@ -437,7 +419,7 @@
 "duration": 0,
 "id": 13485257,
 "price_max": 250,
-"price_min": 120,
+"price_min": 140,
 "title": "ძირების შეღებვა Londa / Окрашивание корней Londa / Root coloring Londa",
 "weight": 15
 },
@@ -445,8 +427,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485232,
-"price_max": 260,
-"price_min": 140,
+"price_max": 250,
+"price_min": 150,
 "title": "ძირების შეღებვა Wella, L'Oréal, Balmain / Окрашивание корней Wella, L'Oréal, Balmain / Root coloring Wella, L'Oréal, Balmain",
 "weight": 14
 },
@@ -455,7 +437,7 @@
 "duration": 0,
 "id": 13485278,
 "price_max": 500,
-"price_min": 100,
+"price_min": 150,
 "title": "ერთტონიანი თმის შეღებვა Farmavita / Single-tone hair coloring Farmavita / Окрашивание в один тон Farmavita",
 "weight": 12
 },
@@ -463,8 +445,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485277,
-"price_max": 200,
-"price_min": 120,
+"price_max": 300,
+"price_min": 180,
 "title": "ერთტონიანი თმის შეღებვა Londa / Single-tone hair coloring Londa / Окрашивание в один тон Londa",
 "weight": 11
 },
@@ -473,7 +455,7 @@
 "duration": 0,
 "id": 13485274,
 "price_max": 500,
-"price_min": 150,
+"price_min": 200,
 "title": "ერთტონიანი თმის შეღებვა Wella / L'Oréal / Single-tone hair coloring Wella / L'Oréal / Окрашивание в один тон Wella / L'Oréal",
 "weight": 10
 },
@@ -553,8 +535,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13505607,
-"price_max": 120,
-"price_min": 60,
+"price_max": 102,
+"price_min": 80,
 "title": "თმის შეღებვა მომხმარებლის საღებავით / Окрашивание красителем клиента / Hair coloring with the client’s own dye",
 "weight": 1
 },
@@ -563,7 +545,7 @@
 "duration": 0,
 "id": 13009928,
 "price_max": 100,
-"price_min": 40,
+"price_min": 50,
 "title": "შეჭრა მამ. / Мусжкая стрижка / Men's Haircut",
 "weight": 6
 },
@@ -571,8 +553,8 @@
 "category_id": 10853988,
 "duration": 0,
 "id": 13009927,
-"price_max": 60,
-"price_min": 60,
+"price_max": 70,
+"price_min": 70,
 "title": "შეჭრა + წვერი / Стрижка + коррекция бороды / Hair&Beard Cut",
 "weight": 5
 },
@@ -589,8 +571,8 @@
 "category_id": 10853988,
 "duration": 0,
 "id": 13009926,
-"price_max": 30,
-"price_min": 30,
+"price_max": 40,
+"price_min": 40,
 "title": "გადაპარსვა / Стрижка под ноль / Hair Shave",
 "weight": 3
 },
@@ -615,18 +597,9 @@
 {
 "category_id": 10853988,
 "duration": 0,
-"id": 13479267,
-"price_max": 100,
-"price_min": 60,
-"title": "ჭაღარა თმის კამუფლაჟი / Камуфляж седины / Gray hair camouflage",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
 "id": 13479277,
-"price_max": 15,
-"price_min": 15,
+"price_max": 20,
+"price_min": 20,
 "title": "ცვილით დეპილაცია (წარბები, ცხვირი, ყურები, ლოყები) / Восковая депиляция (брови, нос, уши, скулы) / Waxing (eyebrows, nose, ears, cheekbones)",
 "weight": 0
 },
@@ -652,8 +625,8 @@
 "category_id": 10853988,
 "duration": 0,
 "id": 13479289,
-"price_max": 15,
-"price_min": 15,
+"price_max": 20,
+"price_min": 20,
 "title": "ნესტოები / Ноздри / Nostrils",
 "weight": 0
 },
@@ -673,6 +646,15 @@
 "price_max": 50,
 "price_min": 50,
 "title": "სახის სრული დეპილაცია ცვილით / Восковая депиляция всего лица / Full face waxing",
+"weight": 0
+},
+{
+"category_id": 10853988,
+"duration": 0,
+"id": 14050776,
+"price_max": 100,
+"price_min": 100,
+"title": "შეჭრა + წვერის კორექცია + ყურების და ცხვირის დეპილაცია",
 "weight": 0
 },
 {

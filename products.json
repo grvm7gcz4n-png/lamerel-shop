@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T15:53:46+00:00",
+"updated": "2026-12-15T19:42:04+00:00",
 "products": [
 {
 "id": 15045810,
@@ -549,19 +549,6 @@
 "price": 210,
 "stock": 1,
 "barcode": "3700448601209"
-},
-{
-"id": 22247145,
-"brand": "La Sultane de Saba",
-"name": "Silk Protein Body Scrub",
-"name_ru": "Скраб для тела с протеинами шёлка",
-"dept": "body",
-"vol": "",
-"type": "peel",
-"need": "",
-"price": 180,
-"stock": 1,
-"barcode": "3700448602008"
 },
 {
 "id": 22272630,
@@ -2484,18 +2471,6 @@
 "barcode": "8809563067770"
 },
 {
-"id": 25137023,
-"brand": "Balmain",
-"name": "Large Claw Clip",
-"name_ru": "Заколка-краб большая",
-"dept": "acc",
-"vol": "",
-"type": "accessory",
-"need": "",
-"price": 35,
-"stock": 1
-},
-{
 "id": 25137027,
 "brand": "Balmain",
 "name": "Medium Claw Clip",
@@ -3765,19 +3740,6 @@
 "barcode": "4064666898957"
 },
 {
-"id": 26046405,
-"brand": "Bobbi Brown",
-"name": "Vitamin Enriched Face Base 15 ml",
-"name_ru": "Крем-основа под макияж Vitamin Enriched Face Base",
-"dept": "face",
-"vol": "15 ml",
-"type": "cream",
-"need": "",
-"price": 150,
-"stock": 1,
-"barcode": "716170303048"
-},
-{
 "id": 26046416,
 "brand": "Bobbi Brown",
 "name": "Extra Face Oil 30 ml",
@@ -3789,19 +3751,6 @@
 "price": 230,
 "stock": 1,
 "barcode": "716170025001"
-},
-{
-"id": 26054718,
-"brand": "Yves Saint Laurent",
-"name": "Mascara 8 ml, 2 Brun Désinhibé",
-"name_ru": "Тушь для ресниц, 2 Brun Désinhibé",
-"dept": "makeup",
-"vol": "8 ml",
-"type": "makeup",
-"need": "",
-"price": 160,
-"stock": 1,
-"barcode": "3614273913799"
 },
 {
 "id": 26054722,
@@ -3880,19 +3829,6 @@
 "price": 55,
 "stock": 1,
 "barcode": "4045787999365"
-},
-{
-"id": 26082684,
-"brand": "PUSY",
-"name": "Lip Tint Sugar Plum",
-"name_ru": "Тинт для губ Sugar Plum",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 55,
-"stock": 1,
-"barcode": "4660222454843"
 },
 {
 "id": 26082689,
@@ -4023,32 +3959,6 @@
 "price": 140,
 "stock": 1,
 "barcode": "843628140617"
-},
-{
-"id": 26098979,
-"brand": "Patrick Ta",
-"name": "Major Dimension Eyeshadow Duo — Always on Your Mind",
-"name_ru": "Дуо теней Major Dimension Always on Your Mind",
-"dept": "makeup",
-"vol": "4 g",
-"type": "makeup",
-"need": "",
-"price": 190,
-"stock": 1,
-"barcode": "843628150579"
-},
-{
-"id": 26098980,
-"brand": "Patrick Ta",
-"name": "Major Glow Crème & Powder Highlighter Duo — Sugar",
-"name_ru": "Дуо хайлайтеров (крем + пудра) Major Glow Sugar",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 190,
-"stock": 1,
-"barcode": "843628140532"
 },
 {
 "id": 26099262,
@@ -4206,19 +4116,6 @@
 "stock": 1,
 "barcode": "7290003568215",
 "img": "photos/p/14176859.jpg"
-},
-{
-"id": 14176867,
-"brand": "GIGI",
-"name": "Lotus Beauty Cleansing Toner",
-"name_ru": "Очищающий тоник Lotus Beauty",
-"dept": "face",
-"vol": "250 ml",
-"type": "toner",
-"need": "",
-"price": 130,
-"stock": 1,
-"barcode": "7290011905286"
 },
 {
 "id": 14176869,
@@ -6204,7 +6101,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 55,
-"stock": 8,
+"stock": 7,
 "barcode": "6961136589941",
 "img": "https://mocheqi.ru/assets/images/1m8a5482-1.webp",
 "best": 25
@@ -6246,7 +6143,7 @@
 "type": "conditioner",
 "need": "repair",
 "price": 55,
-"stock": 8,
+"stock": 7,
 "barcode": "6961136590008",
 "img": "https://mocheqi.ru/assets/images/1m8a5857-1.webp",
 "best": 24
@@ -6499,7 +6396,7 @@
 "type": "ampoule",
 "need": "repair",
 "price": 20,
-"stock": 8
+"stock": 7
 },
 {
 "id": 25798358,
@@ -6983,7 +6880,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 75,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608293422",
 "alt_ids": [
 21762572
@@ -10884,7 +10781,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 145,
-"stock": 2,
+"stock": 1,
 "barcode": "3474636397945",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/639/7945/front_en.3.400.jpg"
 },
