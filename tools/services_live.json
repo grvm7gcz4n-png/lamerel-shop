@@ -214,43 +214,7 @@
 "price_max": 200,
 "price_min": 70,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
-"weight": 50
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13484932,
-"price_max": 100,
-"price_min": 40,
-"title": "დავარცხნა ბრაშინგით / Blowout (straight) / Укладка на брашинг",
-"weight": 39
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13477938,
-"price_max": 150,
-"price_min": 50,
-"title": "დახვევა ბრაშინგით / Кудри на брашинг / Curls with brushing",
-"weight": 38
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13484943,
-"price_max": 200,
-"price_min": 60,
-"title": "სტაილერით დახვევა/ styling with a hair styler / Укладка на стайлер",
-"weight": 37
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13484957,
-"price_max": 150,
-"price_min": 60,
-"title": "ვარცხნილობა / Evening styling / Прическа",
-"weight": 36
+"weight": 44
 },
 {
 "category_id": 13489348,
@@ -259,79 +223,88 @@
 "price_max": 50,
 "price_min": 30,
 "title": "ჩოლკის შეჭრა / Стрижка челки / Bangs trim",
+"weight": 43
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484932,
+"price_max": 100,
+"price_min": 40,
+"title": "დავარცხნა ბრაშინგით / Blowout (straight) / Укладка на брашинг",
+"weight": 42
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13477938,
+"price_max": 150,
+"price_min": 50,
+"title": "დახვევა ბრაშინგით / Кудри на брашинг / Curls with brushing",
+"weight": 41
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484943,
+"price_max": 150,
+"price_min": 65,
+"title": "სტაილერით დახვევა/ styling with a hair styler / Укладка на стайлер",
+"weight": 40
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484957,
+"price_max": 250,
+"price_min": 70,
+"title": "ვარცხნილობა / Evening styling / Прическа",
+"weight": 39
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 14052956,
+"price_max": 250,
+"price_min": 120,
+"title": "ძირების შეღებვა / Окрашивание корней / Root coloring",
+"weight": 38
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 14052957,
+"price_max": 350,
+"price_min": 150,
+"title": "ერთტონიანი თმის შეღებვა / Однотонное окрашивание / Single-tone hair coloring",
+"weight": 37
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 14052960,
+"price_max": 360,
+"price_min": 120,
+"title": "ტონირება, ფერის განახლება / Тонирование, обновление цвета / Toning, color refresh",
+"weight": 36
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 14052958,
+"price_max": 480,
+"price_min": 180,
+"title": "ტონირება ფერის გადანაწილებით / Тонирование с растяжкой цвета / Toning with color melt",
 "weight": 35
 },
 {
 "category_id": 13489348,
 "duration": 0,
-"id": 13484993,
-"price_max": 150,
-"price_min": 30,
-"title": "თმის წნვა / braiding / Плетение",
+"id": 14052959,
+"price_max": 600,
+"price_min": 300,
+"title": "ძირების გაღიავება + ტონირება / Обесцвечивание корней + тонирование / Root bleaching + toning",
 "weight": 34
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13484988,
-"price_max": 300,
-"price_min": 90,
-"title": "აფრო კულულები / afro curls / Афро кудри",
-"weight": 33
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13092945,
-"price_max": 300,
-"price_min": 150,
-"title": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's / Увлажняющий и восстанавливающий уход для волос Philip Martin's / Philip Martin's Moisturizing and Restorative Hair Care",
-"weight": 31
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13494499,
-"price_max": 250,
-"price_min": 130,
-"title": "Brae სამსაფეხურიანი თმის აღდგენის მოვლა /Brae трехступенчатый уход для восстановления волос / Brae three-step hair repair treatment",
-"weight": 30
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485160,
-"price_max": 50,
-"price_min": 50,
-"title": "Mocheqi მოვლა / Mocheqi hair treatment / Уход Mocheqi",
-"weight": 29
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485194,
-"price_max": 250,
-"price_min": 150,
-"title": "თმის აღდგენა K18 / Hair restoration K18 / Восстановление волос K18",
-"weight": 28
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485075,
-"price_max": 50,
-"price_min": 50,
-"title": "თმის ღრმა მკვებავი მოვლა Kerastase Nutritive / Deep nourishing hair treatment Kerastase Nutritive / Уход для глубокого питания волос Kerastase Nutritive",
-"weight": 27
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485179,
-"price_max": 250,
-"price_min": 150,
-"title": "Kerastase Fusio-Dose ამპულური მოვლა / Kerastase Fusio-Dose ampoule treatment / Ампульный уход Kerastase Fusio Dose",
-"weight": 26
 },
 {
 "category_id": 13489348,
@@ -340,52 +313,7 @@
 "price_max": 600,
 "price_min": 250,
 "title": "ბიოდახვევა / Биозавивка волос / Bio-curling of hair",
-"weight": 25
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485197,
-"price_max": 300,
-"price_min": 130,
-"title": "ცივი თმის აღდგენა FELPS / Cold hair restoration FELPS / холодное восстановление FELPS /",
-"weight": 24
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485055,
-"price_max": 50,
-"price_min": 50,
-"title": "აღმდგენი ფლუიდი და ნიღაბი ბზინვარებისა და შეღებილი თმის გასაძლიერებლად Kerastase Chroma / Восстанавливающий флюид и маска для придания блеска и укрепления окрашенных волос Kerastase Chroma / Restorative fluid and mask for shine and strengthening of color-treated hair Kerastase Chroma",
-"weight": 23
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485030,
-"price_max": 250,
-"price_min": 150,
-"title": "ამპულური მოვლა თმის ტიპის მიხედვით BRAE / Ampoule hair treatment by hair type BRAE / Ампульный уход по типу волос BRAE",
-"weight": 22
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13495816,
-"price_max": 500,
-"price_min": 350,
-"title": "პრემიალური იაპონური თმის მოვლა Le Lumiss/Премиальный японский уход за волосами Le Lumiss/Premium Japanese hair care Le Lumiss",
-"weight": 21
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485139,
-"price_max": 40,
-"price_min": 40,
-"title": "შეღებილი თმის მოვლა L'Oréal-ისგან / Hair care for color-treated hair by L'Oréal / Уход для окрашенных волос от L'Oréal",
-"weight": 20
+"weight": 33
 },
 {
 "category_id": 13489348,
@@ -394,7 +322,7 @@
 "price_max": 250,
 "price_min": 160,
 "title": "თმის ბოტოქსი / Ботокс для волос / Hair Botox",
-"weight": 19
+"weight": 32
 },
 {
 "category_id": 13489348,
@@ -403,97 +331,115 @@
 "price_max": 700,
 "price_min": 350,
 "title": "ნანოპლასტიკა / Nanoplasty / Нанопластика",
+"weight": 31
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13092945,
+"price_max": 300,
+"price_min": 150,
+"title": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's / Увлажняющий и восстанавливающий уход для волос Philip Martin's / Philip Martin's Moisturizing and Restorative Hair Care",
+"weight": 30
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485179,
+"price_max": 250,
+"price_min": 150,
+"title": "Kerastase Fusio-Dose ამპულური მოვლა / Kerastase Fusio-Dose ampoule treatment / Ампульный уход Kerastase Fusio Dose",
+"weight": 29
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485197,
+"price_max": 300,
+"price_min": 150,
+"title": "ცივი თმის აღდგენა FELPS / Cold hair restoration FELPS / холодное восстановление FELPS /",
+"weight": 28
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13494499,
+"price_max": 320,
+"price_min": 200,
+"title": "Brae სამსაფეხურიანი თმის აღდგენის მოვლა /Brae трехступенчатый уход для восстановления волос / Brae three-step hair repair treatment",
+"weight": 27
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484993,
+"price_max": 150,
+"price_min": 30,
+"title": "თმის წნვა / braiding / Плетение",
+"weight": 26
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13484988,
+"price_max": 300,
+"price_min": 90,
+"title": "აფრო კულულები / afro curls / Афро кудри",
+"weight": 25
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485160,
+"price_max": 50,
+"price_min": 50,
+"title": "Mocheqi მოვლა / Mocheqi hair treatment / Уход Mocheqi",
+"weight": 23
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485075,
+"price_max": 50,
+"price_min": 50,
+"title": "თმის ღრმა მკვებავი მოვლა Kerastase Nutritive / Deep nourishing hair treatment Kerastase Nutritive / Уход для глубокого питания волос Kerastase Nutritive",
+"weight": 21
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485055,
+"price_max": 50,
+"price_min": 50,
+"title": "აღმდგენი ფლუიდი და ნიღაბი ბზინვარებისა და შეღებილი თმის გასაძლიერებლად Kerastase Chroma / Восстанавливающий флюид и маска для придания блеска и укрепления окрашенных волос Kerastase Chroma / Restorative fluid and mask for shine and strengthening of color-treated hair Kerastase Chroma",
+"weight": 20
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13485030,
+"price_max": 250,
+"price_min": 150,
+"title": "ამპულური მოვლა თმის ტიპის მიხედვით BRAE / Ampoule hair treatment by hair type BRAE / Ампульный уход по типу волос BRAE",
+"weight": 19
+},
+{
+"category_id": 13489348,
+"duration": 0,
+"id": 13495816,
+"price_max": 500,
+"price_min": 350,
+"title": "პრემიალური იაპონური თმის მოვლა Le Lumiss/Премиальный японский уход за волосами Le Lumiss/Premium Japanese hair care Le Lumiss",
 "weight": 18
 },
 {
 "category_id": 13489348,
 "duration": 0,
-"id": 13485224,
-"price_max": 200,
-"price_min": 100,
-"title": "ძირების შეღებვა Farmavita / Окрашивание корней Farmavita / Root coloring Farmavita",
-"weight": 16
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485257,
-"price_max": 250,
-"price_min": 140,
-"title": "ძირების შეღებვა Londa / Окрашивание корней Londa / Root coloring Londa",
-"weight": 15
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485232,
-"price_max": 250,
-"price_min": 150,
-"title": "ძირების შეღებვა Wella, L'Oréal, Balmain / Окрашивание корней Wella, L'Oréal, Balmain / Root coloring Wella, L'Oréal, Balmain",
-"weight": 14
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485278,
-"price_max": 500,
-"price_min": 150,
-"title": "ერთტონიანი თმის შეღებვა Farmavita / Single-tone hair coloring Farmavita / Окрашивание в один тон Farmavita",
-"weight": 12
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485277,
-"price_max": 300,
-"price_min": 180,
-"title": "ერთტონიანი თმის შეღებვა Londa / Single-tone hair coloring Londa / Окрашивание в один тон Londa",
-"weight": 11
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485274,
-"price_max": 500,
-"price_min": 200,
-"title": "ერთტონიანი თმის შეღებვა Wella / L'Oréal / Single-tone hair coloring Wella / L'Oréal / Окрашивание в один тон Wella / L'Oréal",
-"weight": 10
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485288,
-"price_max": 350,
-"price_min": 120,
-"title": "ტონირება ფერის გადანაწილებით Londa / Toning with color melt Londa / Тонирование с растяжкой цвета Londa",
-"weight": 9
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485296,
-"price_max": 350,
-"price_min": 150,
-"title": "ტონირება ფერის გადანაწილებით Wella / L'Oréal / Toning with color melt Wella / L'Oréal / Тонирование с растяжкой цвета Wella / L'Oréal",
-"weight": 8
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485268,
-"price_max": 500,
-"price_min": 300,
-"title": "ძირების გაღიავება Londa / Root bleaching and toning Londa / Обесцвечивание корней и тонирование Londa",
-"weight": 7
-},
-{
-"category_id": 13489348,
-"duration": 0,
-"id": 13485264,
-"price_max": 600,
-"price_min": 220,
-"title": "ფესვების გაუფერულება და ტონირება Wella / L'Oréal / Root bleaching and toning Wella / L'Oréal / Обесцвечивание корней и тонирование Wella / L'Oréal",
-"weight": 6
+"id": 13485139,
+"price_max": 40,
+"price_min": 40,
+"title": "შეღებილი თმის მოვლა L'Oréal-ისგან / Hair care for color-treated hair by L'Oréal / Уход для окрашенных волос от L'Oréal",
+"weight": 17
 },
 {
 "category_id": 13489348,
@@ -601,15 +547,6 @@
 "price_max": 20,
 "price_min": 20,
 "title": "ცვილით დეპილაცია (წარბები, ცხვირი, ყურები, ლოყები) / Восковая депиляция (брови, нос, уши, скулы) / Waxing (eyebrows, nose, ears, cheekbones)",
-"weight": 0
-},
-{
-"category_id": 10853988,
-"duration": 0,
-"id": 13479282,
-"price_max": 25,
-"price_min": 25,
-"title": "ბაკენბარდები / Бакенбарды / Sideburns",
 "weight": 0
 },
 {
@@ -778,8 +715,8 @@
 "category_id": 7239103,
 "duration": 0,
 "id": 10854121,
-"price_max": 15,
-"price_min": 15,
+"price_max": 20,
+"price_min": 20,
 "title": "გელ ლაქის მოშორება / Снятие покрытия гель лак / Removal of gel polish",
 "weight": 7
 },
@@ -824,7 +761,7 @@
 "duration": 0,
 "id": 10854124,
 "price_max": 25,
-"price_min": 20,
+"price_min": 25,
 "title": "დაგრძელებული ფრჩხილების მოშორება / Removal of Extented Nails",
 "weight": 1
 },

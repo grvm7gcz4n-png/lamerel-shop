@@ -1,6 +1,46 @@
 {
-"updated": "2026-12-15T19:42:04+00:00",
+"updated": "2026-12-16T19:18:58+00:00",
 "products": [
+{
+"id": 14082507,
+"brand": "Wella",
+"name": "Wella Oil Reflections ზეთი",
+"name_ru": null,
+"dept": "body",
+"vol": "100 ml",
+"type": "oil",
+"need": "",
+"price": 110,
+"stock": 1,
+"barcode": "4064666219561"
+},
+{
+"id": 14082508,
+"brand": "Wella",
+"name": "Wella Oil Reflections კონდიციონერი",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "conditioner",
+"need": "",
+"price": 95,
+"stock": 1,
+"barcode": "4064666043722"
+},
+{
+"id": 14082527,
+"brand": "Wella Professionals",
+"name": "EIMI Thermal Protection Spray",
+"name_ru": "Термозащитный спрей EIMI",
+"dept": "hair",
+"vol": "",
+"type": "styling",
+"need": "",
+"price": 80,
+"stock": 4,
+"barcode": "8005610587530",
+"img": "https://images.openbeautyfacts.org/images/products/800/561/058/7530/front_en.3.400.jpg"
+},
 {
 "id": 15045810,
 "brand": "Moroccanoil",
@@ -2174,6 +2214,19 @@
 "img": "photos/p/24953531.jpg"
 },
 {
+"id": 24970378,
+"brand": "Wella",
+"name": "Wella Oil Reflections Shampoo",
+"name_ru": null,
+"dept": "body",
+"vol": "250 ml",
+"type": "shampoo",
+"need": "",
+"price": 85,
+"stock": 1,
+"barcode": "4064666583259"
+},
+{
 "id": 24970379,
 "brand": "Charlotte Tilbury",
 "name": "Lip Kit",
@@ -2185,6 +2238,19 @@
 "price": 130,
 "stock": 1,
 "barcode": "5056446641067"
+},
+{
+"id": 25019215,
+"brand": "Wella",
+"name": "Wella Oil Reflections Light",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "oil",
+"need": "",
+"price": 110,
+"stock": 1,
+"barcode": "4064666041476"
 },
 {
 "id": 25107753,
@@ -3922,19 +3988,6 @@
 "barcode": "810050388719"
 },
 {
-"id": 26098974,
-"brand": "Charlotte Tilbury",
-"name": "Big Lip Plumpgasm Mini Trio (3 × 2 ml)",
-"name_ru": "Набор мини-блесков для объёма губ Big Lip Plumpgasm (3 × 2 мл)",
-"dept": "makeup",
-"vol": "2 ml",
-"type": "makeup",
-"need": "",
-"price": 230,
-"stock": 1,
-"barcode": "5056446660730"
-},
-{
 "id": 26098976,
 "brand": "Charlotte Tilbury",
 "name": "Hollywood Flawless Filter 2 Fair (5.5 ml)",
@@ -4089,6 +4142,19 @@
 "price": 20,
 "stock": 1,
 "barcode": "8809937361459"
+},
+{
+"id": 26141080,
+"brand": "Wella",
+"name": "Wella Fusion Conditioner",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "conditioner",
+"need": "",
+"price": 95,
+"stock": 1,
+"barcode": "4064666315713"
 },
 {
 "id": 14176858,

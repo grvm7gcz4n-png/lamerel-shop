@@ -360,8 +360,22 @@
 "pmin": 70,
 "pmax": 200,
 "dur": 0,
-"w": 50,
+"w": 44,
 "p": 699
+},
+{
+"id": 13484923,
+"cat": 13489348,
+"n": {
+"ru": "Стрижка челки",
+"ka": "ჩოლკის შეჭრა",
+"en": "Bangs trim"
+},
+"pmin": 30,
+"pmax": 50,
+"dur": 0,
+"w": 43,
+"p": 53
 },
 {
 "id": 13484932,
@@ -374,7 +388,7 @@
 "pmin": 40,
 "pmax": 100,
 "dur": 0,
-"w": 39,
+"w": 42,
 "p": 650
 },
 {
@@ -388,7 +402,7 @@
 "pmin": 50,
 "pmax": 150,
 "dur": 0,
-"w": 38,
+"w": 41,
 "p": 16
 },
 {
@@ -399,10 +413,10 @@
 "ka": "სტაილერით დახვევა",
 "en": "Styling with a hair styler"
 },
-"pmin": 60,
-"pmax": 200,
+"pmin": 65,
+"pmax": 150,
 "dur": 0,
-"w": 37,
+"w": 40,
 "p": 51
 },
 {
@@ -413,137 +427,81 @@
 "ka": "ვარცხნილობა",
 "en": "Evening styling"
 },
-"pmin": 60,
-"pmax": 150,
+"pmin": 70,
+"pmax": 250,
 "dur": 0,
-"w": 36,
+"w": 39,
 "p": 52
 },
 {
-"id": 13484923,
+"id": 14052956,
 "cat": 13489348,
 "n": {
-"ru": "Стрижка челки",
-"ka": "ჩოლკის შეჭრა",
-"en": "Bangs trim"
+"ru": "Окрашивание корней",
+"ka": "ძირების შეღებვა",
+"en": "Root coloring"
 },
-"pmin": 30,
-"pmax": 50,
+"pmin": 120,
+"pmax": 250,
+"dur": 0,
+"w": 38,
+"p": 0
+},
+{
+"id": 14052957,
+"cat": 13489348,
+"n": {
+"ru": "Однотонное окрашивание",
+"ka": "ერთტონიანი თმის შეღებვა",
+"en": "Single-tone hair coloring"
+},
+"pmin": 150,
+"pmax": 350,
+"dur": 0,
+"w": 37,
+"p": 0
+},
+{
+"id": 14052960,
+"cat": 13489348,
+"n": {
+"ru": "Тонирование, обновление цвета",
+"ka": "ტონირება, ფერის განახლება",
+"en": "Toning, color refresh"
+},
+"pmin": 120,
+"pmax": 360,
+"dur": 0,
+"w": 36,
+"p": 0
+},
+{
+"id": 14052958,
+"cat": 13489348,
+"n": {
+"ru": "Тонирование с растяжкой цвета",
+"ka": "ტონირება ფერის გადანაწილებით",
+"en": "Toning with color melt"
+},
+"pmin": 180,
+"pmax": 480,
 "dur": 0,
 "w": 35,
-"p": 53
+"p": 0
 },
 {
-"id": 13484993,
+"id": 14052959,
 "cat": 13489348,
 "n": {
-"ru": "Плетение",
-"ka": "თმის წნვა",
-"en": "Braiding"
+"ru": "Обесцвечивание корней + тонирование",
+"ka": "ძირების გაღიავება + ტონირება",
+"en": "Root bleaching + toning"
 },
-"pmin": 30,
-"pmax": 150,
+"pmin": 300,
+"pmax": 600,
 "dur": 0,
 "w": 34,
-"p": 1
-},
-{
-"id": 13484988,
-"cat": 13489348,
-"n": {
-"ru": "Афро кудри",
-"ka": "აფრო კულულები",
-"en": "Afro curls"
-},
-"pmin": 90,
-"pmax": 300,
-"dur": 0,
-"w": 33,
 "p": 0
-},
-{
-"id": 13092945,
-"cat": 13489348,
-"n": {
-"ru": "Увлажняющий и восстанавливающий уход для волос Philip Martin's",
-"ka": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's",
-"en": "Philip Martin's Moisturizing and Restorative Hair Care"
-},
-"pmin": 150,
-"pmax": 300,
-"dur": 0,
-"w": 31,
-"p": 49
-},
-{
-"id": 13494499,
-"cat": 13489348,
-"n": {
-"ru": "Brae трехступенчатый уход для восстановления волос",
-"ka": "Brae სამსაფეხურიანი თმის აღდგენის მოვლა",
-"en": "Brae three-step hair repair treatment"
-},
-"pmin": 130,
-"pmax": 250,
-"dur": 0,
-"w": 30,
-"p": 3
-},
-{
-"id": 13485160,
-"cat": 13489348,
-"n": {
-"ru": "Уход Mocheqi",
-"ka": "Mocheqi მოვლა",
-"en": "Mocheqi hair treatment"
-},
-"pmin": 50,
-"pmax": 50,
-"dur": 0,
-"w": 29,
-"p": 8
-},
-{
-"id": 13485194,
-"cat": 13489348,
-"n": {
-"ru": "Восстановление волос K18",
-"ka": "თმის აღდგენა K18",
-"en": "Hair restoration K18"
-},
-"pmin": 150,
-"pmax": 250,
-"dur": 0,
-"w": 28,
-"p": 0
-},
-{
-"id": 13485075,
-"cat": 13489348,
-"n": {
-"ru": "Уход для глубокого питания волос Kerastase Nutritive",
-"ka": "თმის ღრმა მკვებავი მოვლა Kerastase Nutritive",
-"en": "Deep nourishing hair treatment Kerastase Nutritive"
-},
-"pmin": 50,
-"pmax": 50,
-"dur": 0,
-"w": 27,
-"p": 5
-},
-{
-"id": 13485179,
-"cat": 13489348,
-"n": {
-"ru": "Ампульный уход Kerastase Fusio Dose",
-"ka": "Kerastase Fusio-Dose ამპულური მოვლა",
-"en": "Kerastase Fusio-Dose ampoule treatment"
-},
-"pmin": 150,
-"pmax": 250,
-"dur": 0,
-"w": 26,
-"p": 9
 },
 {
 "id": 13353415,
@@ -556,78 +514,8 @@
 "pmin": 250,
 "pmax": 600,
 "dur": 0,
-"w": 25,
+"w": 33,
 "p": 5
-},
-{
-"id": 13485197,
-"cat": 13489348,
-"n": {
-"ru": "Холодное восстановление FELPS",
-"ka": "ცივი თმის აღდგენა FELPS",
-"en": "Cold hair restoration FELPS"
-},
-"pmin": 130,
-"pmax": 300,
-"dur": 0,
-"w": 24,
-"p": 33
-},
-{
-"id": 13485055,
-"cat": 13489348,
-"n": {
-"ru": "Восстанавливающий флюид и маска для придания блеска и укрепления окрашенных волос Kerastase Chroma",
-"ka": "აღმდგენი ფლუიდი და ნიღაბი ბზინვარებისა და შეღებილი თმის გასაძლიერებლად Kerastase Chroma",
-"en": "Restorative fluid and mask for shine and strengthening of color-treated hair Kerastase Chroma"
-},
-"pmin": 50,
-"pmax": 50,
-"dur": 0,
-"w": 23,
-"p": 2
-},
-{
-"id": 13485030,
-"cat": 13489348,
-"n": {
-"ru": "Ампульный уход по типу волос BRAE",
-"ka": "ამპულური მოვლა თმის ტიპის მიხედვით BRAE",
-"en": "Ampoule hair treatment by hair type BRAE"
-},
-"pmin": 150,
-"pmax": 250,
-"dur": 0,
-"w": 22,
-"p": 0
-},
-{
-"id": 13495816,
-"cat": 13489348,
-"n": {
-"ru": "Премиальный японский уход за волосами Le Lumiss",
-"ka": "პრემიალური იაპონური თმის მოვლა Le Lumiss",
-"en": "Premium Japanese hair care Le Lumiss"
-},
-"pmin": 350,
-"pmax": 500,
-"dur": 0,
-"w": 21,
-"p": 4
-},
-{
-"id": 13485139,
-"cat": 13489348,
-"n": {
-"ru": "Уход для окрашенных волос от L'Oréal",
-"ka": "შეღებილი თმის მოვლა L'Oréal-ისგან",
-"en": "Hair care for color-treated hair by L'Oréal"
-},
-"pmin": 40,
-"pmax": 40,
-"dur": 0,
-"w": 20,
-"p": 1
 },
 {
 "id": 13485205,
@@ -640,7 +528,7 @@
 "pmin": 160,
 "pmax": 250,
 "dur": 0,
-"w": 19,
+"w": 32,
 "p": 15
 },
 {
@@ -654,148 +542,176 @@
 "pmin": 350,
 "pmax": 700,
 "dur": 0,
-"w": 18,
+"w": 31,
 "p": 17
 },
 {
-"id": 13485224,
+"id": 13092945,
 "cat": 13489348,
 "n": {
-"ru": "Окрашивание корней Farmavita",
-"ka": "ძირების შეღებვა Farmavita",
-"en": "Root coloring Farmavita"
-},
-"pmin": 100,
-"pmax": 200,
-"dur": 0,
-"w": 16,
-"p": 21
-},
-{
-"id": 13485257,
-"cat": 13489348,
-"n": {
-"ru": "Окрашивание корней Londa",
-"ka": "ძირების შეღებვა Londa",
-"en": "Root coloring Londa"
-},
-"pmin": 140,
-"pmax": 250,
-"dur": 0,
-"w": 15,
-"p": 131
-},
-{
-"id": 13485232,
-"cat": 13489348,
-"n": {
-"ru": "Окрашивание корней Wella, L'Oréal, Balmain",
-"ka": "ძირების შეღებვა Wella, L'Oréal, Balmain",
-"en": "Root coloring Wella, L'Oréal, Balmain"
+"ru": "Увлажняющий и восстанавливающий уход для волос Philip Martin's",
+"ka": "თმის დამატენიანებელი და აღმდგენი მოვლა Philip Martin's",
+"en": "Philip Martin's Moisturizing and Restorative Hair Care"
 },
 "pmin": 150,
-"pmax": 250,
-"dur": 0,
-"w": 14,
-"p": 92
-},
-{
-"id": 13485278,
-"cat": 13489348,
-"n": {
-"ru": "Окрашивание в один тон Farmavita",
-"ka": "ერთტონიანი თმის შეღებვა Farmavita",
-"en": "Single-tone hair coloring Farmavita"
-},
-"pmin": 150,
-"pmax": 500,
-"dur": 0,
-"w": 12,
-"p": 22
-},
-{
-"id": 13485277,
-"cat": 13489348,
-"n": {
-"ru": "Окрашивание в один тон Londa",
-"ka": "ერთტონიანი თმის შეღებვა Londa",
-"en": "Single-tone hair coloring Londa"
-},
-"pmin": 180,
 "pmax": 300,
 "dur": 0,
-"w": 11,
-"p": 45
+"w": 30,
+"p": 49
 },
 {
-"id": 13485274,
+"id": 13485179,
 "cat": 13489348,
 "n": {
-"ru": "Окрашивание в один тон Wella",
-"ka": "ერთტონიანი თმის შეღებვა Wella",
-"en": "L'Oréal"
-},
-"pmin": 200,
-"pmax": 500,
-"dur": 0,
-"w": 10,
-"p": 61
-},
-{
-"id": 13485288,
-"cat": 13489348,
-"n": {
-"ru": "Тонирование с растяжкой цвета Londa",
-"ka": "ტონირება ფერის გადანაწილებით Londa",
-"en": "Toning with color melt Londa"
-},
-"pmin": 120,
-"pmax": 350,
-"dur": 0,
-"w": 9,
-"p": 34
-},
-{
-"id": 13485296,
-"cat": 13489348,
-"n": {
-"ru": "Тонирование с растяжкой цвета Wella",
-"ka": "ტონირება ფერის გადანაწილებით Wella",
-"en": "L'Oréal"
+"ru": "Ампульный уход Kerastase Fusio Dose",
+"ka": "Kerastase Fusio-Dose ამპულური მოვლა",
+"en": "Kerastase Fusio-Dose ampoule treatment"
 },
 "pmin": 150,
-"pmax": 350,
+"pmax": 250,
 "dur": 0,
-"w": 8,
-"p": 20
+"w": 29,
+"p": 9
 },
 {
-"id": 13485268,
+"id": 13485197,
 "cat": 13489348,
 "n": {
-"ru": "Обесцвечивание корней и тонирование Londa",
-"ka": "ძირების გაღიავება Londa",
-"en": "Root bleaching and toning Londa"
+"ru": "Холодное восстановление FELPS",
+"ka": "ცივი თმის აღდგენა FELPS",
+"en": "Cold hair restoration FELPS"
 },
-"pmin": 300,
-"pmax": 500,
+"pmin": 150,
+"pmax": 300,
 "dur": 0,
-"w": 7,
+"w": 28,
+"p": 33
+},
+{
+"id": 13494499,
+"cat": 13489348,
+"n": {
+"ru": "Brae трехступенчатый уход для восстановления волос",
+"ka": "Brae სამსაფეხურიანი თმის აღდგენის მოვლა",
+"en": "Brae three-step hair repair treatment"
+},
+"pmin": 200,
+"pmax": 320,
+"dur": 0,
+"w": 27,
+"p": 3
+},
+{
+"id": 13484993,
+"cat": 13489348,
+"n": {
+"ru": "Плетение",
+"ka": "თმის წნვა",
+"en": "Braiding"
+},
+"pmin": 30,
+"pmax": 150,
+"dur": 0,
+"w": 26,
+"p": 1
+},
+{
+"id": 13484988,
+"cat": 13489348,
+"n": {
+"ru": "Афро кудри",
+"ka": "აფრო კულულები",
+"en": "Afro curls"
+},
+"pmin": 90,
+"pmax": 300,
+"dur": 0,
+"w": 25,
+"p": 0
+},
+{
+"id": 13485160,
+"cat": 13489348,
+"n": {
+"ru": "Уход Mocheqi",
+"ka": "Mocheqi მოვლა",
+"en": "Mocheqi hair treatment"
+},
+"pmin": 50,
+"pmax": 50,
+"dur": 0,
+"w": 23,
+"p": 8
+},
+{
+"id": 13485075,
+"cat": 13489348,
+"n": {
+"ru": "Уход для глубокого питания волос Kerastase Nutritive",
+"ka": "თმის ღრმა მკვებავი მოვლა Kerastase Nutritive",
+"en": "Deep nourishing hair treatment Kerastase Nutritive"
+},
+"pmin": 50,
+"pmax": 50,
+"dur": 0,
+"w": 21,
+"p": 5
+},
+{
+"id": 13485055,
+"cat": 13489348,
+"n": {
+"ru": "Восстанавливающий флюид и маска для придания блеска и укрепления окрашенных волос Kerastase Chroma",
+"ka": "აღმდგენი ფლუიდი და ნიღაბი ბზინვარებისა და შეღებილი თმის გასაძლიერებლად Kerastase Chroma",
+"en": "Restorative fluid and mask for shine and strengthening of color-treated hair Kerastase Chroma"
+},
+"pmin": 50,
+"pmax": 50,
+"dur": 0,
+"w": 20,
 "p": 2
 },
 {
-"id": 13485264,
+"id": 13485030,
 "cat": 13489348,
 "n": {
-"ru": "Обесцвечивание корней и тонирование Wella",
-"ka": "ფესვების გაუფერულება და ტონირება Wella",
-"en": "L'Oréal"
+"ru": "Ампульный уход по типу волос BRAE",
+"ka": "ამპულური მოვლა თმის ტიპის მიხედვით BRAE",
+"en": "Ampoule hair treatment by hair type BRAE"
 },
-"pmin": 220,
-"pmax": 600,
+"pmin": 150,
+"pmax": 250,
 "dur": 0,
-"w": 6,
-"p": 5
+"w": 19,
+"p": 0
+},
+{
+"id": 13495816,
+"cat": 13489348,
+"n": {
+"ru": "Премиальный японский уход за волосами Le Lumiss",
+"ka": "პრემიალური იაპონური თმის მოვლა Le Lumiss",
+"en": "Premium Japanese hair care Le Lumiss"
+},
+"pmin": 350,
+"pmax": 500,
+"dur": 0,
+"w": 18,
+"p": 4
+},
+{
+"id": 13485139,
+"cat": 13489348,
+"n": {
+"ru": "Уход для окрашенных волос от L'Oréal",
+"ka": "შეღებილი თმის მოვლა L'Oréal-ისგან",
+"en": "Hair care for color-treated hair by L'Oréal"
+},
+"pmin": 40,
+"pmax": 40,
+"dur": 0,
+"w": 17,
+"p": 1
 },
 {
 "id": 13485306,
@@ -964,20 +880,6 @@
 "dur": 0,
 "w": 0,
 "p": 12
-},
-{
-"id": 13479282,
-"cat": 10853988,
-"n": {
-"ru": "Бакенбарды",
-"ka": "ბაკენბარდები",
-"en": "Sideburns"
-},
-"pmin": 25,
-"pmax": 25,
-"dur": 0,
-"w": 0,
-"p": 0
 },
 {
 "id": 13479286,
@@ -1239,8 +1141,8 @@
 "ka": "გელ ლაქის მოშორება",
 "en": "Removal of gel polish"
 },
-"pmin": 15,
-"pmax": 15,
+"pmin": 20,
+"pmax": 20,
 "dur": 0,
 "w": 7,
 "p": 74
@@ -1309,7 +1211,7 @@
 "ka": "დაგრძელებული ფრჩხილების მოშორება",
 "en": "Removal of extended nails"
 },
-"pmin": 20,
+"pmin": 25,
 "pmax": 25,
 "dur": 0,
 "w": 1,
