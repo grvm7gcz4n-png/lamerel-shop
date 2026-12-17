@@ -413,7 +413,7 @@
 "barcode": "8054726573876",
 "brand": "Philip Martin's",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "title": "PM_PEPENERO|თმის ცვილი გლუვი ეფექტით 75 მლ"
 },
 "14054595": {
@@ -909,7 +909,7 @@
 "barcode": "",
 "brand": "GIGI",
 "price": 130,
-"stock": 0,
+"stock": 1,
 "title": "SUN CARE ულტრა მატენ. კრემი SPF 30 75მლ"
 },
 "15761208": {
@@ -1221,7 +1221,7 @@
 "barcode": "810866012747",
 "brand": "ZO Skin Health",
 "price": 155,
-"stock": 0,
+"stock": 1,
 "title": "ZEIN OBAGI Complexion Clearing Masque"
 },
 "18993914": {
@@ -2085,7 +2085,7 @@
 "barcode": "3474636614172",
 "brand": "Kérastase",
 "price": 215,
-"stock": 0,
+"stock": 1,
 "title": "К Эликсир Ультим Маска 200мл"
 },
 "21010794": {
@@ -2381,7 +2381,7 @@
 "barcode": "8054726574804",
 "brand": "Philip Martin's",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "PM Moringa Rinse Anti Polliton Mask"
 },
 "21243765": {
@@ -2973,7 +2973,7 @@
 "barcode": "8004608275589",
 "brand": "Davines",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "title": "LOVE smoothing შამპუნი 75მლ"
 },
 "21762567": {
@@ -3389,7 +3389,7 @@
 "barcode": "8719281054559",
 "brand": "Keune",
 "price": 75,
-"stock": 0,
+"stock": 1,
 "title": "KEUNE tripele x gel  სამმაგი მოქმედების გელი 200 მლ"
 },
 "21848295": {
@@ -3637,7 +3637,7 @@
 "barcode": "8004608258865",
 "brand": "Davines",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "OIL NON OIL ბუნებრივი თმის ეფექტი 250 მლ"
 },
 "21885852": {
@@ -3829,7 +3829,7 @@
 "barcode": "8004608276722",
 "brand": "Davines",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "MELU conditioner 250 მლ კონდეციონერი"
 },
 "21930344": {
@@ -6149,7 +6149,7 @@
 "barcode": "8004608280491",
 "brand": "Davines",
 "price": 80,
-"stock": 0,
+"stock": 1,
 "title": "PASTA&LOVE medium hold fiber cream"
 },
 "22686981": {
@@ -6557,7 +6557,7 @@
 "barcode": "666151020467",
 "brand": "Dermalogica",
 "price": 190,
-"stock": 0,
+"stock": 1,
 "title": "Daily Microfoliant - 74 g"
 },
 "23209797": {
@@ -6861,7 +6861,7 @@
 "barcode": "7898667821112",
 "brand": "BRAE",
 "price": 110,
-"stock": 0,
+"stock": 1,
 "title": "Brae Gergeois ბზინვარების ზეთი"
 },
 "23602058": {
@@ -6917,7 +6917,7 @@
 "barcode": "7898667822027",
 "brand": "BRAE",
 "price": 100,
-"stock": 0,
+"stock": 1,
 "title": "Brae Protein Cream"
 },
 "23602091": {
@@ -7429,7 +7429,7 @@
 "barcode": "6961136589798",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 4,
+"stock": 3,
 "title": "Шампунь Охлаждающий Лёд с натуральным экстрактом МЯТЫ 318 мл"
 },
 "24154783": {
@@ -7725,7 +7725,7 @@
 "barcode": "8004608280484",
 "brand": "Davines",
 "price": 65,
-"stock": 0,
+"stock": 1,
 "title": "DEDE Shampoo 250ml"
 },
 "24292655": {
@@ -8029,7 +8029,7 @@
 "barcode": "6961136589941",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 7,
+"stock": 6,
 "title": "Шампунь реконструирующий с маслом Арганы 318 мл"
 },
 "24447702": {
@@ -8261,7 +8261,7 @@
 "barcode": "666151750135",
 "brand": "Dermalogica",
 "price": 225,
-"stock": 0,
+"stock": 1,
 "title": "Dermalogica Biolumin C Serum"
 },
 "24655523": {
@@ -8501,7 +8501,7 @@
 "barcode": "8004608250623",
 "brand": "Davines",
 "price": 60,
-"stock": 0,
+"stock": 1,
 "title": "MORE INSIDE STRONG HAIRSPRAY 100 MLMINISIZE"
 },
 "24868156": {
@@ -8637,7 +8637,7 @@
 "barcode": "3474637136406",
 "brand": "Kérastase",
 "price": 0,
-"stock": 0,
+"stock": 1,
 "title": "Kerastese probnik"
 },
 "24953504": {
@@ -8837,7 +8837,7 @@
 "barcode": "7290015443333",
 "brand": "GIGI",
 "price": 45,
-"stock": 0,
+"stock": 1,
 "title": "GIGI nutri peptide hydra vitaliny mask"
 },
 "25142774": {
@@ -8885,7 +8885,7 @@
 "barcode": "8057587041072",
 "brand": "Philip Martin's",
 "price": 150,
-"stock": 0,
+"stock": 1,
 "title": "PM_გელი  \" Maple Body Shower\" საშხაპე 320 მლ"
 },
 "25260795": {
@@ -9117,7 +9117,7 @@
 "barcode": "666151915756",
 "brand": "Dermalogica",
 "price": 55,
-"stock": 0,
+"stock": 1,
 "title": "Dermalogica all time greats to go"
 },
 "25369632": {
@@ -9213,7 +9213,7 @@
 "barcode": "633911855577",
 "brand": "CHI",
 "price": 125,
-"stock": 0,
+"stock": 1,
 "title": "CHI Ultimate Control Hairspray 284g"
 },
 "25494343": {
@@ -9293,7 +9293,7 @@
 "barcode": "8054726579120",
 "brand": "Philip Martin's",
 "price": 35,
-"stock": 0,
+"stock": 1,
 "title": "PM LIP BAIM"
 },
 "25499983": {
@@ -9405,7 +9405,7 @@
 "barcode": "666151112780",
 "brand": "Dermalogica",
 "price": 55,
-"stock": 0,
+"stock": 1,
 "title": "Daily Milkfoliant - 13 g"
 },
 "25669192": {
@@ -9413,7 +9413,7 @@
 "barcode": "666151113060",
 "brand": "Dermalogica",
 "price": 165,
-"stock": 0,
+"stock": 1,
 "title": "Liquid peelfoliant 59 ml"
 },
 "25673224": {
@@ -9437,7 +9437,7 @@
 "barcode": "7290015443807",
 "brand": "GIGI",
 "price": 120,
-"stock": 0,
+"stock": 1,
 "title": "GIGI Np Intense Cold Cream 50ml"
 },
 "25681851": {
@@ -9781,7 +9781,7 @@
 "barcode": "8719281138747",
 "brand": "Keune",
 "price": 90,
-"stock": 0,
+"stock": 1,
 "title": "keune steel lock extrreme hold hairspray 72h"
 },
 "26070150": {
@@ -9837,7 +9837,7 @@
 "barcode": "810866012761",
 "brand": "ZO Skin Health",
 "price": 195,
-"stock": 0,
+"stock": 2,
 "title": "ZO SKIN Exfoliating Polish 65g"
 },
 "26081961": {
@@ -9895,7 +9895,7 @@
 "barcode": "8005610587530",
 "category_id": 728171,
 "price": 80,
-"stock": 4,
+"stock": 3,
 "title": "Wella Eimi თერმოდამცავი სპრეი"
 },
 "15045810": {
@@ -9913,6 +9913,22 @@
 "price": 155,
 "stock": 3,
 "title": "Moroccanoil ხვეული თმის კონდიციონერი 250მლ"
+},
+"16184682": {
+"article": "",
+"barcode": "4064666213293",
+"category_id": 728171,
+"price": 70,
+"stock": 2,
+"title": "Wella Performance ლაქი"
+},
+"16249292": {
+"article": "",
+"barcode": "8809744060101",
+"category_id": 594251,
+"price": 10,
+"stock": 3,
+"title": "8 Second Salon Hair Mask"
 },
 "16297157": {
 "article": "",
@@ -10026,6 +10042,14 @@
 "stock": 1,
 "title": "pHformula V.I.T.A. a 50 ml"
 },
+"21908629": {
+"article": "",
+"barcode": "8436538410875",
+"category_id": 921876,
+"price": 165,
+"stock": 3,
+"title": "pHformula V.I.T.A  C  50 Zml"
+},
 "21908639": {
 "article": "",
 "barcode": "8436538411483",
@@ -10041,6 +10065,14 @@
 "price": 85,
 "stock": 1,
 "title": "phformula U.V protect SPF 30+ 50 ml"
+},
+"21926535": {
+"article": "",
+"barcode": "8436538411049",
+"category_id": 921876,
+"price": 180,
+"stock": 1,
+"title": "pHformula  VITA   C   concentrated corrective  SERUM 30 ML"
 },
 "21926541": {
 "article": "",
@@ -10082,6 +10114,14 @@
 "stock": 1,
 "title": "JANEKE თმის ჯაგრისი SUPERBRUSH THE ORIGINAL small"
 },
+"21945126": {
+"article": "",
+"barcode": "8411061818961",
+"category_id": 594251,
+"price": 150,
+"stock": 2,
+"title": "Good Girl"
+},
 "21945129": {
 "article": "",
 "barcode": "022548386927",
@@ -10105,6 +10145,14 @@
 "price": 5,
 "stock": 62,
 "title": "ხელჩანთა დიდი пакет большой"
+},
+"22085891": {
+"article": "",
+"barcode": "641628504510",
+"category_id": 929421,
+"price": 115,
+"stock": 1,
+"title": "დეტოქს მასაჟიორი ჯაგრისი ტანისთვის - Body Detox Skin Brush pcs"
 },
 "22093188": {
 "article": "",
@@ -10234,14 +10282,6 @@
 "stock": 1,
 "title": "ALFAPARF illumination mask"
 },
-"22799768": {
-"article": "",
-"barcode": "8022297064932",
-"category_id": 970451,
-"price": 55,
-"stock": 1,
-"title": "ALFAPARF illumination low shampoo"
-},
 "22799793": {
 "article": "",
 "barcode": "8022297111216",
@@ -10255,7 +10295,7 @@
 "barcode": "8022297064956",
 "category_id": 970451,
 "price": 55,
-"stock": 2,
+"stock": 1,
 "title": "ALFAPARF illuminating conditioner"
 },
 "22799808": {
@@ -10570,6 +10610,14 @@
 "stock": 1,
 "title": "PUSY Gentle Face Foam"
 },
+"23487292": {
+"article": "",
+"barcode": "4660222450852",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "PUSY Body Slime Scrub"
+},
 "23520924": {
 "article": "",
 "barcode": "8006060654797",
@@ -10585,6 +10633,14 @@
 "price": 25,
 "stock": 45,
 "title": "საყურე 131318"
+},
+"23543459": {
+"article": "",
+"barcode": "131320",
+"category_id": 594251,
+"price": 30,
+"stock": 3,
+"title": "საყურე 131320"
 },
 "23543500": {
 "article": "",
@@ -10690,6 +10746,14 @@
 "stock": 1,
 "title": "Alfaparf Texturizing Balm"
 },
+"23934717": {
+"article": "",
+"barcode": "3348901733922",
+"category_id": 594251,
+"price": 120,
+"stock": 1,
+"title": "DIOR სამკაულების ჩანთა ოქროსფერი"
+},
 "23980307": {
 "article": "",
 "barcode": "4620006441896",
@@ -10697,6 +10761,14 @@
 "price": 25,
 "stock": 1,
 "title": "TAN MASTER: Крем солнцезащитный SPF 45 Защита"
+},
+"23980447": {
+"article": "",
+"barcode": "4660222450609",
+"category_id": 594251,
+"price": 45,
+"stock": 1,
+"title": "PUSY Bath Pills"
 },
 "24068719": {
 "article": "",
@@ -10737,6 +10809,14 @@
 "price": 50,
 "stock": 1,
 "title": "Janeke Small Superbrush Pink"
+},
+"24145016": {
+"article": "",
+"barcode": "8006060650256",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Janeke Small Superbrush Pink Yellow"
 },
 "24145025": {
 "article": "",
@@ -10794,6 +10874,14 @@
 "stock": 1,
 "title": "Двухфазное средство для снятия макияжа PUSY. Biphasic makeup remover PUSY.100 мл"
 },
+"24415415": {
+"article": "",
+"barcode": "4660222450180",
+"category_id": 594251,
+"price": 45,
+"stock": 1,
+"title": "Расслабляющая СОЛЬ для ванн \"Pusy Home. Bath Salt\" (с ароматом табака, перца и ванили / Tobacco Pepper Vanilla) 400 г"
+},
 "24468492": {
 "article": "",
 "barcode": "4606453084732",
@@ -10818,6 +10906,14 @@
 "stock": 1,
 "title": "Tangle Teezer Ultimate Finisber"
 },
+"24567897": {
+"article": "",
+"barcode": "",
+"category_id": 594251,
+"price": 3,
+"stock": 998,
+"title": "ამერიკანო"
+},
 "24570403": {
 "article": "",
 "barcode": "4640624280424",
@@ -10831,7 +10927,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 37,
+"stock": 36,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -10874,6 +10970,30 @@
 "stock": 1,
 "title": "Smooth ნაკრები პატარა"
 },
+"24738288": {
+"article": "",
+"barcode": "4660222450876",
+"category_id": 594251,
+"price": 20,
+"stock": 1,
+"title": "PUSY Brow Fix Gel Strong 2.5ml"
+},
+"24738299": {
+"article": "",
+"barcode": "4660222452085",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Pusy Lip Oil Lilac Crystal"
+},
+"24738321": {
+"article": "",
+"barcode": "4660222452092",
+"category_id": 594251,
+"price": 50,
+"stock": 1,
+"title": "Pusy Lip Oil Lavender Sparkle"
+},
 "24738368": {
 "article": "",
 "barcode": "4660222452030",
@@ -10881,6 +11001,14 @@
 "price": 45,
 "stock": 1,
 "title": "Pusy Body Slime Scrub Tropic Enzymes"
+},
+"24748741": {
+"article": "",
+"barcode": "4660222451736",
+"category_id": 594251,
+"price": 30,
+"stock": 2,
+"title": "PUSY рукавичка"
 },
 "24760114": {
 "article": "",
@@ -11010,6 +11138,14 @@
 "stock": 1,
 "title": "D'Alba iwhite truffle double moisture cream"
 },
+"25135553": {
+"article": "",
+"barcode": "8809563067770",
+"category_id": 1067570,
+"price": 100,
+"stock": 1,
+"title": "D'Alba aromatic spray serum"
+},
 "25137023": {
 "article": "",
 "barcode": "",
@@ -11114,6 +11250,14 @@
 "stock": 2,
 "title": "ALFAPARF extrim hairspray"
 },
+"25277918": {
+"article": "",
+"barcode": "8859128306134",
+"category_id": 995512,
+"price": 10,
+"stock": 3,
+"title": "Маска для лица улитка"
+},
 "25277926": {
 "article": "",
 "barcode": "8859128305847",
@@ -11129,6 +11273,14 @@
 "price": 120,
 "stock": 2,
 "title": "Dior косметичка розовая"
+},
+"25281811": {
+"article": "",
+"barcode": "",
+"category_id": 995512,
+"price": 80,
+"stock": 4,
+"title": "Charlotte Tilbury зеркало"
 },
 "25281878": {
 "article": "",
@@ -11161,6 +11313,14 @@
 "price": 130,
 "stock": 2,
 "title": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE"
+},
+"25347743": {
+"article": "",
+"barcode": "4605319012698",
+"category_id": 995512,
+"price": 12,
+"stock": 1,
+"title": "крем для солярия dark bronzer 30x"
 },
 "25374720": {
 "article": "",
@@ -11338,6 +11498,14 @@
 "stock": 1,
 "title": "WOW color dreaming 50ml"
 },
+"25589943": {
+"article": "",
+"barcode": "666151720831",
+"category_id": 594251,
+"price": 25,
+"stock": 1,
+"title": "dermalogica daily microfoliant"
+},
 "25620867": {
 "article": "",
 "barcode": "",
@@ -11394,6 +11562,14 @@
 "stock": 7,
 "title": "101B shampoo 50ml"
 },
+"25697518": {
+"article": "",
+"barcode": "5907591500528",
+"category_id": 594251,
+"price": 15,
+"stock": 2,
+"title": "Soleo Jungle Fruit 12X bronzer"
+},
 "25723273": {
 "article": "",
 "barcode": "8022297141534",
@@ -11425,6 +11601,14 @@
 "price": 300,
 "stock": 1,
 "title": "CHANEL ОЧКИ"
+},
+"25731039": {
+"article": "",
+"barcode": "7898667823086",
+"category_id": 995512,
+"price": 50,
+"stock": 1,
+"title": "Brae Bond Angel treantment ampula"
 },
 "25731144": {
 "article": "",
@@ -11546,6 +11730,14 @@
 "stock": 1,
 "title": "Mila dopiz stem cells mask"
 },
+"25865679": {
+"article": "",
+"barcode": "7640123857025",
+"category_id": 594251,
+"price": 75,
+"stock": 9,
+"title": "Mila Dopiz Concentrate (assortiment)"
+},
 "25951353": {
 "article": "",
 "barcode": "2037696999309",
@@ -11553,6 +11745,14 @@
 "price": 110,
 "stock": 1,
 "title": "Toplash Xs"
+},
+"25973262": {
+"article": "",
+"barcode": "",
+"category_id": 912953,
+"price": 60,
+"stock": 1,
+"title": "LaSultane de Saba voyage tai palace shower cream 50ml"
 },
 "25986737": {
 "article": "",
@@ -11617,6 +11817,22 @@
 "price": 70,
 "stock": 1,
 "title": "Wella ocean spritz salt spray"
+},
+"26046384": {
+"article": "",
+"barcode": "716170196657",
+"category_id": 594251,
+"price": 195,
+"stock": 1,
+"title": "Bobbi Brown sparkle (moonstone)"
+},
+"26046405": {
+"article": "",
+"barcode": "716170303048",
+"category_id": 594251,
+"price": 150,
+"stock": 1,
+"title": "Bobbi Brown vitamin enriched fase base+ 15ml"
 },
 "26046416": {
 "article": "",
@@ -11827,5 +12043,5 @@
 "title": "Wella Fusion Conditioner 200ml"
 }
 },
-"updated": "2026-12-17T13:53:11+00:00"
+"updated": "2026-12-17T18:44:39+00:00"
 }
