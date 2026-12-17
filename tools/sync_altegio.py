@@ -86,6 +86,19 @@ def sync_services(auth):
     for x in services:
         t = full.get(x.get('id'))
         if t and t.count('/') >= (x.get('title') or '').count('/'): x['title'] = t
+    # цены — из настроек услуги (их меняет Диана); в онлайн-записи бывают старые цены отдельных мастеров
+    base = {x.get('id'): x for x in allsv}
+    diff = []
+    for x in services:
+        b = base.get(x.get('id'))
+        if not b or b.get('price_min') is None: continue
+        bp = (b.get('price_min') or 0, b.get('price_max') or 0)
+        if bp != (x.get('price_min') or 0, x.get('price_max') or 0):
+            diff.append(f"{x.get('id')}: онлайн-запись {x.get('price_min')}–{x.get('price_max')}, настройки {bp[0]}–{bp[1]}")
+            x['price_min'], x['price_max'] = bp
+    if diff:
+        log(f'Цены в онлайн-записи отличаются от настроек у {len(diff)} услуг (на сайте — из настроек)')
+        json.dump(diff, open(os.path.join(ROOT, 'tools/services_price_diff.json'), 'w'), ensure_ascii=False, indent=0)
     # услуги из EXTRA_SERVICE_CATEGORIES, которых нет в онлайн-записи
     have = {x.get('id') for x in services}
     extra = [dict(x, nob=1) for x in allsv if (x.get('category_id') in EXTRA_SERVICE_CATEGORIES or x.get('id') in EXTRA_SERVICE_IDS)

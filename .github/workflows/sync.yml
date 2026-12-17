@@ -45,7 +45,7 @@ jobs:
           fi
           # данные из Altegio сохраняем отдельно, затем на свежей ветке пересобираем сайт и коммитим
           mkdir -p /tmp/keep
-          for f in tools/altegio_live.json tools/altegio_titles_snapshot.json tools/services_live.json tools/sync_status.json; do [ -f "$f" ] && cp "$f" /tmp/keep/; done
+          for f in tools/altegio_live.json tools/altegio_titles_snapshot.json tools/services_live.json tools/sync_status.json tools/services_price_diff.json; do [ -f "$f" ] && cp "$f" /tmp/keep/; done
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
             cp /tmp/keep/* tools/ 2>/dev/null || true
