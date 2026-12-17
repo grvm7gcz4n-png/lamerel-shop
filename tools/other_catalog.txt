@@ -357,3 +357,8 @@
 24332562|Biodance|face|mask|Hydro Cera-nol Real Deep Mask|Увлажняющая маска с керамидами Hydro Cera-nol Real Deep Mask
 26130240|Biodance|face|mask|Radiant Vita Niacinamide Real Deep Mask|Маска для сияния с ниацинамидом Radiant Real Deep Mask
 26130222|Vois|face|mask|Sheet Mask|Тканевая маска для лица Vois
+14082507|Wella Professionals|hair|oil|Oil Reflections Luminous Smoothening Oil|Разглаживающее масло для сияния Oil Reflections
+25019215|Wella Professionals|hair|oil|Oil Reflections Light Luminous Reflective Oil|Лёгкое масло для сияния тонких волос Oil Reflections Light
+14082508|Wella Professionals|hair|conditioner|Oil Reflections Luminous Instant Conditioner|Кондиционер для сияния Oil Reflections
+24970378|Wella Professionals|hair|shampoo|Oil Reflections Luminous Reveal Shampoo|Шампунь для сияния Oil Reflections
+26141080|Wella Professionals|hair|conditioner|Fusion Intense Repair Conditioner|Восстанавливающий кондиционер Fusion
