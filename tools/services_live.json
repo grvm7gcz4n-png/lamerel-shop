@@ -211,7 +211,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13484922,
-"price_max": 200,
+"price_max": 150,
 "price_min": 70,
 "title": "თმის შეჭრა, დაბანა და დავარცხნა / Стрижка с укладкой и мытьем / Haircut with washing and styling",
 "weight": 44
@@ -220,7 +220,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13484923,
-"price_max": 50,
+"price_max": 30,
 "price_min": 30,
 "title": "ჩოლკის შეჭრა / Стрижка челки / Bangs trim",
 "weight": 43
@@ -445,7 +445,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485306,
-"price_max": 1200,
+"price_max": 1000,
 "price_min": 400,
 "title": "შავი ფერიდან გამოსვლა / Color correction from black / Выход из чёрного цвета",
 "weight": 5
@@ -454,7 +454,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485304,
-"price_max": 700,
+"price_max": 600,
 "price_min": 300,
 "title": "ტოტალ ბლონდ / Тотал блонд / Total Blonde",
 "weight": 4
@@ -472,8 +472,8 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13485303,
-"price_max": 500,
-"price_min": 100,
+"price_max": 600,
+"price_min": 80,
 "title": "კონტურინგი, ჰაილაითები / Contouring, highlights / Контуринг, хайлайты",
 "weight": 2
 },
@@ -481,7 +481,7 @@
 "category_id": 13489348,
 "duration": 0,
 "id": 13505607,
-"price_max": 102,
+"price_max": 80,
 "price_min": 80,
 "title": "თმის შეღებვა მომხმარებლის საღებავით / Окрашивание красителем клиента / Hair coloring with the client’s own dye",
 "weight": 1
@@ -490,7 +490,7 @@
 "category_id": 10853988,
 "duration": 0,
 "id": 13009928,
-"price_max": 100,
+"price_max": 50,
 "price_min": 50,
 "title": "შეჭრა მამ. / Мусжкая стрижка / Men's Haircut",
 "weight": 6
@@ -598,7 +598,7 @@
 "category_id": 7239103,
 "duration": 0,
 "id": 10854134,
-"price_max": 75,
+"price_max": 65,
 "price_min": 65,
 "title": "მანიკიური + გელ ლაქით დაფარვა / Маникюр с покрытием гель лак / Manicure with gel polish",
 "weight": 22
@@ -607,7 +607,7 @@
 "category_id": 7239103,
 "duration": 0,
 "id": 13688034,
-"price_max": 100,
+"price_max": 80,
 "price_min": 80,
 "title": "მანიკიური + გამყარება + გელ ლაქით დაფარვა / Маникюр с покрытием гель лак и укреплением / Manicure with gel polish and strengthening",
 "weight": 21
@@ -616,7 +616,7 @@
 "category_id": 7239103,
 "duration": 0,
 "id": 10854143,
-"price_max": 130,
+"price_max": 95,
 "price_min": 95,
 "title": "პედიკიური კომპლექსი / Педикюр комплекс / Pedicure Complex",
 "weight": 20

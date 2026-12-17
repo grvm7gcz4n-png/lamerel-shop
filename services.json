@@ -358,7 +358,7 @@
 "en": "Haircut with washing and styling"
 },
 "pmin": 70,
-"pmax": 200,
+"pmax": 150,
 "dur": 0,
 "w": 44,
 "p": 699
@@ -372,7 +372,7 @@
 "en": "Bangs trim"
 },
 "pmin": 30,
-"pmax": 50,
+"pmax": 30,
 "dur": 0,
 "w": 43,
 "p": 53
@@ -722,7 +722,7 @@
 "en": "Color correction from black"
 },
 "pmin": 400,
-"pmax": 1200,
+"pmax": 1000,
 "dur": 0,
 "w": 5,
 "p": 0
@@ -736,7 +736,7 @@
 "en": "Total Blonde"
 },
 "pmin": 300,
-"pmax": 700,
+"pmax": 600,
 "dur": 0,
 "w": 4,
 "p": 3
@@ -763,8 +763,8 @@
 "ka": "კონტურინგი, ჰაილაითები",
 "en": "Contouring, highlights"
 },
-"pmin": 100,
-"pmax": 500,
+"pmin": 80,
+"pmax": 600,
 "dur": 0,
 "w": 2,
 "p": 17
@@ -778,7 +778,7 @@
 "en": "Hair coloring with the client’s own dye"
 },
 "pmin": 80,
-"pmax": 102,
+"pmax": 80,
 "dur": 0,
 "w": 1,
 "p": 82
@@ -792,7 +792,7 @@
 "en": "Men's Haircut"
 },
 "pmin": 50,
-"pmax": 100,
+"pmax": 50,
 "dur": 0,
 "w": 6,
 "p": 728
@@ -960,7 +960,7 @@
 "en": "Manicure with gel polish"
 },
 "pmin": 65,
-"pmax": 75,
+"pmax": 65,
 "dur": 0,
 "w": 22,
 "p": 762
@@ -974,7 +974,7 @@
 "en": "Manicure with gel polish and strengthening"
 },
 "pmin": 80,
-"pmax": 100,
+"pmax": 80,
 "dur": 0,
 "w": 21,
 "p": 167
@@ -988,7 +988,7 @@
 "en": "Pedicure with gel polish"
 },
 "pmin": 95,
-"pmax": 130,
+"pmax": 95,
 "dur": 0,
 "w": 20,
 "p": 712
