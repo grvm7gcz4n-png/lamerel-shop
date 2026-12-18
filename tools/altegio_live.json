@@ -9871,6 +9871,86 @@
 "price": 95,
 "stock": 1,
 "title": "Love Curl Defining Moisutrizing Cream for Curly cream"
+},
+"26146927": {
+"article": "",
+"barcode": "8719281099369",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 9.28"
+},
+"26146928": {
+"article": "",
+"barcode": "8719281112150",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 9.32"
+},
+"26146929": {
+"article": "",
+"barcode": "8719281111627",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Ultimate Cover 8.23"
+},
+"26146930": {
+"article": "",
+"barcode": "8719281993643",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 9.04"
+},
+"26146931": {
+"article": "",
+"barcode": "8719281111795",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Ultimate Cover 9.00"
+},
+"26146932": {
+"article": "",
+"barcode": "8719281111702",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 8.32"
+},
+"26146933": {
+"article": "",
+"barcode": "8719281111542",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 7.43"
+},
+"26146934": {
+"article": "",
+"barcode": "8719281111689",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Tinta Color 9.3"
+},
+"26146939": {
+"article": "",
+"barcode": "8719281059592",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Activator Intense Semi Color 1000 ml"
+},
+"26146940": {
+"article": "",
+"barcode": "8717185380897",
+"brand": "Keune",
+"price": 0,
+"stock": 0,
+"title": "KEUNE Cream Developer 6% 20 vol 1000 ml"
 }
 },
 "other": {
@@ -12041,7 +12121,47 @@
 "price": 95,
 "stock": 1,
 "title": "Wella Fusion Conditioner 200ml"
+},
+"26146884": {
+"article": "",
+"barcode": "716170295329",
+"category_id": 594251,
+"price": 140,
+"stock": 1,
+"title": "Bobbi Brown Highlighting powder (pink glow)"
+},
+"26146885": {
+"article": "",
+"barcode": "716170310121",
+"category_id": 594251,
+"price": 120,
+"stock": 1,
+"title": "Bobbi Brown extra lip tinted balm (bare pink 213) 2.5 gr"
+},
+"26146886": {
+"article": "",
+"barcode": "716170350578",
+"category_id": 594251,
+"price": 30,
+"stock": 1,
+"title": "Bobbi Brown extra lip tinted balm (bare pink 752) 1.8 ml"
+},
+"26146887": {
+"article": "",
+"barcode": "",
+"category_id": 594251,
+"price": 30,
+"stock": 1,
+"title": "Bobbi Brown soothing cleansing oil 15ml"
+},
+"26146890": {
+"article": "",
+"barcode": "716170322858",
+"category_id": 594251,
+"price": 30,
+"stock": 1,
+"title": "Bobbi Brown vitamin enriched face base+ 7ml"
 }
 },
-"updated": "2026-12-18T01:43:00+00:00"
+"updated": "2026-12-18T07:15:43+00:00"
 }

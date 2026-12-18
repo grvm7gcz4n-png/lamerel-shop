@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T05:44:37+00:00",
+"updated": "2026-12-18T07:15:44+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3539,6 +3539,70 @@
 "price": 95,
 "stock": 1,
 "barcode": "4064666315713"
+},
+{
+"id": 26146884,
+"brand": "Bobbi",
+"name": "Bobbi Brown Highlighting powder (pink glow)",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "716170295329"
+},
+{
+"id": 26146885,
+"brand": "Bobbi",
+"name": "Bobbi Brown extra lip tinted balm (bare pink 213)",
+"name_ru": null,
+"dept": "body",
+"vol": "2.5 g",
+"type": "leavein",
+"need": "",
+"price": 120,
+"stock": 1,
+"barcode": "716170310121"
+},
+{
+"id": 26146886,
+"brand": "Bobbi",
+"name": "Bobbi Brown extra lip tinted balm (bare pink 752)",
+"name_ru": null,
+"dept": "body",
+"vol": "1.8 ml",
+"type": "leavein",
+"need": "",
+"price": 30,
+"stock": 1,
+"barcode": "716170350578"
+},
+{
+"id": 26146887,
+"brand": "Bobbi",
+"name": "Bobbi Brown soothing cleansing oil",
+"name_ru": null,
+"dept": "body",
+"vol": "15 ml",
+"type": "oil",
+"need": "",
+"price": 30,
+"stock": 1
+},
+{
+"id": 26146890,
+"brand": "Bobbi",
+"name": "Bobbi Brown vitamin enriched face base+",
+"name_ru": null,
+"dept": "body",
+"vol": "7 ml",
+"type": "leavein",
+"need": "",
+"price": 30,
+"stock": 1,
+"barcode": "716170322858"
 },
 {
 "id": 14176858,
