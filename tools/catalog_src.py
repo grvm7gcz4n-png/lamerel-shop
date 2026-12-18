@@ -1800,3 +1800,8 @@ P.update({
 RU.update({
  26121111:'Увлажняющий крем для кудрей LOVE Curl',
 })
+
+# Новинки 18.12.2026
+FACE.update({
+ 25500639:('Sun Care Defense Spray SPF 50','spf','','Солнцезащитный спрей Sun Care Defense SPF 50'),
+})

@@ -362,3 +362,14 @@
 14082508|Wella Professionals|hair|conditioner|Oil Reflections Luminous Instant Conditioner|Кондиционер для сияния Oil Reflections
 24970378|Wella Professionals|hair|shampoo|Oil Reflections Luminous Reveal Shampoo|Шампунь для сияния Oil Reflections
 26141080|Wella Professionals|hair|conditioner|Fusion Intense Repair Conditioner|Восстанавливающий кондиционер Fusion
+23081768|Alfaparf Milano|hair|ampoule|Semi di Lino Scalp Energizing Anti Hair Loss Ampoules 12×10 ml|Ампулы против выпадения волос Semi di Lino, 12×10 мл
+23417813||style|jewelry|Necklace and Earrings Set|Комплект: колье и серьги
+23674322|Estel|men|lotion|Alpha Pro Cooling Pre-Shave Cream 250 ml|Охлаждающий крем перед бритьём Alpha Pro, 250 мл
+23674325|Estel|men|lotion|Alpha Pro Foaming Shaving Cream 250 ml|Пенящийся крем для бритья Alpha Pro, 250 мл
+24994744|Dior|style|bag|Black Bag|Сумка чёрная
+25139375|pHformula|face|cream|VCR 24 Hour Cream with Vitamin C|Крем 24 часа с витамином C VCR
+25252923||acc|accessory|Claw Clip Set, 3 pcs|Набор заколок-крабов, 3 шт.
+25281878|Chanel|style|bag|Blue Cosmetic Bag|Косметичка синяя
+25294342|BRAE|hair|ampoule|Revival Power Dose Instant Treatment|Ампула мгновенного восстановления Revival Power Dose
+25408814|Gentle Monster|style|glasses|Glasses|Очки
+26054830|Charlotte Tilbury|gifts|kit|Advent Calendar 2026|Адвент-календарь 2026
