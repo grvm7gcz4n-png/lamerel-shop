@@ -1,5 +1,5 @@
 {
- "started": "2026-12-18T13:55:00+00:00",
+ "started": "2026-12-18T18:29:47+00:00",
  "steps": [
   "Авторизация: ок",
   "Категорий: 12",
@@ -9,9 +9,9 @@
   "Поля услуги: abonement_restriction, active, category_id, comment, composite_details, discount, id, image, images, is_chain, is_composite, payment_policy_applicable, prepaid, prepaid_settings, price_max, price_min, seance_length, sex, title, weight",
   "Полных названий услуг: 410",
   "Цены в онлайн-записи отличаются от настроек у 10 услуг (на сайте — из настроек)",
-  "Услуг: 361 (book_services), категорий: 23",
+  "Услуг: 360 (book_services), категорий: 23",
   "Прочих товаров в наличии на складе «Продажа»: 275"
  ],
  "ok": true,
- "finished": "2026-12-18T13:55:23+00:00"
+ "finished": "2026-12-18T18:30:10+00:00"
 }
