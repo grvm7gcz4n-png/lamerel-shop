@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T07:15:44+00:00",
+"updated": "2026-12-18T13:55:23+00:00",
 "products": [
 {
 "id": 14082507,
@@ -1292,19 +1292,6 @@
 "price": 25,
 "stock": 4,
 "barcode": "121210"
-},
-{
-"id": 23624899,
-"brand": "Gucci",
-"name": "Poudre de Beauté 01",
-"name_ru": "Пудра Poudre de Beauté 01",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 290,
-"stock": 1,
-"barcode": "3616301290438"
 },
 {
 "id": 23630557,
@@ -3264,7 +3251,7 @@
 "type": "makeup",
 "need": "",
 "price": 110,
-"stock": 2,
+"stock": 1,
 "barcode": "5056446658928"
 },
 {
@@ -7002,7 +6989,7 @@
 "type": "styling",
 "need": "volume",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608248941",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-87154-this-is-a-dry-texturizer-250ml-8004608288817-1_1.jpg?v=1760460117",
 "best": 10

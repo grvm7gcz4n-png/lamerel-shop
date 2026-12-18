@@ -7237,7 +7237,7 @@
 "barcode": "8004608248941",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "title": "Dry Texturizer 250ml"
 },
 "24032795": {
@@ -10730,14 +10730,6 @@
 "stock": 4,
 "title": "თმის ზაკოლა 121210"
 },
-"23624899": {
-"article": "",
-"barcode": "3616301290438",
-"category_id": 594251,
-"price": 290,
-"stock": 1,
-"title": "Gucci Poudre De Beaute 01"
-},
 "23630557": {
 "article": "",
 "barcode": "3700448601926",
@@ -11007,7 +10999,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 36,
+"stock": 34,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -11951,7 +11943,7 @@
 "barcode": "5056446658928",
 "category_id": 1065012,
 "price": 110,
-"stock": 2,
+"stock": 1,
 "title": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray 34ml"
 },
 "26054830": {
@@ -12163,5 +12155,5 @@
 "title": "Bobbi Brown vitamin enriched face base+ 7ml"
 }
 },
-"updated": "2026-12-18T07:15:43+00:00"
+"updated": "2026-12-18T13:55:23+00:00"
 }
