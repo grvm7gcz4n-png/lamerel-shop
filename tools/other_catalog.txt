@@ -373,3 +373,8 @@
 25294342|BRAE|hair|ampoule|Revival Power Dose Instant Treatment|Ампула мгновенного восстановления Revival Power Dose
 25408814|Gentle Monster|style|glasses|Glasses|Очки
 26054830|Charlotte Tilbury|gifts|kit|Advent Calendar 2026|Адвент-календарь 2026
+26146884|Bobbi Brown|makeup|makeup|Highlighting Powder Pink Glow|Хайлайтер Highlighting Powder, оттенок Pink Glow
+26146885|Bobbi Brown|makeup|makeup|Extra Lip Tint Bare Pink 2.5 g|Оттеночный бальзам для губ Extra Lip Tint Bare Pink, 2,5 г
+26146886|Bobbi Brown|makeup|makeup|Extra Lip Tint Bare Pink Mini 1.8 ml|Оттеночный бальзам для губ Extra Lip Tint Bare Pink, мини 1,8 мл
+26146887|Bobbi Brown|face|cleanser|Soothing Cleansing Oil 15 ml|Успокаивающее гидрофильное масло Soothing Cleansing Oil, 15 мл
+26146890|Bobbi Brown|face|cream|Vitamin Enriched Face Base 7 ml|Витаминная база под макияж Vitamin Enriched Face Base, 7 мл
