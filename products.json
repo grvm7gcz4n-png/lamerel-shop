@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T05:44:20+00:00",
+"updated": "2026-12-19T12:42:28+00:00",
 "products": [
 {
 "id": 14082507,
@@ -681,9 +681,22 @@
 "type": "mask",
 "need": "",
 "price": 55,
-"stock": 1,
+"stock": 3,
 "barcode": "8022297064970",
 "img": "photos/p/22799752.jpg"
+},
+{
+"id": 22799768,
+"brand": "Alfaparf Milano",
+"name": "Illuminating Low Shampoo",
+"name_ru": "Шампунь для блеска Illuminating Low Shampoo",
+"dept": "hair",
+"vol": "",
+"type": "shampoo",
+"need": "",
+"price": 55,
+"stock": 2,
+"barcode": "8022297064932"
 },
 {
 "id": 22799793,
@@ -822,6 +835,20 @@
 "stock": 1,
 "barcode": "8022297111339",
 "img": "photos/p/22799890.jpg"
+},
+{
+"id": 22799894,
+"brand": "Alfaparf Milano",
+"name": "Reparative Mask",
+"name_ru": "Восстанавливающая маска",
+"dept": "hair",
+"vol": "",
+"type": "mask",
+"need": "",
+"price": 55,
+"stock": 1,
+"barcode": "8022297175317",
+"img": "photos/p/22799894.jpg"
 },
 {
 "id": 22799898,
@@ -1154,6 +1181,20 @@
 "need": "",
 "price": 25,
 "stock": 1
+},
+{
+"id": 23429147,
+"brand": "Alfaparf Milano",
+"name": "Nutritive Mask",
+"name_ru": "Питательная маска",
+"dept": "hair",
+"vol": "250 ml",
+"type": "mask",
+"need": "",
+"price": 55,
+"stock": 1,
+"barcode": "8022297064277",
+"img": "photos/p/23429147.jpg"
 },
 {
 "id": 23429152,
@@ -3398,19 +3439,6 @@
 "barcode": "5056446643849"
 },
 {
-"id": 26098977,
-"brand": "Patrick Ta",
-"name": "Major Headlines Crème & Powder Blush Duo Mini — She Goes to the Gym",
-"name_ru": "Мини-дуо румян (крем + пудра) She Goes to the Gym",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 140,
-"stock": 1,
-"barcode": "843628140617"
-},
-{
 "id": 26099262,
 "brand": "Huda Beauty",
 "name": "Easy Bake Loose Baking & Setting Powder Mini — Ube Birthday Cake",
@@ -3592,6 +3620,19 @@
 "barcode": "716170322858"
 },
 {
+"id": 26150734,
+"brand": "Wella",
+"name": "Wella color brilliance shampoo",
+"name_ru": null,
+"dept": "body",
+"vol": "300 ml",
+"type": "shampoo",
+"need": "",
+"price": 85,
+"stock": 1,
+"barcode": "4064666339221"
+},
+{
 "id": 14176858,
 "brand": "GIGI",
 "name": "Aroma Essence Soap for Sensitive Skin",
@@ -3617,33 +3658,6 @@
 "stock": 1,
 "barcode": "7290003568215",
 "img": "photos/p/14176859.jpg"
-},
-{
-"id": 14176869,
-"brand": "GIGI",
-"name": "Vitamin E Eye Zone Cream",
-"name_ru": "Крем для кожи вокруг глаз с витамином E",
-"dept": "face",
-"vol": "50 ml",
-"type": "eye",
-"need": "antiage",
-"price": 150,
-"stock": 1,
-"barcode": "7290003568536"
-},
-{
-"id": 14176870,
-"brand": "GIGI",
-"name": "Vitamin E Moisturizer SPF 20 for Dry Skin",
-"name_ru": "Увлажняющий крем с витамином E для сухой кожи SPF 20",
-"dept": "face",
-"vol": "50 ml",
-"type": "cream",
-"need": "dry",
-"price": 180,
-"stock": 1,
-"barcode": "7290003568451",
-"img": "photos/p/14176870.jpg"
 },
 {
 "id": 14176882,
@@ -9026,7 +9040,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 145,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637059019",
 "img": "photos/p/22369503.jpg",
 "alt_ids": [
@@ -9043,7 +9057,7 @@
 "type": "conditioner",
 "need": "color",
 "price": 215,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637059187",
 "img": "photos/p/22228789.jpg"
 },
@@ -9070,7 +9084,7 @@
 "type": "mask",
 "need": "color",
 "price": 220,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637059132",
 "img": "photos/p/22228821.jpg"
 },
@@ -9099,7 +9113,7 @@
 "type": "conditioner",
 "need": "color",
 "price": 240,
-"stock": 2,
+"stock": 1,
 "barcode": "3474637059101",
 "img": "photos/p/21928884.jpg"
 },
@@ -9113,7 +9127,7 @@
 "type": "leavein",
 "need": "color",
 "price": 190,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637059057",
 "img": "photos/p/21464445.jpg"
 },
