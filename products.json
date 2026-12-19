@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:42:28+00:00",
+"updated": "2026-12-19T17:18:59+00:00",
 "products": [
 {
 "id": 14082507,
@@ -681,7 +681,7 @@
 "type": "mask",
 "need": "",
 "price": 55,
-"stock": 3,
+"stock": 2,
 "barcode": "8022297064970",
 "img": "photos/p/22799752.jpg"
 },
@@ -695,7 +695,7 @@
 "type": "shampoo",
 "need": "",
 "price": 55,
-"stock": 2,
+"stock": 1,
 "barcode": "8022297064932"
 },
 {
@@ -3450,19 +3450,6 @@
 "price": 140,
 "stock": 1,
 "barcode": "6294018409175"
-},
-{
-"id": 26099283,
-"brand": "Prada Beauty",
-"name": "Prada Conceal Concealer — LN2",
-"name_ru": "Консилер Prada Conceal, оттенок LN2",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 220,
-"stock": 1,
-"barcode": "3614274422313"
 },
 {
 "id": 26099373,

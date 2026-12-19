@@ -10359,7 +10359,7 @@
 "barcode": "8022297064970",
 "category_id": 970451,
 "price": 55,
-"stock": 3,
+"stock": 2,
 "title": "ALFAPARF illumination mask"
 },
 "22799768": {
@@ -10367,7 +10367,7 @@
 "barcode": "8022297064932",
 "category_id": 970451,
 "price": 55,
-"stock": 2,
+"stock": 1,
 "title": "ALFAPARF illumination low shampoo"
 },
 "22799793": {
@@ -11007,7 +11007,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 996,
+"stock": 995,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11023,7 +11023,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 33,
+"stock": 32,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -12066,14 +12066,6 @@
 "stock": 1,
 "title": "Huda Beauty Baby Bake Ube Birthday Cake"
 },
-"26099283": {
-"article": "",
-"barcode": "3614274422313",
-"category_id": 594251,
-"price": 220,
-"stock": 1,
-"title": "Prada Conceal LN2"
-},
 "26099373": {
 "article": "",
 "barcode": "8057971188246",
@@ -12179,5 +12171,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-19T12:42:28+00:00"
+"updated": "2026-12-19T17:18:59+00:00"
 }
