@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T07:24:58+00:00",
+"updated": "2026-12-20T17:55:21+00:00",
 "products": [
 {
 "id": 14082507,
@@ -5458,7 +5458,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 55,
-"stock": 3,
+"stock": 2,
 "barcode": "6961136589798",
 "img": "https://mocheqi.ru/assets/images/135749942-1094699950992476-3064410060967038318-n-816x816.webp",
 "best": 9
@@ -5517,7 +5517,7 @@
 "type": "shampoo",
 "need": "oily",
 "price": 70,
-"stock": 4,
+"stock": 3,
 "barcode": "6961136589897",
 "img": "https://mocheqi.ru/assets/images/1m8a47091-696x854.webp"
 },
@@ -5659,7 +5659,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 60,
-"stock": 7,
+"stock": 6,
 "barcode": "6961136589972",
 "img": "https://mocheqi.ru/assets/images/217428027-917631778834596-6055637849160414582-n-816x816.webp",
 "best": 13
@@ -5758,7 +5758,7 @@
 "type": "mask",
 "need": "repair",
 "price": 120,
-"stock": 3,
+"stock": 2,
 "barcode": "6961136651624",
 "img": "https://mocheqi.ru/assets/images/1m8a4055.jpg1.webp"
 },
