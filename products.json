@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T17:18:59+00:00",
+"updated": "2026-12-20T05:44:05+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3608,10 +3608,10 @@
 },
 {
 "id": 26150734,
-"brand": "Wella",
-"name": "Wella color brilliance shampoo",
-"name_ru": null,
-"dept": "body",
+"brand": "Wella Professionals",
+"name": "Color Brilliance Shampoo 300 ml",
+"name_ru": "Шампунь для окрашенных волос Color Brilliance, 300 мл",
+"dept": "hair",
 "vol": "300 ml",
 "type": "shampoo",
 "need": "",
