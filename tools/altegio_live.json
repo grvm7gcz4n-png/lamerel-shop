@@ -9978,6 +9978,14 @@
 "stock": 3,
 "title": "Wella Eimi თერმოდამცავი სპრეი"
 },
+"14205659": {
+"article": "",
+"barcode": "8005610607221",
+"category_id": 644851,
+"price": 80,
+"stock": 1,
+"title": "Londa Velvet Oil lightweight oil"
+},
 "15045810": {
 "article": "",
 "barcode": "7290011521042",
@@ -11154,6 +11162,14 @@
 "stock": 2,
 "title": "L'Oreal Fix Anti Frizz"
 },
+"24953557": {
+"article": "",
+"barcode": "615908431209",
+"category_id": 594251,
+"price": 110,
+"stock": 1,
+"title": "TIGI Thickening Spray спрей для объема"
+},
 "24970378": {
 "article": "",
 "barcode": "4064666583259",
@@ -12171,5 +12187,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-20T01:56:54+00:00"
+"updated": "2026-12-20T07:24:57+00:00"
 }

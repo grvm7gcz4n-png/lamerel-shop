@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T05:44:05+00:00",
+"updated": "2026-12-20T07:24:58+00:00",
 "products": [
 {
 "id": 14082507,
@@ -40,6 +40,19 @@
 "stock": 3,
 "barcode": "8005610587530",
 "img": "https://images.openbeautyfacts.org/images/products/800/561/058/7530/front_en.3.400.jpg"
+},
+{
+"id": 14205659,
+"brand": "Londa",
+"name": "Londa Velvet Oil lightweight oil",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "oil",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "8005610607221"
 },
 {
 "id": 15045810,
@@ -1960,6 +1973,19 @@
 "stock": 2,
 "barcode": "30162822",
 "img": "photos/p/24953531.jpg"
+},
+{
+"id": 24953557,
+"brand": "Tigi",
+"name": "TIGI Thickening Spray спрей для объема",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "styling",
+"need": "",
+"price": 110,
+"stock": 1,
+"barcode": "615908431209"
 },
 {
 "id": 24970378,
