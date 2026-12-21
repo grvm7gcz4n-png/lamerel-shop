@@ -379,3 +379,5 @@
 26146887|Bobbi Brown|face|cleanser|Soothing Cleansing Oil 15 ml|Успокаивающее гидрофильное масло Soothing Cleansing Oil, 15 мл
 26146890|Bobbi Brown|face|cream|Vitamin Enriched Face Base 7 ml|Витаминная база под макияж Vitamin Enriched Face Base, 7 мл
 26150734|Wella Professionals|hair|shampoo|Color Brilliance Shampoo 300 ml|Шампунь для окрашенных волос Color Brilliance, 300 мл
+14205659|Londa Professional|hair|oil|Velvet Oil Lightweight Oil|Лёгкое масло для волос Velvet Oil
+24953557|TIGI|hair|styling|Thickening Spray|Спрей для объёма и уплотнения волос Thickening Spray

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T17:55:21+00:00",
+"updated": "2026-12-21T05:44:07+00:00",
 "products": [
 {
 "id": 14082507,
@@ -43,10 +43,10 @@
 },
 {
 "id": 14205659,
-"brand": "Londa",
-"name": "Londa Velvet Oil lightweight oil",
-"name_ru": null,
-"dept": "body",
+"brand": "Londa Professional",
+"name": "Velvet Oil Lightweight Oil",
+"name_ru": "Лёгкое масло для волос Velvet Oil",
+"dept": "hair",
 "vol": "",
 "type": "oil",
 "need": "",
@@ -1976,10 +1976,10 @@
 },
 {
 "id": 24953557,
-"brand": "Tigi",
-"name": "TIGI Thickening Spray спрей для объема",
-"name_ru": null,
-"dept": "body",
+"brand": "TIGI",
+"name": "Thickening Spray",
+"name_ru": "Спрей для объёма и уплотнения волос Thickening Spray",
+"dept": "hair",
 "vol": "",
 "type": "styling",
 "need": "",
