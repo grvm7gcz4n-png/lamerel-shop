@@ -661,7 +661,7 @@
 "barcode": "",
 "brand": "GIGI",
 "price": 130,
-"stock": 3,
+"stock": 4,
 "title": "SUN CARE SPF30 ცხ კანისთვის კრემი  75მლ"
 },
 "14179581": {
@@ -909,7 +909,7 @@
 "barcode": "",
 "brand": "GIGI",
 "price": 130,
-"stock": 2,
+"stock": 3,
 "title": "SUN CARE ულტრა მატენ. კრემი SPF 30 75მლ"
 },
 "15761208": {
@@ -5661,7 +5661,7 @@
 "barcode": "8720246240238",
 "brand": "Balmain",
 "price": 245,
-"stock": 1,
+"stock": 0,
 "title": "ბალმანი თმის აქსესუარი პრინსი ექსტ. პატ. ყავისფერი"
 },
 "22374618": {
@@ -8173,7 +8173,7 @@
 "barcode": "3474637240745",
 "brand": "Kérastase",
 "price": 155,
-"stock": 1,
+"stock": 0,
 "title": "K BLOND DISCOVERY SET"
 },
 "24515524": {
@@ -8181,7 +8181,7 @@
 "barcode": "3474637244361",
 "brand": "Kérastase",
 "price": 185,
-"stock": 1,
+"stock": 0,
 "title": "K PREMIERE DISCOVERY SET"
 },
 "24541292": {
@@ -8861,7 +8861,7 @@
 "barcode": "7290019465577",
 "brand": "GIGI",
 "price": 160,
-"stock": 5,
+"stock": 4,
 "title": "GIGI TEXSTURE dynamic day make up spf 30 light"
 },
 "25142819": {
@@ -9597,7 +9597,7 @@
 "barcode": "8004608293422",
 "brand": "Davines",
 "price": 75,
-"stock": 2,
+"stock": 1,
 "title": "davines nounou shampoo nutriente  250ml"
 },
 "25873653": {
@@ -10231,7 +10231,7 @@
 "barcode": "777444555",
 "category_id": 1045663,
 "price": 5,
-"stock": 61,
+"stock": 60,
 "title": "ხელჩანთა დიდი пакет большой"
 },
 "22085891": {
@@ -11007,7 +11007,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 995,
+"stock": 992,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11295,7 +11295,7 @@
 "barcode": "5056446655323",
 "category_id": 1065012,
 "price": 130,
-"stock": 2,
+"stock": 1,
 "title": "Charlotte tilbury glossy lip kit"
 },
 "25220633": {
@@ -11303,7 +11303,7 @@
 "barcode": "5907591500573",
 "category_id": 594251,
 "price": 12,
-"stock": 5,
+"stock": 3,
 "title": "Bubble Gum крем для солярий"
 },
 "25220639": {
@@ -11962,14 +11962,6 @@
 "stock": 1,
 "title": "Make up for ever 600 anywhere caffeine"
 },
-"26054733": {
-"article": "",
-"barcode": "3548752132855",
-"category_id": 594251,
-"price": 120,
-"stock": 1,
-"title": "Make up for ever 506 endless cacao"
-},
 "26054828": {
 "article": "",
 "barcode": "5056446658928",
@@ -12179,5 +12171,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-22T09:30:43+00:00"
+"updated": "2026-12-22T17:10:07+00:00"
 }
