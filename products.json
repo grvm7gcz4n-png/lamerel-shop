@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:08:08+00:00",
+"updated": "2026-12-22T09:30:44+00:00",
 "products": [
 {
 "id": 14082507,
@@ -1666,19 +1666,6 @@
 "stock": 1,
 "barcode": "4605319015613",
 "img": "photos/p/24367444.jpg"
-},
-{
-"id": 24387705,
-"brand": "Sun Luxe",
-"name": "Black Bronzer Tanning Cream",
-"name_ru": "Крем для солярия с бронзатором Black",
-"dept": "body",
-"vol": "",
-"type": "tanning",
-"need": "",
-"price": 50,
-"stock": 1,
-"barcode": "4640624280462"
 },
 {
 "id": 24415411,
@@ -3668,7 +3655,7 @@
 "type": "cleanser",
 "need": "acne",
 "price": 90,
-"stock": 1,
+"stock": 2,
 "barcode": "7290003568215",
 "img": "photos/p/14176859.jpg"
 },
@@ -3682,7 +3669,7 @@
 "type": "mask",
 "need": "acne",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443326"
 },
 {
@@ -3695,7 +3682,7 @@
 "type": "cleanser",
 "need": "sensitive",
 "price": 95,
-"stock": 1,
+"stock": 2,
 "barcode": "7290003568376"
 },
 {
@@ -3708,7 +3695,7 @@
 "type": "cream",
 "need": "antiage",
 "price": 180,
-"stock": 1,
+"stock": 2,
 "barcode": "7290011905057",
 "img": "photos/p/14178929.jpg"
 },
@@ -3722,7 +3709,7 @@
 "type": "cream",
 "need": "antiage",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443340",
 "img": "photos/p/14179054.jpg"
 },
@@ -3736,7 +3723,7 @@
 "type": "toner",
 "need": "bright",
 "price": 120,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443098"
 },
 {
@@ -3749,7 +3736,7 @@
 "type": "spf",
 "need": "acne",
 "price": 130,
-"stock": 2,
+"stock": 3,
 "img": "photos/p/14179551.jpg"
 },
 {
@@ -3762,7 +3749,7 @@
 "type": "kit",
 "need": "acne",
 "price": 300,
-"stock": 1,
+"stock": 2,
 "barcode": "7290016912562",
 "img": "photos/p/14179581.jpg"
 },
@@ -3776,7 +3763,7 @@
 "type": "cream",
 "need": "bright",
 "price": 140,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443081",
 "img": "photos/p/14179676.jpg"
 },
@@ -3790,7 +3777,7 @@
 "type": "cream",
 "need": "sensitive",
 "price": 250,
-"stock": 1,
+"stock": 2,
 "barcode": "7290011905583",
 "img": "photos/p/14179885.jpg"
 },
@@ -3804,7 +3791,7 @@
 "type": "cream",
 "need": "bright",
 "price": 190,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443029",
 "img": "photos/p/14179904.jpg"
 },
@@ -3818,7 +3805,7 @@
 "type": "cleanser",
 "need": "acne",
 "price": 120,
-"stock": 2,
+"stock": 4,
 "barcode": "7290015443203"
 },
 {
@@ -3831,7 +3818,7 @@
 "type": "serum",
 "need": "bright",
 "price": 240,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443074",
 "img": "photos/p/14180127.jpg"
 },
@@ -3845,7 +3832,7 @@
 "type": "mask",
 "need": "acne",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443227",
 "img": "photos/p/14802184.jpg"
 },
@@ -3859,7 +3846,7 @@
 "type": "spf",
 "need": "acne",
 "price": 130,
-"stock": 1
+"stock": 2
 },
 {
 "id": 18993892,
@@ -3926,7 +3913,7 @@
 "type": "serum",
 "need": "acne",
 "price": 100,
-"stock": 2,
+"stock": 4,
 "barcode": "7290016906509",
 "img": "photos/p/19970782.jpg"
 },
@@ -3981,7 +3968,7 @@
 "type": "cleanser",
 "need": "antiage",
 "price": 160,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221662",
 "img": "photos/p/21181932.jpg"
 },
@@ -4009,7 +3996,7 @@
 "type": "cream",
 "need": "acne",
 "price": 140,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443845",
 "img": "photos/p/21740447.jpg"
 },
@@ -4023,7 +4010,7 @@
 "type": "cleanser",
 "need": "sensitive",
 "price": 135,
-"stock": 1,
+"stock": 2,
 "barcode": "7290016931754"
 },
 {
@@ -4036,7 +4023,7 @@
 "type": "cream",
 "need": "acne",
 "price": 140,
-"stock": 2,
+"stock": 4,
 "barcode": "7290015443234",
 "img": "photos/p/21965207.jpg"
 },
@@ -4063,7 +4050,7 @@
 "type": "cream",
 "need": "antiage",
 "price": 160,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221556"
 },
 {
@@ -4076,7 +4063,7 @@
 "type": "cream",
 "need": "antiage",
 "price": 250,
-"stock": 1,
+"stock": 2,
 "barcode": "7290011905545"
 },
 {
@@ -4103,7 +4090,7 @@
 "type": "cleanser",
 "need": "dry",
 "price": 120,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221594"
 },
 {
@@ -4116,7 +4103,7 @@
 "type": "cream",
 "need": "bright",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443791",
 "img": "photos/p/22929640.jpg"
 },
@@ -4158,7 +4145,7 @@
 "type": "eye",
 "need": "antiage",
 "price": 230,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221082"
 },
 {
@@ -4252,7 +4239,7 @@
 "type": "cream",
 "need": "antiage",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221983",
 "img": "photos/p/25142642.jpg"
 },
@@ -4266,7 +4253,7 @@
 "type": "cream",
 "need": "acne",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465768",
 "img": "photos/p/25142649.jpg"
 },
@@ -4280,7 +4267,7 @@
 "type": "spf",
 "need": "",
 "price": 70,
-"stock": 1,
+"stock": 2,
 "img": "photos/p/25142666.jpg"
 },
 {
@@ -4293,7 +4280,7 @@
 "type": "cleanser",
 "need": "",
 "price": 50,
-"stock": 1,
+"stock": 2,
 "barcode": "7290018221198",
 "img": "photos/p/25142731.jpg"
 },
@@ -4307,7 +4294,7 @@
 "type": "cream",
 "need": "sensitive",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465775",
 "img": "photos/p/25142745.jpg"
 },
@@ -4334,7 +4321,7 @@
 "type": "eye",
 "need": "",
 "price": 170,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465119",
 "img": "photos/p/25142774.jpg"
 },
@@ -4348,7 +4335,7 @@
 "type": "cream",
 "need": "dry",
 "price": 150,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465096"
 },
 {
@@ -4361,7 +4348,7 @@
 "type": "spf",
 "need": "",
 "price": 160,
-"stock": 2,
+"stock": 5,
 "barcode": "7290019465577"
 },
 {
@@ -4374,7 +4361,7 @@
 "type": "cream",
 "need": "sensitive",
 "price": 60,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465102",
 "img": "photos/p/25142819.jpg"
 },
@@ -4388,7 +4375,7 @@
 "type": "peel",
 "need": "",
 "price": 75,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465546",
 "img": "photos/p/25142825.jpg"
 },
@@ -4416,7 +4403,7 @@
 "type": "spf",
 "need": "",
 "price": 125,
-"stock": 1,
+"stock": 2,
 "barcode": "7290016898422"
 },
 {
@@ -4484,7 +4471,7 @@
 "type": "cream",
 "need": "bright",
 "price": 145,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443012",
 "img": "photos/p/25681851.jpg"
 },
@@ -4498,7 +4485,7 @@
 "type": "cream",
 "need": "acne",
 "price": 150,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443036",
 "img": "photos/p/25895623.jpg"
 },
@@ -4512,7 +4499,7 @@
 "type": "toner",
 "need": "",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465355",
 "img": "photos/p/25895630.jpg"
 },
@@ -4539,7 +4526,7 @@
 "type": "mask",
 "need": "",
 "price": 180,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465485",
 "img": "photos/p/25895877.jpg"
 },
@@ -4553,7 +4540,7 @@
 "type": "serum",
 "need": "",
 "price": 180,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465126"
 },
 {
@@ -4566,7 +4553,7 @@
 "type": "toner",
 "need": "acne",
 "price": 160,
-"stock": 1,
+"stock": 2,
 "barcode": "7290015443210",
 "img": "photos/p/25895891.jpg"
 },
@@ -4580,7 +4567,7 @@
 "type": "serum",
 "need": "acne",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290019465911",
 "img": "photos/p/25895896.jpg"
 },
@@ -4594,7 +4581,7 @@
 "type": "peel",
 "need": "acne",
 "price": 150,
-"stock": 1,
+"stock": 2,
 "barcode": "7290016914580",
 "img": "photos/p/25895907.jpg"
 },
@@ -4608,7 +4595,7 @@
 "type": "toner",
 "need": "sensitive",
 "price": 130,
-"stock": 1,
+"stock": 2,
 "barcode": "7290011905606"
 },
 {
@@ -5502,7 +5489,7 @@
 "type": "shampoo",
 "need": "oily",
 "price": 55,
-"stock": 7,
+"stock": 6,
 "barcode": "6961136589880",
 "img": "https://mocheqi.ru/assets/images/1m8a47091-696x854.webp",
 "best": 19
