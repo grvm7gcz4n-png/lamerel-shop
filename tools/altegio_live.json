@@ -3725,7 +3725,7 @@
 "barcode": "3474637059101",
 "brand": "Kérastase",
 "price": 240,
-"stock": 1,
+"stock": 0,
 "title": "Kerastase CHROMA 210 ml პროცედურის"
 },
 "21928917": {
@@ -8109,7 +8109,7 @@
 "barcode": "3474637268466",
 "brand": "L'Oréal Professionnel",
 "price": 150,
-"stock": 1,
+"stock": 0,
 "title": "Vitamino Color Spectrum Mask 250ml"
 },
 "24468636": {
@@ -8122,9 +8122,9 @@
 },
 "24468638": {
 "article": "",
-"barcode": "3474637268527",
+"barcode": "3474637268510",
 "brand": "L'Oréal Professionnel",
-"price": 110,
+"price": 120,
 "stock": 0,
 "title": "Vitamino Color Spectrum Shampoo 300ml"
 },
@@ -9978,14 +9978,6 @@
 "stock": 3,
 "title": "Wella Eimi თერმოდამცავი სპრეი"
 },
-"14205659": {
-"article": "",
-"barcode": "8005610607221",
-"category_id": 644851,
-"price": 80,
-"stock": 1,
-"title": "Londa Velvet Oil lightweight oil"
-},
 "15045810": {
 "article": "",
 "barcode": "7290011521042",
@@ -10303,7 +10295,7 @@
 "barcode": "4045787935998",
 "category_id": 594251,
 "price": 65,
-"stock": 2,
+"stock": 1,
 "title": "OSiS Thrill  100მლ"
 },
 "22343924": {
@@ -11023,7 +11015,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 32,
+"stock": 31,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -11303,7 +11295,7 @@
 "barcode": "5907591500573",
 "category_id": 594251,
 "price": 12,
-"stock": 3,
+"stock": 2,
 "title": "Bubble Gum крем для солярий"
 },
 "25220639": {
@@ -11439,7 +11431,7 @@
 "barcode": "2000144820005",
 "category_id": 594251,
 "price": 160,
-"stock": 2,
+"stock": 3,
 "title": "Toplash"
 },
 "25408728": {
@@ -11519,7 +11511,7 @@
 "barcode": "5907591515515",
 "category_id": 594251,
 "price": 12,
-"stock": 5,
+"stock": 4,
 "title": "Mango tango accelerator"
 },
 "25492166": {
@@ -12171,5 +12163,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-23T07:59:07+00:00"
+"updated": "2026-12-23T15:30:34+00:00"
 }

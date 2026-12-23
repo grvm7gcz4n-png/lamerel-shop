@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:10:08+00:00",
+"updated": "2026-12-23T15:30:35+00:00",
 "products": [
 {
 "id": 14082507,
@@ -40,19 +40,6 @@
 "stock": 3,
 "barcode": "8005610587530",
 "img": "https://images.openbeautyfacts.org/images/products/800/561/058/7530/front_en.3.400.jpg"
-},
-{
-"id": 14205659,
-"brand": "Londa Professional",
-"name": "Velvet Oil Lightweight Oil",
-"name_ru": "Лёгкое масло для волос Velvet Oil",
-"dept": "hair",
-"vol": "",
-"type": "oil",
-"need": "",
-"price": 80,
-"stock": 1,
-"barcode": "8005610607221"
 },
 {
 "id": 15045810,
@@ -586,7 +573,7 @@
 "type": "styling",
 "need": "",
 "price": 65,
-"stock": 2,
+"stock": 1,
 "barcode": "4045787935998"
 },
 {
@@ -2199,7 +2186,7 @@
 "type": "tanning",
 "need": "",
 "price": 12,
-"stock": 3,
+"stock": 2,
 "barcode": "5907591500573",
 "img": "photos/p/25220633.jpg"
 },
@@ -2420,7 +2407,7 @@
 "type": "serum",
 "need": "",
 "price": 160,
-"stock": 2,
+"stock": 3,
 "barcode": "2000144820005",
 "img": "photos/p/25378057.jpg"
 },
@@ -2556,7 +2543,7 @@
 "type": "tanning",
 "need": "",
 "price": 12,
-"stock": 5,
+"stock": 4,
 "barcode": "5907591515515",
 "img": "photos/p/25486177.jpg",
 "best": 14
@@ -9100,7 +9087,7 @@
 "type": "conditioner",
 "need": "color",
 "price": 240,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637059101",
 "img": "photos/p/21928884.jpg"
 },
@@ -15159,7 +15146,7 @@
 "type": "mask",
 "need": "color",
 "price": 150,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637268466"
 },
 {
@@ -15171,9 +15158,9 @@
 "vol": "300 ml",
 "type": "shampoo",
 "need": "color",
-"price": 110,
+"price": 120,
 "stock": 0,
-"barcode": "3474637268527",
+"barcode": "3474637268510",
 "img": "photos/p/24468638.jpg"
 },
 {
