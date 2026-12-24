@@ -8085,7 +8085,7 @@
 "barcode": "3474637308728",
 "brand": "Kérastase",
 "price": 140,
-"stock": 1,
+"stock": 0,
 "title": "GLOSS ABSOLUT Shampoo 250ml"
 },
 "24468626": {
@@ -8141,7 +8141,7 @@
 "barcode": "3474637283421",
 "brand": "Kérastase",
 "price": 190,
-"stock": 1,
+"stock": 0,
 "title": "GLOSS ABSOLU Gloss Enhancing Conditioner"
 },
 "24497422": {
@@ -10255,7 +10255,7 @@
 "barcode": "777444555",
 "category_id": 1045663,
 "price": 5,
-"stock": 59,
+"stock": 58,
 "title": "ხელჩანთა დიდი пакет большой"
 },
 "22085891": {
@@ -12187,5 +12187,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-24T14:46:50+00:00"
+"updated": "2026-12-24T20:18:30+00:00"
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:46:50+00:00",
+"updated": "2026-12-24T20:18:30+00:00",
 "products": [
 {
 "id": 14082507,
@@ -10046,7 +10046,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 140,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637308728"
 },
 {
@@ -10085,7 +10085,7 @@
 "type": "conditioner",
 "need": "shine",
 "price": 190,
-"stock": 1,
+"stock": 0,
 "barcode": "3474637283421",
 "img": "photos/p/24469703.jpg"
 },
