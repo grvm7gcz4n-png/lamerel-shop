@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T15:30:35+00:00",
+"updated": "2026-12-24T14:46:50+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3270,19 +3270,6 @@
 "barcode": "3548752132879"
 },
 {
-"id": 26054828,
-"brand": "Charlotte Tilbury",
-"name": "Airbrush Flawless Setting Spray Mini 34 ml",
-"name_ru": "Спрей-фиксатор макияжа Airbrush, мини",
-"dept": "makeup",
-"vol": "34 ml",
-"type": "makeup",
-"need": "",
-"price": 110,
-"stock": 1,
-"barcode": "5056446658928"
-},
-{
 "id": 26054830,
 "brand": "Charlotte Tilbury",
 "name": "Advent Calendar 2026",
@@ -3634,6 +3621,60 @@
 "img": "photos/p/14176859.jpg"
 },
 {
+"id": 14176867,
+"brand": "GIGI",
+"name": "Lotus Beauty Cleansing Toner",
+"name_ru": "Очищающий тоник Lotus Beauty",
+"dept": "face",
+"vol": "250 ml",
+"type": "toner",
+"need": "",
+"price": 130,
+"stock": 1,
+"barcode": "7290011905286"
+},
+{
+"id": 14176869,
+"brand": "GIGI",
+"name": "Vitamin E Eye Zone Cream",
+"name_ru": "Крем для кожи вокруг глаз с витамином E",
+"dept": "face",
+"vol": "50 ml",
+"type": "eye",
+"need": "antiage",
+"price": 150,
+"stock": 1,
+"barcode": "7290003568536"
+},
+{
+"id": 14176870,
+"brand": "GIGI",
+"name": "Vitamin E Moisturizer SPF 20 for Dry Skin",
+"name_ru": "Увлажняющий крем с витамином E для сухой кожи SPF 20",
+"dept": "face",
+"vol": "50 ml",
+"type": "cream",
+"need": "dry",
+"price": 180,
+"stock": 1,
+"barcode": "7290003568451",
+"img": "photos/p/14176870.jpg"
+},
+{
+"id": 14176873,
+"brand": "GIGI",
+"name": "Vitamin E Soapless Soap pH 5.5",
+"name_ru": "Жидкое мыло с витамином E pH 5.5",
+"dept": "face",
+"vol": "",
+"type": "cleanser",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "7290018221006",
+"img": "photos/p/14176873.jpg"
+},
+{
 "id": 14176882,
 "brand": "GIGI",
 "name": "Nutri-Peptide Purifying Clay Mask",
@@ -3645,6 +3686,20 @@
 "price": 130,
 "stock": 2,
 "barcode": "7290015443326"
+},
+{
+"id": 14176883,
+"brand": "GIGI",
+"name": "Nutri-Peptide Eye Cream",
+"name_ru": "Крем для век Nutri-Peptide",
+"dept": "face",
+"vol": "20 ml",
+"type": "eye",
+"need": "antiage",
+"price": 120,
+"stock": 1,
+"barcode": "7290015443364",
+"img": "photos/p/14176883.jpg"
 },
 {
 "id": 14178841,
@@ -3660,6 +3715,33 @@
 "barcode": "7290003568376"
 },
 {
+"id": 14178892,
+"brand": "GIGI",
+"name": "RECOVERY SKIN CLEAR CLEANSER 250",
+"name_ru": null,
+"dept": "face",
+"vol": "250 ml",
+"type": "cleanser",
+"need": "",
+"price": 150,
+"stock": 1,
+"barcode": "7290016871173"
+},
+{
+"id": 14178915,
+"brand": "GIGI",
+"name": "Vitamin E Serum",
+"name_ru": "Сыворотка с витамином E",
+"dept": "face",
+"vol": "30 ml",
+"type": "serum",
+"need": "dry",
+"price": 180,
+"stock": 1,
+"barcode": "7290003568475",
+"img": "photos/p/14178915.jpg"
+},
+{
 "id": 14178929,
 "brand": "GIGI",
 "name": "Vitamin E Night Lifting Cream",
@@ -3672,6 +3754,19 @@
 "stock": 2,
 "barcode": "7290011905057",
 "img": "photos/p/14178929.jpg"
+},
+{
+"id": 14178939,
+"brand": "GIGI",
+"name": "VIT.E SPF 20 50",
+"name_ru": null,
+"dept": "face",
+"vol": "50 ml",
+"type": "spf",
+"need": "",
+"price": 180,
+"stock": 1,
+"barcode": "7290003568468"
 },
 {
 "id": 14179054,
@@ -3740,6 +3835,19 @@
 "stock": 2,
 "barcode": "7290015443081",
 "img": "photos/p/14179676.jpg"
+},
+{
+"id": 14179834,
+"brand": "GIGI",
+"name": "RECOVERY SPF30 50",
+"name_ru": null,
+"dept": "face",
+"vol": "50 ml",
+"type": "spf",
+"need": "",
+"price": 260,
+"stock": 1,
+"barcode": "7290011905569"
 },
 {
 "id": 14179885,
@@ -3975,6 +4083,33 @@
 "img": "photos/p/21740447.jpg"
 },
 {
+"id": 21785252,
+"brand": "GIGI",
+"name": "Ester C 200",
+"name_ru": null,
+"dept": "face",
+"vol": "200 ml",
+"type": "cream",
+"need": "",
+"price": 140,
+"stock": 1,
+"barcode": "7290015443241"
+},
+{
+"id": 21839988,
+"brand": "GIGI",
+"name": "New Age G4 Glow Up Serum",
+"name_ru": "Сыворотка для сияния New Age G4 Glow Up",
+"dept": "face",
+"vol": "30 ml",
+"type": "serum",
+"need": "bright",
+"price": 270,
+"stock": 1,
+"barcode": "7290018221303",
+"img": "photos/p/21839988.jpg"
+},
+{
 "id": 21872800,
 "brand": "GIGI",
 "name": "Acnon Mild Soap for Sensitive Skin",
@@ -4123,6 +4258,19 @@
 "barcode": "7290018221082"
 },
 {
+"id": 23260530,
+"brand": "GIGI",
+"name": "New Age G4 Night Cream",
+"name_ru": "Ночной крем New Age G4",
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "antiage",
+"price": 260,
+"stock": 1,
+"barcode": "7290018221495"
+},
+{
 "id": 23982649,
 "brand": "iS Clinical",
 "name": "Active Serum",
@@ -4204,6 +4352,20 @@
 "img": "photos/p/24655557.jpg"
 },
 {
+"id": 25142635,
+"brand": "GIGI",
+"name": "New Age G4 Day Cream SPF 20",
+"name_ru": "Дневной крем New Age G4 SPF 20",
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "antiage",
+"price": 250,
+"stock": 1,
+"barcode": "7290018221891",
+"img": "photos/p/25142635.jpg"
+},
+{
 "id": 25142642,
 "brand": "GIGI",
 "name": "Retin A Renewal Night Cream",
@@ -4230,6 +4392,20 @@
 "stock": 2,
 "barcode": "7290019465768",
 "img": "photos/p/25142649.jpg"
+},
+{
+"id": 25142655,
+"brand": "GIGI",
+"name": "New Age G4 Mega Oil Serum",
+"name_ru": "Масляная сыворотка New Age G4",
+"dept": "face",
+"vol": "",
+"type": "serum",
+"need": "antiage",
+"price": 110,
+"stock": 1,
+"barcode": "7290018221501",
+"img": "photos/p/25142655.jpg"
 },
 {
 "id": 25142666,
@@ -4473,7 +4649,7 @@
 "type": "toner",
 "need": "",
 "price": 130,
-"stock": 2,
+"stock": 3,
 "barcode": "7290019465355",
 "img": "photos/p/25895630.jpg"
 },
@@ -4558,6 +4734,19 @@
 "stock": 2,
 "barcode": "7290016914580",
 "img": "photos/p/25895907.jpg"
+},
+{
+"id": 26031956,
+"brand": "GIGI",
+"name": "Pdrn Pure Limited Edition Matrix Cream",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "",
+"price": 320,
+"stock": 1,
+"barcode": "7290020278098"
 },
 {
 "id": 26031958,
@@ -4675,6 +4864,45 @@
 "price": 195,
 "stock": 2,
 "barcode": "810866012884"
+},
+{
+"id": 26172835,
+"brand": "GIGI",
+"name": "Pdrn Pure Serum Lumine Limited Edition",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "serum",
+"need": "",
+"price": 360,
+"stock": 2,
+"barcode": "7290020278036"
+},
+{
+"id": 26172882,
+"brand": "GIGI",
+"name": "NEW AGE G4 neck decollete cream",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "",
+"price": 210,
+"stock": 1,
+"barcode": "7290018221105"
+},
+{
+"id": 26172979,
+"brand": "GIGI",
+"name": "Regenerative Duo Pdrn Exopure",
+"name_ru": null,
+"dept": "face",
+"vol": "",
+"type": "cream",
+"need": "",
+"price": 550,
+"stock": 1,
+"barcode": "7290020278159"
 },
 {
 "id": 25494550,
@@ -7740,7 +7968,7 @@
 "type": "styling",
 "need": "hold",
 "price": 85,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608252139",
 "img": "https://davines.ru/upload/iblock/b5a/wv6xg36i4qhlduhqkhmz7b4ks3ak9rbc.jpg"
 },
@@ -8846,7 +9074,7 @@
 "type": "shampoo",
 "need": "blonde",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636692170"
 },
 {
@@ -8873,7 +9101,7 @@
 "type": "shampoo",
 "need": "blonde",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636692231",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/669/2231/front_en.3.400.jpg"
 },
@@ -8998,7 +9226,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059002",
 "alt_ids": [
 20692166
@@ -9014,7 +9242,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059019",
 "img": "photos/p/22369503.jpg",
 "alt_ids": [
@@ -9031,7 +9259,7 @@
 "type": "conditioner",
 "need": "color",
 "price": 215,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059187",
 "img": "photos/p/22228789.jpg"
 },
@@ -9058,7 +9286,7 @@
 "type": "mask",
 "need": "color",
 "price": 220,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059132",
 "img": "photos/p/22228821.jpg"
 },
@@ -9087,7 +9315,7 @@
 "type": "conditioner",
 "need": "color",
 "price": 240,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059101",
 "img": "photos/p/21928884.jpg"
 },
@@ -9101,7 +9329,7 @@
 "type": "leavein",
 "need": "color",
 "price": 190,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637059057",
 "img": "photos/p/21464445.jpg"
 },
@@ -9414,7 +9642,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636400195",
 "img": "photos/p/21732548.jpg"
 },
@@ -9628,7 +9856,7 @@
 "type": "shampoo",
 "need": "hairloss",
 "price": 140,
-"stock": 1,
+"stock": 2,
 "barcode": "3474636857814",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/685/7814/front_es.3.400.jpg"
 },
@@ -9669,7 +9897,7 @@
 "type": "shampoo",
 "need": "hairloss",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636858033",
 "img": "photos/p/20692196.jpg"
 },
@@ -9958,7 +10186,7 @@
 "type": "shampoo",
 "need": "dry",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637154912"
 },
 {
@@ -9971,7 +10199,7 @@
 "type": "shampoo",
 "need": "dry",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637154943",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/715/4943/front_fr.3.400.jpg"
 },
@@ -9985,7 +10213,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 190,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637154981"
 },
 {
@@ -10229,7 +10457,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 145,
-"stock": 1,
+"stock": 2,
 "barcode": "3474636397945",
 "img": "https://images.openbeautyfacts.org/images/products/347/463/639/7945/front_en.3.400.jpg"
 },
@@ -10407,7 +10635,7 @@
 "type": "mask",
 "need": "repair",
 "price": 210,
-"stock": 0,
+"stock": 1,
 "barcode": "3474636397983"
 },
 {
@@ -10630,7 +10858,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637135690"
 },
 {
@@ -10643,7 +10871,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "barcode": "3474637135713"
 },
 {

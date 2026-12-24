@@ -485,7 +485,7 @@
 "barcode": "7290011905286",
 "brand": "GIGI",
 "price": 130,
-"stock": 0,
+"stock": 1,
 "title": "LOTUS BEAUTY გამწენდი ტონიკი 250მლ"
 },
 "14176869": {
@@ -493,7 +493,7 @@
 "barcode": "7290003568536",
 "brand": "GIGI",
 "price": 150,
-"stock": 0,
+"stock": 1,
 "title": "VIT E თვალის ირგვლივი კრემი 50მლ"
 },
 "14176870": {
@@ -501,7 +501,7 @@
 "barcode": "7290003568451",
 "brand": "GIGI",
 "price": 180,
-"stock": 0,
+"stock": 1,
 "title": "VIT.E  მატენიანებელი კრემი მშ. კან. SPF 20 50მლ"
 },
 "14176873": {
@@ -509,7 +509,7 @@
 "barcode": "7290018221006",
 "brand": "GIGI",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "title": "VIT.E თხ.საპონი  P.H.5.5"
 },
 "14176874": {
@@ -541,7 +541,7 @@
 "barcode": "7290015443364",
 "brand": "GIGI",
 "price": 120,
-"stock": 0,
+"stock": 1,
 "title": "NUTRI-PEPTIDE თვალის კრემი  20 მლ"
 },
 "14176884": {
@@ -589,7 +589,7 @@
 "barcode": "7290016871173",
 "brand": "GIGI",
 "price": 150,
-"stock": 0,
+"stock": 1,
 "title": "RECOVERY SKIN CLEAR CLEANSER გამწმენდი გელი 250მლ."
 },
 "14178915": {
@@ -597,7 +597,7 @@
 "barcode": "7290003568475",
 "brand": "GIGI",
 "price": 180,
-"stock": 0,
+"stock": 1,
 "title": "VIT.E შრატი 30 მლ."
 },
 "14178929": {
@@ -613,7 +613,7 @@
 "barcode": "7290003568468",
 "brand": "GIGI",
 "price": 180,
-"stock": 0,
+"stock": 1,
 "title": "VIT.E მატენიანებელი კრემი ცხ.კან.SPF 20 50მლ"
 },
 "14179054": {
@@ -693,7 +693,7 @@
 "barcode": "7290011905569",
 "brand": "GIGI",
 "price": 260,
-"stock": 0,
+"stock": 1,
 "title": "RECOVERY დღის კრემი SPF30   50მლ."
 },
 "14179885": {
@@ -1893,7 +1893,7 @@
 "barcode": "3474636857814",
 "brand": "Kérastase",
 "price": 140,
-"stock": 1,
+"stock": 2,
 "title": "ДЖЕНЕЗИС Шампунь-Ванна Гидра-Фортифант 250мл"
 },
 "20692163": {
@@ -1933,7 +1933,7 @@
 "barcode": "3474636858033",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "ДЖЕНЕЗИС Шампунь-Ванна Нутри-Фортифант 250мл"
 },
 "20692203": {
@@ -1941,7 +1941,7 @@
 "barcode": "3474636692170",
 "brand": "Kérastase",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "title": "К БЛОНД АБСОЛЮ ШВ Люмьер 250 мл"
 },
 "20692217": {
@@ -1949,7 +1949,7 @@
 "barcode": "3474636397983",
 "brand": "Kérastase",
 "price": 210,
-"stock": 0,
+"stock": 1,
 "title": "KER RES MSQ THERAPISTE 200ML VF62"
 },
 "20692227": {
@@ -2429,7 +2429,7 @@
 "barcode": "3474636397945",
 "brand": "Kérastase",
 "price": 145,
-"stock": 1,
+"stock": 2,
 "title": "KER RES BAIN FORCE ARCHI"
 },
 "21327942": {
@@ -2645,7 +2645,7 @@
 "barcode": "3474637059057",
 "brand": "Kérastase",
 "price": 190,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase Serum Chroma Thermique"
 },
 "21464452": {
@@ -2821,7 +2821,7 @@
 "barcode": "3474636692231",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase Bain Ultra Violet"
 },
 "21732546": {
@@ -2845,7 +2845,7 @@
 "barcode": "3474636400195",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase Discipline Bain shampoo"
 },
 "21740438": {
@@ -3101,7 +3101,7 @@
 "barcode": "7290015443241",
 "brand": "GIGI",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "title": "Ester C მსუბუქი გამწმენდი 200მლ"
 },
 "21785253": {
@@ -3245,7 +3245,7 @@
 "barcode": "7290018221303",
 "brand": "GIGI",
 "price": 270,
-"stock": 0,
+"stock": 1,
 "title": "NEW AGE G4 GLOW UP შრატი 30მლ"
 },
 "21847386": {
@@ -3629,7 +3629,7 @@
 "barcode": "8004608252139",
 "brand": "Davines",
 "price": 85,
-"stock": 2,
+"stock": 1,
 "title": "STRONG HAIRSPREY  თმის ძლიერი ფიქსაცია"
 },
 "21885781": {
@@ -3725,7 +3725,7 @@
 "barcode": "3474637059101",
 "brand": "Kérastase",
 "price": 240,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase CHROMA 210 ml პროცედურის"
 },
 "21928917": {
@@ -3749,7 +3749,7 @@
 "barcode": "30158368",
 "brand": "L'Oréal Professionnel",
 "price": 0,
-"stock": 0,
+"stock": 7,
 "title": "LOREAL matal detox 15 ml"
 },
 "21928920": {
@@ -5197,7 +5197,7 @@
 "barcode": "3474637059187",
 "brand": "Kérastase",
 "price": 215,
-"stock": 0,
+"stock": 1,
 "title": "Chroma Absolu sensitized or damaged color treated hair"
 },
 "22228810": {
@@ -5229,7 +5229,7 @@
 "barcode": "3474637059132",
 "brand": "Kérastase",
 "price": 220,
-"stock": 0,
+"stock": 1,
 "title": "Chroma Absolut deep filling masque system"
 },
 "22228822": {
@@ -5557,7 +5557,7 @@
 "barcode": "3474637154912",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "K NUTRITIVE BAIN SATIN 250ML VI60"
 },
 "22369501": {
@@ -5565,7 +5565,7 @@
 "barcode": "3474637059002",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "K CHROMA ABS BAIN LIM SF 250ML VD51"
 },
 "22369503": {
@@ -5573,7 +5573,7 @@
 "barcode": "3474637059019",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "K CHROMA ABS BAIN OPA SF 250ML VD50"
 },
 "22374313": {
@@ -6013,7 +6013,7 @@
 "barcode": "3474637154981",
 "brand": "Kérastase",
 "price": 190,
-"stock": 0,
+"stock": 1,
 "title": "NUTRITIVE Ultra light conditioner"
 },
 "22660926": {
@@ -6045,7 +6045,7 @@
 "barcode": "3474637154943",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "NUTRITIVE high nutrition rich shampoo"
 },
 "22661016": {
@@ -6685,7 +6685,7 @@
 "barcode": "7290018221495",
 "brand": "GIGI",
 "price": 260,
-"stock": 0,
+"stock": 1,
 "title": "GIGI Night Cream G4"
 },
 "23287243": {
@@ -6709,7 +6709,7 @@
 "barcode": "3474637135690",
 "brand": "Kérastase",
 "price": 145,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase symbiose moisturizing anti-dandruf cellular shampoo 250ml"
 },
 "23307494": {
@@ -6741,7 +6741,7 @@
 "barcode": "3474637135713",
 "brand": "Kérastase",
 "price": 140,
-"stock": 0,
+"stock": 1,
 "title": "Kerastase symbiose purifying anti-dandruff cellular shampoo"
 },
 "23307509": {
@@ -8757,7 +8757,7 @@
 "barcode": "7290018221891",
 "brand": "GIGI",
 "price": 250,
-"stock": 0,
+"stock": 1,
 "title": "GIGI NEW AGE G4 day cream spf-20"
 },
 "25142642": {
@@ -8781,7 +8781,7 @@
 "barcode": "7290018221501",
 "brand": "GIGI",
 "price": 110,
-"stock": 0,
+"stock": 1,
 "title": "GIGI NEW AGE G4 mega oil serum"
 },
 "25142666": {
@@ -9637,7 +9637,7 @@
 "barcode": "7290019465355",
 "brand": "GIGI",
 "price": 130,
-"stock": 2,
+"stock": 3,
 "title": "GIGI TEXSTURE lba toner"
 },
 "25895638": {
@@ -9749,7 +9749,7 @@
 "barcode": "7290020278098",
 "brand": "GIGI",
 "price": 320,
-"stock": 0,
+"stock": 1,
 "title": "Gigi pdrn pure limited edition matrix cream"
 },
 "26031958": {
@@ -9951,6 +9951,38 @@
 "price": 0,
 "stock": 0,
 "title": "KEUNE Cream Developer 6% 20 vol 1000 ml"
+},
+"26172835": {
+"article": "",
+"barcode": "7290020278036",
+"brand": "GIGI",
+"price": 360,
+"stock": 2,
+"title": "Gigi pdrn pure  serum lumine limited edition"
+},
+"26172882": {
+"article": "",
+"barcode": "7290018221105",
+"brand": "GIGI",
+"price": 210,
+"stock": 1,
+"title": "GIGI NEW AGE G4 neck decollete cream"
+},
+"26172979": {
+"article": "",
+"barcode": "7290020278159",
+"brand": "GIGI",
+"price": 550,
+"stock": 1,
+"title": "GIGI regenerative duo pdrn exopure"
+},
+"26173204": {
+"article": "",
+"barcode": "",
+"brand": "Kérastase",
+"price": 0,
+"stock": 7,
+"title": "пробник kerastase"
 }
 },
 "other": {
@@ -10223,7 +10255,7 @@
 "barcode": "777444555",
 "category_id": 1045663,
 "price": 5,
-"stock": 60,
+"stock": 59,
 "title": "ხელჩანთა დიდი пакет большой"
 },
 "22085891": {
@@ -10999,7 +11031,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 992,
+"stock": 990,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11954,14 +11986,6 @@
 "stock": 1,
 "title": "Make up for ever 600 anywhere caffeine"
 },
-"26054828": {
-"article": "",
-"barcode": "5056446658928",
-"category_id": 1065012,
-"price": 110,
-"stock": 1,
-"title": "Charlotte Tilbury Mini Airbrush Flawless Setting Spray 34ml"
-},
 "26054830": {
 "article": "",
 "barcode": "5056446661645",
@@ -12163,5 +12187,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-24T07:02:23+00:00"
+"updated": "2026-12-24T14:46:50+00:00"
 }
