@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T20:18:30+00:00",
+"updated": "2026-12-25T05:44:12+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3717,12 +3717,12 @@
 {
 "id": 14178892,
 "brand": "GIGI",
-"name": "RECOVERY SKIN CLEAR CLEANSER 250",
-"name_ru": null,
+"name": "Recovery Skin Clear Cleanser",
+"name_ru": "Очищающий гель Recovery Skin Clear",
 "dept": "face",
 "vol": "250 ml",
 "type": "cleanser",
-"need": "",
+"need": "sensitive",
 "price": 150,
 "stock": 1,
 "barcode": "7290016871173"
@@ -3758,11 +3758,11 @@
 {
 "id": 14178939,
 "brand": "GIGI",
-"name": "VIT.E SPF 20 50",
-"name_ru": null,
+"name": "Vitamin E Moisturizer SPF 20 for Oily Skin",
+"name_ru": "Увлажняющий крем с витамином E для жирной кожи SPF 20",
 "dept": "face",
 "vol": "50 ml",
-"type": "spf",
+"type": "cream",
 "need": "",
 "price": 180,
 "stock": 1,
@@ -3839,12 +3839,12 @@
 {
 "id": 14179834,
 "brand": "GIGI",
-"name": "RECOVERY SPF30 50",
-"name_ru": null,
+"name": "Recovery Day Cream SPF 30",
+"name_ru": "Дневной крем Recovery SPF 30",
 "dept": "face",
 "vol": "50 ml",
-"type": "spf",
-"need": "",
+"type": "cream",
+"need": "sensitive",
 "price": 260,
 "stock": 1,
 "barcode": "7290011905569"
@@ -4085,12 +4085,12 @@
 {
 "id": 21785252,
 "brand": "GIGI",
-"name": "Ester C 200",
-"name_ru": null,
+"name": "Ester C Mild Cleanser",
+"name_ru": "Мягкий очищающий гель Ester C",
 "dept": "face",
 "vol": "200 ml",
-"type": "cream",
-"need": "",
+"type": "cleanser",
+"need": "bright",
 "price": 140,
 "stock": 1,
 "barcode": "7290015443241"
@@ -4738,12 +4738,12 @@
 {
 "id": 26031956,
 "brand": "GIGI",
-"name": "Pdrn Pure Limited Edition Matrix Cream",
-"name_ru": null,
+"name": "PDRN Pure Matrix Cream (Limited Edition)",
+"name_ru": "Крем PDRN Pure Matrix, лимитированный выпуск",
 "dept": "face",
 "vol": "",
 "type": "cream",
-"need": "",
+"need": "antiage",
 "price": 320,
 "stock": 1,
 "barcode": "7290020278098"
@@ -4868,12 +4868,12 @@
 {
 "id": 26172835,
 "brand": "GIGI",
-"name": "Pdrn Pure Serum Lumine Limited Edition",
-"name_ru": null,
+"name": "PDRN Pure Lumine Serum (Limited Edition)",
+"name_ru": "Сыворотка PDRN Pure Lumine, лимитированный выпуск",
 "dept": "face",
 "vol": "",
 "type": "serum",
-"need": "",
+"need": "bright",
 "price": 360,
 "stock": 2,
 "barcode": "7290020278036"
@@ -4881,12 +4881,12 @@
 {
 "id": 26172882,
 "brand": "GIGI",
-"name": "NEW AGE G4 neck decollete cream",
-"name_ru": null,
+"name": "New Age G4 Neck & Décolleté Cream",
+"name_ru": "Крем для шеи и зоны декольте New Age G4",
 "dept": "face",
 "vol": "",
 "type": "cream",
-"need": "",
+"need": "antiage",
 "price": 210,
 "stock": 1,
 "barcode": "7290018221105"
@@ -4894,12 +4894,12 @@
 {
 "id": 26172979,
 "brand": "GIGI",
-"name": "Regenerative Duo Pdrn Exopure",
-"name_ru": null,
+"name": "PDRN ExoPure Regenerative Duo",
+"name_ru": "Регенерирующий дуэт PDRN ExoPure",
 "dept": "face",
 "vol": "",
-"type": "cream",
-"need": "",
+"type": "kit",
+"need": "antiage",
 "price": 550,
 "stock": 1,
 "barcode": "7290020278159"

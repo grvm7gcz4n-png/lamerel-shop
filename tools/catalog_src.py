@@ -1805,3 +1805,15 @@ RU.update({
 FACE.update({
  25500639:('Sun Care Defense Spray SPF 50','spf','','Солнцезащитный спрей Sun Care Defense SPF 50'),
 })
+
+# Новинки 25.12.2026
+FACE.update({
+ 14178892:('Recovery Skin Clear Cleanser','cleanser','sensitive','Очищающий гель Recovery Skin Clear'),
+ 14178939:('Vitamin E Moisturizer SPF 20 for Oily Skin','cream','','Увлажняющий крем с витамином E для жирной кожи SPF 20'),
+ 14179834:('Recovery Day Cream SPF 30','cream','sensitive','Дневной крем Recovery SPF 30'),
+ 21785252:('Ester C Mild Cleanser','cleanser','bright','Мягкий очищающий гель Ester C'),
+ 26031956:('PDRN Pure Matrix Cream (Limited Edition)','cream','antiage','Крем PDRN Pure Matrix, лимитированный выпуск'),
+ 26172835:('PDRN Pure Lumine Serum (Limited Edition)','serum','bright','Сыворотка PDRN Pure Lumine, лимитированный выпуск'),
+ 26172882:('New Age G4 Neck & Décolleté Cream','cream','antiage','Крем для шеи и зоны декольте New Age G4'),
+ 26172979:('PDRN ExoPure Regenerative Duo','kit','antiage','Регенерирующий дуэт PDRN ExoPure'),
+})
