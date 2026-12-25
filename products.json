@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:44:12+00:00",
+"updated": "2026-12-25T14:08:21+00:00",
 "products": [
 {
 "id": 14082507,
@@ -306,20 +306,6 @@
 "img": "photos/p/21908629.jpg"
 },
 {
-"id": 21908639,
-"brand": "pHformula",
-"name": "M.E.L.A. Concentrated Corrective",
-"name_ru": "Корректирующий концентрат от пигментации M.E.L.A.",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "",
-"price": 180,
-"stock": 1,
-"barcode": "8436538411483",
-"img": "photos/p/21908639.jpg"
-},
-{
 "id": 21908655,
 "brand": "pHformula",
 "name": "U.V. Protect SPF 30+",
@@ -564,19 +550,6 @@
 "img": "photos/p/22296047.jpg"
 },
 {
-"id": 22343923,
-"brand": "Schwarzkopf Professional",
-"name": "OSiS+ Thrill Fibre Gum",
-"name_ru": "Текстурирующая паста OSiS+ Thrill",
-"dept": "hair",
-"vol": "100 ml",
-"type": "styling",
-"need": "",
-"price": 65,
-"stock": 1,
-"barcode": "4045787935998"
-},
-{
 "id": 22343924,
 "brand": "Schwarzkopf Professional",
 "name": "Mini Paddle Brush Wooden",
@@ -625,7 +598,7 @@
 "type": "styling",
 "need": "",
 "price": 75,
-"stock": 3,
+"stock": 2,
 "barcode": "4045787999525",
 "img": "photos/p/22796179.jpg"
 },
@@ -3078,19 +3051,6 @@
 "price": 75,
 "stock": 9,
 "barcode": "7640123857025"
-},
-{
-"id": 25951353,
-"brand": "Toplash",
-"name": "Eyelash Serum XS",
-"name_ru": "Сыворотка для роста ресниц XS",
-"dept": "face",
-"vol": "",
-"type": "serum",
-"need": "",
-"price": 110,
-"stock": 1,
-"barcode": "2037696999309"
 },
 {
 "id": 25973262,

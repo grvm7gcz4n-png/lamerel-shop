@@ -10162,14 +10162,6 @@
 "stock": 3,
 "title": "pHformula V.I.T.A  C  50 Zml"
 },
-"21908639": {
-"article": "",
-"barcode": "8436538411483",
-"category_id": 921876,
-"price": 180,
-"stock": 1,
-"title": "pH Formula MELA concentrated corrective"
-},
 "21908655": {
 "article": "",
 "barcode": "8436538411094",
@@ -10322,14 +10314,6 @@
 "stock": 1,
 "title": "Perfume Gift Set - Ayurvedic Perfume + Travel Spray"
 },
-"22343923": {
-"article": "",
-"barcode": "4045787935998",
-"category_id": 594251,
-"price": 65,
-"stock": 1,
-"title": "OSiS Thrill  100მლ"
-},
 "22343924": {
 "article": "",
 "barcode": "4045787817201",
@@ -10359,7 +10343,7 @@
 "barcode": "4045787999525",
 "category_id": 594251,
 "price": 75,
-"stock": 3,
+"stock": 2,
 "title": "osis dust it 10gr"
 },
 "22799741": {
@@ -11866,14 +11850,6 @@
 "stock": 9,
 "title": "Mila Dopiz Concentrate (assortiment)"
 },
-"25951353": {
-"article": "",
-"barcode": "2037696999309",
-"category_id": 594251,
-"price": 110,
-"stock": 1,
-"title": "Toplash Xs"
-},
 "25973262": {
 "article": "",
 "barcode": "",
@@ -12187,5 +12163,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-25T06:25:59+00:00"
+"updated": "2026-12-25T14:08:20+00:00"
 }
