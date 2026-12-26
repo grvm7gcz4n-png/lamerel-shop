@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:45:27+00:00",
+"updated": "2026-12-26T10:14:24+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3230,19 +3230,6 @@
 "barcode": "3548752132879"
 },
 {
-"id": 26054830,
-"brand": "Charlotte Tilbury",
-"name": "Advent Calendar 2026",
-"name_ru": "Адвент-календарь 2026",
-"dept": "gifts",
-"vol": "",
-"type": "kit",
-"need": "",
-"price": 950,
-"stock": 1,
-"barcode": "5056446661645"
-},
-{
 "id": 26055318,
 "brand": "Balmain",
 "name": "Hair Perfume Ginger 1974",
@@ -5607,7 +5594,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 55,
-"stock": 2,
+"stock": 0,
 "barcode": "6961136589798",
 "img": "https://mocheqi.ru/assets/images/135749942-1094699950992476-3064410060967038318-n-816x816.webp",
 "best": 9
