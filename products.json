@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:26:26+00:00",
+"updated": "2026-12-27T16:35:31+00:00",
 "products": [
 {
 "id": 14082507,
@@ -37,7 +37,7 @@
 "type": "styling",
 "need": "",
 "price": 80,
-"stock": 3,
+"stock": 2,
 "barcode": "8005610587530",
 "img": "https://images.openbeautyfacts.org/images/products/800/561/058/7530/front_en.3.400.jpg"
 },
@@ -2339,7 +2339,7 @@
 "type": "makeup",
 "need": "",
 "price": 130,
-"stock": 2,
+"stock": 1,
 "barcode": "5056446653305"
 },
 {
@@ -2516,7 +2516,7 @@
 "type": "tanning",
 "need": "",
 "price": 12,
-"stock": 4,
+"stock": 3,
 "barcode": "5907591515515",
 "img": "photos/p/25486177.jpg",
 "best": 14
@@ -6077,7 +6077,7 @@
 "type": "mask",
 "need": "scalp",
 "price": 35,
-"stock": 4,
+"stock": 3,
 "barcode": "8004608258179",
 "img": "https://davines.ru/upload/iblock/e09/4vw28ukcbab6gg7ttaxjr46ez4or98i2.jpg"
 },
@@ -6549,7 +6549,7 @@
 "type": "shampoo",
 "need": "oily",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608279327",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-71345-rebalancing-shampoo-250ml-8004608279327-1.jpg?v=1790860232"
 },
@@ -14688,7 +14688,7 @@
 "type": "shampoo",
 "need": "color",
 "price": 130,
-"stock": 1,
+"stock": 0,
 "barcode": "30158078",
 "img": "photos/p/21732547.jpg"
 },

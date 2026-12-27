@@ -2773,7 +2773,7 @@
 "barcode": "8004608258179",
 "brand": "Davines",
 "price": 35,
-"stock": 4,
+"stock": 3,
 "title": "Davines Purity Circle"
 },
 "21723313": {
@@ -2837,7 +2837,7 @@
 "barcode": "30158078",
 "brand": "L'Oréal Professionnel",
 "price": 130,
-"stock": 1,
+"stock": 0,
 "title": "L'Oreal Metal Detox Shampoo"
 },
 "21732548": {
@@ -9621,7 +9621,7 @@
 "barcode": "8004608279327",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "title": "davines rebalansing shampoo   250ml"
 },
 "25895623": {
@@ -10007,7 +10007,7 @@
 "barcode": "8005610587530",
 "category_id": 728171,
 "price": 80,
-"stock": 3,
+"stock": 2,
 "title": "Wella Eimi თერმოდამცავი სპრეი"
 },
 "15045810": {
@@ -11015,7 +11015,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 988,
+"stock": 987,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11423,7 +11423,7 @@
 "barcode": "5056446653305",
 "category_id": 995512,
 "price": 130,
-"stock": 2,
+"stock": 1,
 "title": "Charlotte Tilbury Pillow Talk Lip Kit Lip cheat and MATTE"
 },
 "25347743": {
@@ -11527,7 +11527,7 @@
 "barcode": "5907591515515",
 "category_id": 594251,
 "price": 12,
-"stock": 4,
+"stock": 3,
 "title": "Mango tango accelerator"
 },
 "25492166": {
@@ -12155,5 +12155,5 @@
 "title": "Wella color brilliance shampoo 300ml"
 }
 },
-"updated": "2026-12-27T09:36:39+00:00"
+"updated": "2026-12-27T16:35:31+00:00"
 }
