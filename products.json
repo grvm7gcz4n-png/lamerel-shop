@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T16:35:31+00:00",
+"updated": "2026-12-28T17:51:17+00:00",
 "products": [
 {
 "id": 14082507,
@@ -2106,7 +2106,7 @@
 "type": "accessory",
 "need": "",
 "price": 25,
-"stock": 2,
+"stock": 1,
 "best": 5
 },
 {
@@ -3152,19 +3152,6 @@
 "stock": 1
 },
 {
-"id": 26036951,
-"brand": "Wella Professionals",
-"name": "EIMI Ocean Spritz Salt Spray",
-"name_ru": "Солевой спрей EIMI Ocean Spritz",
-"dept": "hair",
-"vol": "",
-"type": "styling",
-"need": "",
-"price": 70,
-"stock": 1,
-"barcode": "4064666898957"
-},
-{
 "id": 26046384,
 "brand": "Bobbi Brown",
 "name": "Sparkle Moonstone",
@@ -3539,6 +3526,32 @@
 "price": 85,
 "stock": 1,
 "barcode": "4064666339221"
+},
+{
+"id": 26181142,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury сердце pillow talk flawless pink",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 250,
+"stock": 1,
+"barcode": "5056446651868"
+},
+{
+"id": 26181199,
+"brand": "Charlotte",
+"name": "Charlotte Tilbury pillow talk velvet organiser makeup bag",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 300,
+"stock": 1,
+"barcode": "5056446668279"
 },
 {
 "id": 14176858,
@@ -5565,7 +5578,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 55,
-"stock": 2,
+"stock": 4,
 "barcode": "6961136589859",
 "img": "https://mocheqi.ru/assets/images/1m8a4702-1-696x860.webp",
 "best": 20
@@ -5594,7 +5607,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 55,
-"stock": 0,
+"stock": 4,
 "barcode": "6961136589798",
 "img": "https://mocheqi.ru/assets/images/135749942-1094699950992476-3064410060967038318-n-816x816.webp",
 "best": 9
@@ -5624,7 +5637,7 @@
 "type": "shampoo",
 "need": "scalp",
 "price": 60,
-"stock": 2,
+"stock": 3,
 "barcode": "6961136590152",
 "img": "https://mocheqi.ru/assets/images/1m8a1114-1-752x940.webp"
 },
@@ -5696,7 +5709,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "barcode": "6961136589910",
 "img": "https://mocheqi.ru/assets/images/122119534-263754561671986-3964089937847019640-n-816x985.webp"
 },
@@ -5724,7 +5737,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 55,
-"stock": 6,
+"stock": 8,
 "barcode": "6961136589941",
 "img": "https://mocheqi.ru/assets/images/1m8a5482-1.webp",
 "best": 25
@@ -5739,7 +5752,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 70,
-"stock": 5,
+"stock": 8,
 "barcode": "6961136589958",
 "img": "https://mocheqi.ru/assets/images/1m8a5482-1.webp"
 },
@@ -5833,13 +5846,13 @@
 "id": 24387707,
 "brand": "MOCHEQI",
 "name": "Collagen Nourishing Conditioner",
-"name_ru": "Питающий кондиционер с коллагеном",
+"name_ru": "Шампунь Охлаждающий Лед Mocheqi Musk с натуральным экстрактом МЯТЫ",
 "dept": "hair",
 "vol": "738 ml",
 "type": "conditioner",
 "need": "dry",
 "price": 90,
-"stock": 0,
+"stock": 3,
 "barcode": "6961136589811"
 },
 {
@@ -5908,7 +5921,7 @@
 "type": "leavein",
 "need": "dry",
 "price": 60,
-"stock": 3,
+"stock": 6,
 "barcode": "6961136590183",
 "img": "https://mocheqi.ru/assets/images/photo-2024-02-03-16-11-23-1074x1032.webp",
 "best": 8
@@ -5923,7 +5936,7 @@
 "type": "leavein",
 "need": "curls",
 "price": 55,
-"stock": 3,
+"stock": 6,
 "barcode": "6961136590176",
 "best": 15
 },
@@ -6359,7 +6372,7 @@
 "type": "kit",
 "need": "shine",
 "price": 145,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608290162"
 },
 {
@@ -7585,7 +7598,7 @@
 "type": "shampoo",
 "need": "",
 "price": 85,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608267034",
 "img": "https://davines.ru/upload/iblock/300/rx1z8a3qr9tnrzoug7m52n9svbv5f0yj.jpg"
 },
@@ -7599,7 +7612,7 @@
 "type": "leavein",
 "need": "",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "barcode": "8004608267041",
 "img": "https://davines.ru/upload/iblock/89f/th0v25uooy8kqun6j95n25ei6t07e4ra.jpg"
 },
@@ -7681,7 +7694,7 @@
 "type": "shampoo",
 "need": "",
 "price": 80,
-"stock": 1,
+"stock": 2,
 "barcode": "8004608280507",
 "img": "https://davines.ru/upload/iblock/155/ph2aklo5wah5eb450vd5so691tmqttnr.jpg"
 },

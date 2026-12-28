@@ -4341,7 +4341,7 @@
 "barcode": "8004608267034",
 "brand": "Davines",
 "price": 85,
-"stock": 1,
+"stock": 2,
 "title": "PASTA&LOVE SOFTENING SHAVING GEL . 200მლ"
 },
 "22099085": {
@@ -4349,7 +4349,7 @@
 "barcode": "8004608267041",
 "brand": "Davines",
 "price": 85,
-"stock": 0,
+"stock": 1,
 "title": "PASTA&LOVE AFTERSHAVE&MOISTURIZING CREAM. 100მლ"
 },
 "22099086": {
@@ -6141,7 +6141,7 @@
 "barcode": "8004608280507",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 2,
 "title": "PASTA&LOVE Hair beard body wash"
 },
 "22686980": {
@@ -7349,7 +7349,7 @@
 "barcode": "6961136590183",
 "brand": "MOCHEQI",
 "price": 60,
-"stock": 3,
+"stock": 6,
 "title": "LEAVE-IN Интенсивно-увлажняющая МАСКА для волос с гидролизованным коллагеном и маслом макадамии"
 },
 "24154773": {
@@ -7365,7 +7365,7 @@
 "barcode": "6961136590176",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 3,
+"stock": 6,
 "title": "LEAVE-IN Шёлковый формирующий КРЕМ для кудрявых волос MOCHEQI (несмываемый) 280 мл"
 },
 "24154775": {
@@ -7429,7 +7429,7 @@
 "barcode": "6961136589798",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 0,
+"stock": 4,
 "title": "Шампунь Охлаждающий Лёд с натуральным экстрактом МЯТЫ 318 мл"
 },
 "24154783": {
@@ -7461,7 +7461,7 @@
 "barcode": "6961136589859",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 2,
+"stock": 4,
 "title": "Шампунь Mocheqi Musk с натуральным экстрактом ИМБИРЯ 318 мл"
 },
 "24154787": {
@@ -7477,7 +7477,7 @@
 "barcode": "6961136590152",
 "brand": "MOCHEQI",
 "price": 60,
-"stock": 2,
+"stock": 3,
 "title": "Гель-шампунь для глубокой очистки кожи головы с МЕНТОЛОМ Mocheqi Musk 318 мл"
 },
 "24154789": {
@@ -7501,7 +7501,7 @@
 "barcode": "6961136589910",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "title": "Шампунь с гидролизованным кератином и маслом ЖОЖОБА 318 мл"
 },
 "24154794": {
@@ -7989,8 +7989,8 @@
 "barcode": "6961136589811",
 "brand": "MOCHEQI",
 "price": 90,
-"stock": 0,
-"title": "Питательный кондиционер с коллагеном 738 мл"
+"stock": 3,
+"title": "Шампунь Охлаждающий Лед Mocheqi Musk с натуральным экстрактом МЯТЫ 738ml"
 },
 "24402101": {
 "article": "",
@@ -8029,7 +8029,7 @@
 "barcode": "6961136589941",
 "brand": "MOCHEQI",
 "price": 55,
-"stock": 6,
+"stock": 8,
 "title": "Шампунь реконструирующий с маслом Арганы 318 мл"
 },
 "24447702": {
@@ -8037,7 +8037,7 @@
 "barcode": "6961136589958",
 "brand": "MOCHEQI",
 "price": 70,
-"stock": 5,
+"stock": 8,
 "title": "Шампунь реконструирующий с маслом Арганы 518 мл"
 },
 "24447718": {
@@ -8573,7 +8573,7 @@
 "barcode": "8004608290162",
 "brand": "Davines",
 "price": 145,
-"stock": 1,
+"stock": 0,
 "title": "BOX OI 2025"
 },
 "24926875": {
@@ -11015,7 +11015,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 987,
+"stock": 984,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11279,7 +11279,7 @@
 "barcode": "",
 "category_id": 995512,
 "price": 25,
-"stock": 2,
+"stock": 1,
 "title": "Balmain крабик-заколка маленькая თმის სამაგრი ზაკოლკა"
 },
 "25139375": {
@@ -11914,14 +11914,6 @@
 "stock": 1,
 "title": "chanel bag синяя косметичкаквадратная без цепочки"
 },
-"26036951": {
-"article": "",
-"barcode": "4064666898957",
-"category_id": 594251,
-"price": 70,
-"stock": 1,
-"title": "Wella ocean spritz salt spray"
-},
 "26046384": {
 "article": "",
 "barcode": "716170196657",
@@ -12153,7 +12145,23 @@
 "price": 85,
 "stock": 1,
 "title": "Wella color brilliance shampoo 300ml"
+},
+"26181142": {
+"article": "",
+"barcode": "5056446651868",
+"category_id": 1065012,
+"price": 250,
+"stock": 1,
+"title": "Charlotte Tilbury сердце pillow talk flawless pink"
+},
+"26181199": {
+"article": "",
+"barcode": "5056446668279",
+"category_id": 1065012,
+"price": 300,
+"stock": 1,
+"title": "Charlotte Tilbury  pillow talk velvet organiser makeup bag"
 }
 },
-"updated": "2026-12-28T07:13:45+00:00"
+"updated": "2026-12-28T17:51:16+00:00"
 }
