@@ -653,7 +653,7 @@
 "barcode": "7290015443098",
 "brand": "GIGI",
 "price": 120,
-"stock": 2,
+"stock": 1,
 "title": "ESTER C ბრინჯის ექს . ლოსიონი 50 მლ"
 },
 "14179551": {
@@ -1245,7 +1245,7 @@
 "barcode": "810866012860",
 "brand": "ZO Skin Health",
 "price": 160,
-"stock": 2,
+"stock": 1,
 "title": "ZEIN OBAGI Calming Toner pH Balancer"
 },
 "18993984": {
@@ -2261,7 +2261,7 @@
 "barcode": "8004608247630",
 "brand": "Davines",
 "price": 90,
-"stock": 6,
+"stock": 5,
 "title": "DENC OI შამპუნი"
 },
 "21180535": {
@@ -2453,7 +2453,7 @@
 "barcode": "8004608290322",
 "brand": "Davines",
 "price": 75,
-"stock": 1,
+"stock": 0,
 "title": "Melu Shampoo"
 },
 "21343290": {
@@ -2765,7 +2765,7 @@
 "barcode": "8004608258230",
 "brand": "Davines",
 "price": 35,
-"stock": 2,
+"stock": 1,
 "title": "Davines Renaissance Circle"
 },
 "21723306": {
@@ -3581,7 +3581,7 @@
 "barcode": "8004608290339",
 "brand": "Davines",
 "price": 85,
-"stock": 2,
+"stock": 1,
 "title": "MOMO კონდეციონერი 250 მლ"
 },
 "21885746": {
@@ -6797,7 +6797,7 @@
 "barcode": "8004608284390",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "title": "Curl Building Serum 250ml"
 },
 "23439721": {
@@ -7245,7 +7245,7 @@
 "barcode": "8057587040914",
 "brand": "Philip Martin's",
 "price": 90,
-"stock": 2,
+"stock": 1,
 "title": "PM_შამპუნი \"Maple Aqua Wash\" მშრალი თმის 320 მლ"
 },
 "24032797": {
@@ -7253,7 +7253,7 @@
 "barcode": "8057587040952",
 "brand": "Philip Martin's",
 "price": 70,
-"stock": 2,
+"stock": 1,
 "title": "PM_ნიღაბი \"Maple Aqua Rinse\" დამატენიანებელი 200 მლ"
 },
 "24087746": {
@@ -8804,7 +8804,7 @@
 "article": "",
 "barcode": "7290018221198",
 "brand": "GIGI",
-"price": 50,
+"price": 120,
 "stock": 2,
 "title": "GIGI AROMA ESSENCE ph balanced cleanser"
 },
@@ -9237,7 +9237,7 @@
 "barcode": "633911616338",
 "brand": "CHI",
 "price": 95,
-"stock": 2,
+"stock": 1,
 "title": "CHI Silk Infusion 59ml"
 },
 "25494368": {
@@ -10634,14 +10634,6 @@
 "stock": 2,
 "title": "თმის სამაგრი დიდი/Заколки крабики большие"
 },
-"23287217": {
-"article": "",
-"barcode": "8006060658047",
-"category_id": 594251,
-"price": 90,
-"stock": 1,
-"title": "Janeke Small Superbrush"
-},
 "23313479": {
 "article": "",
 "barcode": "3030050151732",
@@ -11015,7 +11007,7 @@
 "barcode": "",
 "category_id": 594251,
 "price": 3,
-"stock": 984,
+"stock": 982,
 "title": "ამერიკანო"
 },
 "24570403": {
@@ -11031,7 +11023,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 31,
+"stock": 26,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -11161,14 +11153,6 @@
 "price": 95,
 "stock": 2,
 "title": "L'Oreal Fix Anti Frizz"
-},
-"24953557": {
-"article": "",
-"barcode": "615908431209",
-"category_id": 594251,
-"price": 110,
-"stock": 1,
-"title": "TIGI Thickening Spray спрей для объема"
 },
 "24970378": {
 "article": "",
@@ -11922,14 +11906,6 @@
 "stock": 1,
 "title": "Bobbi Brown sparkle (moonstone)"
 },
-"26046405": {
-"article": "",
-"barcode": "716170303048",
-"category_id": 594251,
-"price": 150,
-"stock": 1,
-"title": "Bobbi Brown vitamin enriched fase base+ 15ml"
-},
 "26046416": {
 "article": "",
 "barcode": "716170025001",
@@ -12163,5 +12139,5 @@
 "title": "Charlotte Tilbury  pillow talk velvet organiser makeup bag"
 }
 },
-"updated": "2026-12-29T08:32:13+00:00"
+"updated": "2026-12-29T16:44:48+00:00"
 }

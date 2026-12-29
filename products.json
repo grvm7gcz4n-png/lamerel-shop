@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T05:44:10+00:00",
+"updated": "2026-12-29T16:44:49+00:00",
 "products": [
 {
 "id": 14082507,
@@ -1083,11 +1083,10 @@
 "type": "accessory",
 "need": "",
 "price": 55,
-"stock": 5,
+"stock": 4,
 "barcode": "8006060650065",
 "alt_ids": [
-23266809,
-23287217
+23266809
 ]
 },
 {
@@ -1920,19 +1919,6 @@
 "stock": 2,
 "barcode": "30162822",
 "img": "photos/p/24953531.jpg"
-},
-{
-"id": 24953557,
-"brand": "TIGI",
-"name": "Thickening Spray",
-"name_ru": "Спрей для объёма и уплотнения волос Thickening Spray",
-"dept": "hair",
-"vol": "",
-"type": "styling",
-"need": "",
-"price": 110,
-"stock": 1,
-"barcode": "615908431209"
 },
 {
 "id": 24970378,
@@ -3165,19 +3151,6 @@
 "barcode": "716170196657"
 },
 {
-"id": 26046405,
-"brand": "Bobbi Brown",
-"name": "Vitamin Enriched Face Base 15 ml",
-"name_ru": "Крем-основа под макияж Vitamin Enriched Face Base",
-"dept": "face",
-"vol": "15 ml",
-"type": "cream",
-"need": "",
-"price": 150,
-"stock": 1,
-"barcode": "716170303048"
-},
-{
 "id": 26046416,
 "brand": "Bobbi Brown",
 "name": "Extra Face Oil 30 ml",
@@ -3752,7 +3725,7 @@
 "type": "toner",
 "need": "bright",
 "price": 120,
-"stock": 2,
+"stock": 1,
 "barcode": "7290015443098"
 },
 {
@@ -3914,7 +3887,7 @@
 "type": "toner",
 "need": "sensitive",
 "price": 160,
-"stock": 2,
+"stock": 1,
 "barcode": "810866012860"
 },
 {
@@ -4389,7 +4362,7 @@
 "vol": "",
 "type": "cleanser",
 "need": "",
-"price": 50,
+"price": 120,
 "stock": 2,
 "barcode": "7290018221198",
 "img": "photos/p/25142731.jpg"
@@ -4995,7 +4968,7 @@
 "type": "serum",
 "need": "repair",
 "price": 95,
-"stock": 2,
+"stock": 1,
 "barcode": "633911616338"
 },
 {
@@ -6076,7 +6049,7 @@
 "type": "mask",
 "need": "repair",
 "price": 35,
-"stock": 2,
+"stock": 1,
 "barcode": "8004608258230",
 "img": "https://davines.ru/upload/iblock/c5e/ejvj1zq8cyjs7by20y2nopuxw0d4i2bl.jpg"
 },
@@ -6330,7 +6303,7 @@
 "type": "styling",
 "need": "curls",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608284390",
 "img": "https://davines.ru/upload/iblock/d07/umiayre28q0tsb2zkunh6rh4bq8n4o41.jpg"
 },
@@ -6456,7 +6429,7 @@
 "barcode": "8004608248965"
 },
 {
-"id": 21885745,
+"id": 25873611,
 "brand": "Davines",
 "name": "MOMO Conditioner",
 "name_ru": "Кондиционер для увлажнения MOMO",
@@ -6464,12 +6437,12 @@
 "vol": "250 ml",
 "type": "conditioner",
 "need": "dry",
-"price": 85,
-"stock": 3,
-"barcode": "8004608290339",
+"price": 80,
+"stock": 2,
+"barcode": "8004608276715",
 "img": "https://davines.ru/upload/iblock/107/h5qcvkrmp0smcqa1hdj0jv7ldqpq4zgn.jpg",
 "alt_ids": [
-25873611
+21885745
 ]
 },
 {
@@ -6674,7 +6647,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 90,
-"stock": 6,
+"stock": 5,
 "barcode": "8004608247630",
 "img": "https://davines.ru/upload/iblock/427/6h7g3l48bddx00zyuh0b09y1k1upvmr1.png",
 "best": 3
@@ -6689,7 +6662,7 @@
 "type": "shampoo",
 "need": "repair",
 "price": 75,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608290322",
 "img": "https://cdn.shopify.com/s/files/1/0052/8085/8198/files/Davines-70006UCL-MELU-SH-250ML-8004608301356-1.jpg?v=1777569340"
 },
@@ -8711,7 +8684,7 @@
 "type": "conditioner",
 "need": "dry",
 "price": 70,
-"stock": 2,
+"stock": 1,
 "barcode": "8057587040952"
 },
 {
@@ -8938,7 +8911,7 @@
 "type": "shampoo",
 "need": "dry",
 "price": 90,
-"stock": 2,
+"stock": 1,
 "barcode": "8057587040914",
 "alt_ids": [
 25260812
