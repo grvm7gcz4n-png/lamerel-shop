@@ -381,3 +381,5 @@
 26150734|Wella Professionals|hair|shampoo|Color Brilliance Shampoo 300 ml|Шампунь для окрашенных волос Color Brilliance, 300 мл
 14205659|Londa Professional|hair|oil|Velvet Oil Lightweight Oil|Лёгкое масло для волос Velvet Oil
 24953557|TIGI|hair|styling|Thickening Spray|Спрей для объёма и уплотнения волос Thickening Spray
+26181142|Charlotte Tilbury|gifts|kit|Pillow Talk Heart Flawless Pink|Сердце Pillow Talk Flawless Pink
+26181199|Charlotte Tilbury|style|bag|Pillow Talk Velvet Organiser Makeup Bag|Бархатная косметичка-органайзер Pillow Talk

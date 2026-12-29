@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:51:17+00:00",
+"updated": "2026-12-29T05:44:10+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3529,12 +3529,12 @@
 },
 {
 "id": 26181142,
-"brand": "Charlotte",
-"name": "Charlotte Tilbury сердце pillow talk flawless pink",
-"name_ru": null,
-"dept": "body",
+"brand": "Charlotte Tilbury",
+"name": "Pillow Talk Heart Flawless Pink",
+"name_ru": "Сердце Pillow Talk Flawless Pink",
+"dept": "gifts",
 "vol": "",
-"type": "leavein",
+"type": "kit",
 "need": "",
 "price": 250,
 "stock": 1,
@@ -3542,12 +3542,12 @@
 },
 {
 "id": 26181199,
-"brand": "Charlotte",
-"name": "Charlotte Tilbury pillow talk velvet organiser makeup bag",
-"name_ru": null,
-"dept": "body",
+"brand": "Charlotte Tilbury",
+"name": "Pillow Talk Velvet Organiser Makeup Bag",
+"name_ru": "Бархатная косметичка-органайзер Pillow Talk",
+"dept": "style",
 "vol": "",
-"type": "leavein",
+"type": "bag",
 "need": "",
 "price": 300,
 "stock": 1,
