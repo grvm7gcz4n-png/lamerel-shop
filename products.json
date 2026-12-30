@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:44:49+00:00",
+"updated": "2026-12-30T10:03:42+00:00",
 "products": [
 {
 "id": 14082507,
@@ -236,6 +236,45 @@
 "img": "https://cdn.shopify.com/s/files/1/0647/5540/0921/files/107_STYLE-FINISHER_CURL-CONTROL-MOUSSE_150mL_v3.jpg?v=1683622337"
 },
 {
+"id": 21759412,
+"brand": "La Sultane de Saba",
+"name": "Ayurvedic Oriental Body Scrub",
+"name_ru": "Скраб для тела «Аюрведа»",
+"dept": "body",
+"vol": "",
+"type": "peel",
+"need": "",
+"price": 220,
+"stock": 1,
+"barcode": "3760092236967"
+},
+{
+"id": 21759415,
+"brand": "La Sultane de Saba",
+"name": "Amber Vanilla Patchouli Body Lotion",
+"name_ru": "Лосьон для тела «Амбра, ваниль, пачули»",
+"dept": "body",
+"vol": "",
+"type": "lotion",
+"need": "",
+"price": 210,
+"stock": 2,
+"barcode": "3700448601230"
+},
+{
+"id": 21759416,
+"brand": "La Sultane de Saba",
+"name": "Amber Vanilla Patchouli Hand Cream",
+"name_ru": "Крем для рук «Амбра, ваниль, пачули»",
+"dept": "body",
+"vol": "",
+"type": "lotion",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "3700448601537"
+},
+{
 "id": 21787344,
 "brand": "WAHL",
 "name": "Mobile Shaver",
@@ -388,6 +427,19 @@
 "barcode": "8006060639435"
 },
 {
+"id": 21931009,
+"brand": "Creme",
+"name": "creme de douche shower crema",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "leavein",
+"need": "",
+"price": 135,
+"stock": 2,
+"barcode": "3700448606907"
+},
+{
 "id": 21944953,
 "brand": "Janeke",
 "name": "Superbrush The Original Small",
@@ -440,6 +492,19 @@
 "price": 70,
 "stock": 1,
 "barcode": "4045787669886"
+},
+{
+"id": 21992769,
+"brand": "La",
+"name": "La Sultane de Saba Body Lotion Senteur Musc Encens Rose",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 210,
+"stock": 1,
+"barcode": "3700448605993"
 },
 {
 "id": 22085891,
@@ -518,8 +583,21 @@
 "type": "lotion",
 "need": "",
 "price": 210,
-"stock": 1,
+"stock": 2,
 "barcode": "3700448601209"
+},
+{
+"id": 22260782,
+"brand": "La Sultane de Saba",
+"name": "Rose Body Lotion",
+"name_ru": "Лосьон для тела «Роза»",
+"dept": "body",
+"vol": "",
+"type": "lotion",
+"need": "",
+"price": 210,
+"stock": 2,
+"barcode": "3700448606075"
 },
 {
 "id": 22272630,
@@ -1116,6 +1194,19 @@
 "barcode": "3030050151732"
 },
 {
+"id": 23340319,
+"brand": "La Sultane de Saba",
+"name": "Orange Blossom Beauty Oil 50 ml",
+"name_ru": "Масло красоты «Цветок апельсина» 50 мл",
+"dept": "body",
+"vol": "50 ml",
+"type": "oil",
+"need": "",
+"price": 80,
+"stock": 1,
+"barcode": "3700448602435"
+},
+{
 "id": 23367778,
 "brand": "pHformula",
 "name": "Spot On Moisture Balance",
@@ -1506,6 +1597,19 @@
 "price": 180,
 "stock": 2,
 "barcode": "5056446620482"
+},
+{
+"id": 24068762,
+"brand": "Beauty",
+"name": "Beauty Oil - Ayurvedic Amber Vanilla Patchouli Fragrance",
+"name_ru": null,
+"dept": "body",
+"vol": "200 ml",
+"type": "oil",
+"need": "",
+"price": 250,
+"stock": 1,
+"barcode": "3760092230101"
 },
 {
 "id": 24068816,
@@ -1957,6 +2061,19 @@
 "price": 110,
 "stock": 1,
 "barcode": "4064666041476"
+},
+{
+"id": 25030928,
+"brand": "Lasultane",
+"name": "LaSultane de Saba Santeur Ambre Musk",
+"name_ru": null,
+"dept": "body",
+"vol": "",
+"type": "leavein",
+"need": "",
+"price": 195,
+"stock": 1,
+"barcode": "3700448601193"
 },
 {
 "id": 25107801,

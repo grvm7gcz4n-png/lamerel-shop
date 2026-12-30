@@ -10122,6 +10122,30 @@
 "stock": 1,
 "title": "Moroccanoil-ხვეული თმის ქაფი 150მლ"
 },
+"21759412": {
+"article": "",
+"barcode": "3760092236967",
+"category_id": 912953,
+"price": 220,
+"stock": 1,
+"title": "Commage Scrub Ayurvedique Oriental"
+},
+"21759415": {
+"article": "",
+"barcode": "3700448601230",
+"category_id": 912953,
+"price": 210,
+"stock": 2,
+"title": "Body Lotion Amber Vannila Patchouli"
+},
+"21759416": {
+"article": "",
+"barcode": "3700448601537",
+"category_id": 912953,
+"price": 80,
+"stock": 1,
+"title": "Moisturizing Hand Cream Amber Vanilla Patchouli"
+},
 "21787344": {
 "article": "",
 "barcode": "4015110008101",
@@ -10210,6 +10234,14 @@
 "stock": 1,
 "title": "JANEKE თმის ჯაგრისი Compact silicon hairbrush"
 },
+"21931009": {
+"article": "",
+"barcode": "3700448606907",
+"category_id": 912953,
+"price": 135,
+"stock": 2,
+"title": "creme de douche shower crema 200 ml"
+},
 "21944953": {
 "article": "",
 "barcode": "8006060650218",
@@ -10249,6 +10281,14 @@
 "price": 5,
 "stock": 57,
 "title": "ხელჩანთა დიდი пакет большой"
+},
+"21992769": {
+"article": "",
+"barcode": "3700448605993",
+"category_id": 912953,
+"price": 210,
+"stock": 1,
+"title": "La Sultane de Saba Body Lotion Senteur Musc Encens Rose"
 },
 "22085891": {
 "article": "",
@@ -10295,8 +10335,16 @@
 "barcode": "3700448601209",
 "category_id": 912953,
 "price": 210,
-"stock": 1,
+"stock": 2,
 "title": "Body Lotion - Lotus and Frangipani Flower - Journey to Bali - 200ml / 6.8 Fl Oz"
+},
+"22260782": {
+"article": "",
+"barcode": "3700448606075",
+"category_id": 912953,
+"price": 210,
+"stock": 2,
+"title": "Body Lotion - Rose - Journey to the route of Delights"
 },
 "22272630": {
 "article": "",
@@ -10642,6 +10690,14 @@
 "stock": 1,
 "title": "BabylissPRO Advanced Curl curling iron"
 },
+"23340319": {
+"article": "",
+"barcode": "3700448602435",
+"category_id": 912953,
+"price": 80,
+"stock": 1,
+"title": "Beauty Oil Orange Blossom 50ml"
+},
 "23367778": {
 "article": "",
 "barcode": "8436538412701",
@@ -10881,6 +10937,14 @@
 "price": 180,
 "stock": 2,
 "title": "CHarlotte TIlbury Pillow Talk MakeUP Bag косметичка"
+},
+"24068762": {
+"article": "",
+"barcode": "3760092230101",
+"category_id": 912953,
+"price": 250,
+"stock": 1,
+"title": "Beauty Oil 200ml - Ayurvedic Amber Vanilla Patchouli Fragrance"
 },
 "24068816": {
 "article": "",
@@ -11177,6 +11241,14 @@
 "price": 110,
 "stock": 1,
 "title": "Wella Oil Reflections Light"
+},
+"25030928": {
+"article": "",
+"barcode": "3700448601193",
+"category_id": 912953,
+"price": 195,
+"stock": 1,
+"title": "LaSultane de Saba Santeur Ambre Musk"
 },
 "25107801": {
 "article": "",
@@ -12139,5 +12211,5 @@
 "title": "Charlotte Tilbury  pillow talk velvet organiser makeup bag"
 }
 },
-"updated": "2026-12-30T02:52:43+00:00"
+"updated": "2026-12-30T10:03:41+00:00"
 }
