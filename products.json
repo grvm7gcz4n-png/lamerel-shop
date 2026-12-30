@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:03:42+00:00",
+"updated": "2026-12-30T17:37:18+00:00",
 "products": [
 {
 "id": 14082507,
@@ -869,7 +869,7 @@
 "type": "shampoo",
 "need": "",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "barcode": "8022297111278",
 "img": "photos/p/22799878.jpg"
 },
@@ -883,7 +883,7 @@
 "type": "mask",
 "need": "",
 "price": 55,
-"stock": 1,
+"stock": 2,
 "barcode": "8022297111339",
 "img": "photos/p/22799890.jpg"
 },
@@ -1009,7 +1009,7 @@
 "type": "styling",
 "need": "",
 "price": 65,
-"stock": 4,
+"stock": 5,
 "barcode": "8022297111360",
 "img": "photos/p/22799941.jpg"
 },
@@ -1491,19 +1491,6 @@
 "price": 40,
 "stock": 1,
 "barcode": "4606453085371"
-},
-{
-"id": 23674325,
-"brand": "Estel",
-"name": "Alpha Pro Foaming Shaving Cream 250 ml",
-"name_ru": "Пенящийся крем для бритья Alpha Pro, 250 мл",
-"dept": "men",
-"vol": "250 ml",
-"type": "lotion",
-"need": "",
-"price": 40,
-"stock": 1,
-"barcode": "4606453085685"
 },
 {
 "id": 23849638,
@@ -5338,7 +5325,7 @@
 "type": "ampoule",
 "need": "repair",
 "price": 50,
-"stock": 4,
+"stock": 3,
 "barcode": "7898667821389"
 },
 {
@@ -6764,7 +6751,7 @@
 "type": "shampoo",
 "need": "shine",
 "price": 90,
-"stock": 5,
+"stock": 4,
 "barcode": "8004608247630",
 "img": "https://davines.ru/upload/iblock/427/6h7g3l48bddx00zyuh0b09y1k1upvmr1.png",
 "best": 3
@@ -7337,7 +7324,7 @@
 "type": "leavein",
 "need": "shine",
 "price": 95,
-"stock": 3,
+"stock": 1,
 "barcode": "8004608285199",
 "img": "https://davines.ru/upload/iblock/dcd/1op7uubxrraciqb3o42bh6e64n0ubeur.jpg",
 "best": 17
