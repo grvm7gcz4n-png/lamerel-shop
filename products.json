@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:58:26+00:00",
+"updated": "2026-12-31T18:22:49+00:00",
 "products": [
 {
 "id": 14082507,
@@ -1054,20 +1054,6 @@
 "stock": 1,
 "barcode": "8436538412091",
 "img": "photos/p/22834036.jpg"
-},
-{
-"id": 22834049,
-"brand": "pHformula",
-"name": "SOS Eye Rescue",
-"name_ru": "Восстанавливающий крем для век SOS",
-"dept": "face",
-"vol": "",
-"type": "eye",
-"need": "",
-"price": 150,
-"stock": 1,
-"barcode": "8436538412251",
-"img": "photos/p/22834049.jpg"
 },
 {
 "id": 23025630,
@@ -3616,19 +3602,6 @@
 "price": 250,
 "stock": 1,
 "barcode": "5056446651868"
-},
-{
-"id": 26181199,
-"brand": "Charlotte Tilbury",
-"name": "Pillow Talk Velvet Organiser Makeup Bag",
-"name_ru": "Бархатная косметичка-органайзер Pillow Talk",
-"dept": "style",
-"vol": "",
-"type": "bag",
-"need": "",
-"price": 300,
-"stock": 1,
-"barcode": "5056446668279"
 },
 {
 "id": 14176858,
@@ -6365,7 +6338,7 @@
 "type": "styling",
 "need": "volume",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "barcode": "8004608258346",
 "img": "https://davines.ru/upload/iblock/441/h4q9jbev020i0a0wd0lg89z2yesa0ijt.jpg"
 },

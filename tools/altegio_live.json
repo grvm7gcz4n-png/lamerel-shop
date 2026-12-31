@@ -6269,7 +6269,7 @@
 "barcode": "8004608258346",
 "brand": "Davines",
 "price": 80,
-"stock": 1,
+"stock": 0,
 "title": "Daviness sea solt spray"
 },
 "22929628": {
@@ -10287,7 +10287,7 @@
 "barcode": "777444555",
 "category_id": 1045663,
 "price": 5,
-"stock": 57,
+"stock": 55,
 "title": "ხელჩანთა დიდი пакет большой"
 },
 "21992769": {
@@ -10617,14 +10617,6 @@
 "price": 115,
 "stock": 1,
 "title": "pHformula age recovery"
-},
-"22834049": {
-"article": "",
-"barcode": "8436538412251",
-"category_id": 921876,
-"price": 150,
-"stock": 1,
-"title": "pHformula sos eye rescue"
 },
 "23025630": {
 "article": "",
@@ -11087,7 +11079,7 @@
 "barcode": "777444666",
 "category_id": 1045663,
 "price": 3,
-"stock": 24,
+"stock": 23,
 "title": "ხელჩანთა პატარა пакет маленький"
 },
 "24634191": {
@@ -12201,15 +12193,7 @@
 "price": 250,
 "stock": 1,
 "title": "Charlotte Tilbury сердце pillow talk flawless pink"
-},
-"26181199": {
-"article": "",
-"barcode": "5056446668279",
-"category_id": 1065012,
-"price": 300,
-"stock": 1,
-"title": "Charlotte Tilbury  pillow talk velvet organiser makeup bag"
 }
 },
-"updated": "2026-12-31T10:58:25+00:00"
+"updated": "2026-12-31T18:22:48+00:00"
 }
