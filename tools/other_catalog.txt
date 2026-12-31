@@ -383,3 +383,7 @@
 24953557|TIGI|hair|styling|Thickening Spray|Спрей для объёма и уплотнения волос Thickening Spray
 26181142|Charlotte Tilbury|gifts|kit|Pillow Talk Heart Flawless Pink|Сердце Pillow Talk Flawless Pink
 26181199|Charlotte Tilbury|style|bag|Pillow Talk Velvet Organiser Makeup Bag|Бархатная косметичка-органайзер Pillow Talk
+21931009|La Sultane de Saba|body|wash|Shower Cream 200 ml|Крем для душа 200 мл
+21992769|La Sultane de Saba|body|lotion|Musk Incense Rose Body Lotion|Лосьон для тела «Мускус, ладан, роза»
+24068762|La Sultane de Saba|body|oil|Ayurvedic Amber Vanilla Patchouli Beauty Oil 200 ml|Масло красоты «Аюрведа: амбра, ваниль, пачули» 200 мл
+25030928|La Sultane de Saba|body|lotion|Amber Musk Sandalwood Body Care|Средство для тела «Амбра, мускус, сандал»
