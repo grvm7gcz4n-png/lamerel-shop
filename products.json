@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:22:49+00:00",
+"updated": "2027-01-02T14:59:05+00:00",
 "products": [
 {
 "id": 14082507,
@@ -3252,19 +3252,6 @@
 "price": 230,
 "stock": 1,
 "barcode": "716170025001"
-},
-{
-"id": 26054722,
-"brand": "Huda Beauty",
-"name": "Easy Bake Loose Powder Duo",
-"name_ru": "Рассыпчатая пудра Easy Bake, дуо",
-"dept": "makeup",
-"vol": "",
-"type": "makeup",
-"need": "",
-"price": 220,
-"stock": 1,
-"barcode": "6294018410010"
 },
 {
 "id": 26054731,
